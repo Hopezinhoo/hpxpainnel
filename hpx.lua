@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://hpxpainnel-source-vercel.vercel.app/api/panel/loader"))()
+loadstring(game:HttpGet("https://hpx-jet.vercel.app/api/panel/loader"))()
