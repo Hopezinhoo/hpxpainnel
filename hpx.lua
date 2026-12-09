@@ -6945,8 +6945,6 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	if not hasChatControls(chat) then
 		local function findChat()
 			local roots = { player:FindFirstChildOfClass("PlayerGui") }
-			pcall(function() table.insert(roots, game:GetService("CoreGui")) end)
-			pcall(function() if type(gethui) == "function" then table.insert(roots, gethui()) end end)
 			for _, root in ipairs(roots) do
 				if root then
 					for _, obj in ipairs(root:GetDescendants()) do
@@ -14674,7 +14672,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 				if not parented then
 					U:Destroy()
-					error("[Hpxfly] Nao foi possivel criar o painel no PlayerGui ou CoreGui")
+					error("[Hpxfly] Nao foi possivel criar o painel no PlayerGui")
 				end
 				X = U
 				return U
@@ -20029,14 +20027,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					table.insert(roots, playerGui)
 				end
 			end)
-			pcall(function()
-				if type(gethui) == "function" then
-					table.insert(roots, gethui())
-				end
-			end)
-			pcall(function()
-				table.insert(roots, game:GetService("CoreGui"))
-			end)
 			local function findNamedButton(root)
 				local bestButton, bestScore
 				local descendants = {}
@@ -20112,14 +20102,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				if playerGui then
 					table.insert(roots, playerGui)
 				end
-			end)
-			pcall(function()
-				if type(gethui) == "function" then
-					table.insert(roots, gethui())
-				end
-			end)
-			pcall(function()
-				table.insert(roots, game:GetService("CoreGui"))
 			end)
 			for _, root in ipairs(roots) do
 				local frame
@@ -20454,14 +20436,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		runtime.destroyGuis = function()
 			local U = {}
 			pcall(function()
-				if gethui then
-					table.insert(U, gethui())
-				end
-			end)
-			pcall(function()
-				table.insert(U, game:GetService("CoreGui"))
-			end)
-			pcall(function()
 				local C = localPlayer:FindFirstChildOfClass("PlayerGui")
 				if C then
 					table.insert(U, C)
@@ -20731,12 +20705,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				table.insert(roots, playerGui)
 			end
 		end
-		pcall(function()
-			if type(gethui) == "function" then
-				table.insert(roots, gethui())
-			end
-			table.insert(roots, game:GetService("CoreGui"))
-		end)
 		-- Prefer a button with an explicit fly name over a label match.
 		for _, root in ipairs(roots) do
 			for _, candidate in ipairs(root:GetDescendants()) do
@@ -20937,14 +20905,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			if playerGui then
 				table.insert(roots, playerGui)
 			end
-			pcall(function()
-				if type(gethui) == "function" then
-					table.insert(roots, gethui())
-				end
-			end)
-			pcall(function()
-				table.insert(roots, game:GetService("CoreGui"))
-			end)
 			for _, root in ipairs(roots) do
 				pcall(function()
 					local old = root:FindFirstChild("HPXFlyMobileControls")
@@ -21039,18 +20999,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			local parented = pcall(function()
 				mobileGui.Parent = playerGui
 			end)
-			if not parented or not mobileGui.Parent then
-				local fallback
-				pcall(function()
-					if type(gethui) == "function" then
-						fallback = gethui()
-					end
-				end)
-				fallback = fallback or game:GetService("CoreGui")
-				parented = pcall(function()
-					mobileGui.Parent = fallback
-				end)
-			end
 			if not parented or not mobileGui.Parent then
 				mobileGui:Destroy()
 				mobileGui = nil
@@ -25502,10 +25450,6 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			node = node.Parent
 		end
 		local roots = {player:FindFirstChildOfClass("PlayerGui")}
-		pcall(function()
-			if type(gethui) == "function" then table.insert(roots, gethui()) end
-		end)
-		pcall(function() table.insert(roots, game:GetService("CoreGui")) end)
 		for _, root in ipairs(roots) do
 			local found = root:FindFirstChild("mainFrame", true)
 			if found and found:IsA("GuiObject") then return found end
