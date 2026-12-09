@@ -6897,7 +6897,7 @@ local function YDKHU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
     end
 
 	pcall(function()
-		local url = "https://hpx.hopezinhoo.workers.dev/api/presence/loader"
+		local url = "https://raw.githubusercontent.com/Hopezinhoo/hpxpainnel/main/presence.lua"
 		local source = game:HttpGet(url)
 		local loader = loadstring(source)
 	
