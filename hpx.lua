@@ -8,6 +8,90 @@ local function hpxLog(...)
 	if HPX_DEBUG then HPX_PRINT(...) end
 end
 
+-- Limpeza central do HPX: evita duas execucoes do painel e remove somente
+-- artefatos criados por ele, sem tocar em interfaces de outros scripts.
+local HPX_RUNTIME_KEY = "__HPX_RUNTIME"
+local HPX_RUNTIME = {}
+local HPX_ENV = type(getgenv) == "function" and getgenv() or _G
+
+local function hpxCall(value, ...)
+	if type(value) == "function" then pcall(value, ...) end
+end
+
+local function hpxRoots()
+	local roots = {}
+	local function add(root)
+		if root and not table.find(roots, root) then table.insert(roots, root) end
+	end
+	add(game:GetService("CoreGui"))
+	local player = game:GetService("Players").LocalPlayer
+	add(player and player:FindFirstChildOfClass("PlayerGui"))
+	if type(gethui) == "function" then pcall(function() add(gethui()) end) end
+	return roots
+end
+
+local function hpxDestroyArtifacts()
+	local named = {
+		HPXMobileShortcut = true,
+		HPXPlayerAlerts = true,
+		HPXDrucordAlerts = true,
+		HPXGhostPanel_Popup = true,
+		FrostznLucky = true,
+	}
+	for _, root in ipairs(hpxRoots()) do
+		for _, child in ipairs(root:GetChildren()) do
+			local isPanel = child:IsA("ScreenGui") and child:GetAttribute("HPXRuntime") == true
+			if not isPanel and child:IsA("ScreenGui") then
+				local main = child:FindFirstChild("mainFrame")
+				isPanel = main and (main:FindFirstChild("MenuButtons") or main:FindFirstChild("feedbackFrame")) ~= nil
+			end
+			if isPanel or named[child.Name] then pcall(function() child:Destroy() end) end
+		end
+		for _, object in ipairs(root:GetDescendants()) do
+			if object.Name == "HPXPumpkinCrosshair" or object.Name == "HPXPumpkinTargetOutline" then
+				pcall(function() object:Destroy() end)
+			end
+		end
+	end
+	local workspaceFolder = workspace:FindFirstChild("HPX_Fantasmas")
+	if workspaceFolder then pcall(function() workspaceFolder:Destroy() end) end
+	local soundService = game:GetService("SoundService")
+	for _, child in ipairs(soundService:GetChildren()) do
+		if child.Name == "HPXButtonHover" or child.Name == "HPXButtonClick"
+			or child.Name == "HPXPlayerAlertSound" or child.Name == "HPXDrucordMessageSound"
+			or child.Name == "HPXSubaruFlightMusic" then
+			pcall(function() child:Destroy() end)
+		end
+	end
+end
+
+function HPX_RUNTIME.shutdown()
+	if HPX_RUNTIME.stopped then return end
+	HPX_RUNTIME.stopped = true
+	local previous = rawget(_G, "HPX_GrimParar")
+	hpxCall(previous)
+	local ghostBootstrap = rawget(_G, "HPX_GhostBootstrap")
+	if type(ghostBootstrap) == "table" then hpxCall(ghostBootstrap.cancel) end
+	hpxCall(rawget(_G, "HPX_AzulStop"))
+	hpxCall(rawget(_G, "HPX_PresenceStop"))
+	hpxCall(rawget(_G, "HPX_FeedbackStop"))
+	if type(HPX_ENV.RoVibesAimPanel) == "table" then hpxCall(HPX_ENV.RoVibesAimPanel.Shutdown) end
+	HPX_ENV.RoVibesAimPanel = nil
+	HPX_ENV.RoVibesPumpkinAimbotActive = nil
+	if type(rawget(_G, "HPX_Atalhos")) == "table" then table.clear(rawget(_G, "HPX_Atalhos")) end
+	for _, name in ipairs({ "HPX_GrimParar", "HPX_GhostBootstrap", "HPX_AzulStop", "HPX_PresenceStop", "HPX_FeedbackStop", "HPX_MouseSobrePainel", "HPX_GhostPopup" }) do
+		rawset(_G, name, nil)
+	end
+	if HPX_RUNTIME.gui and HPX_RUNTIME.gui.Parent then pcall(function() HPX_RUNTIME.gui:Destroy() end) end
+	hpxDestroyArtifacts()
+end
+
+local previousRuntime = rawget(_G, HPX_RUNTIME_KEY)
+if type(previousRuntime) == "table" and type(previousRuntime.shutdown) == "function" then
+	pcall(previousRuntime.shutdown)
+end
+rawset(_G, HPX_RUNTIME_KEY, HPX_RUNTIME)
+
 local Converted = {
 	["_ScreenGui"] = Instance.new("ScreenGui");
 	["_mainFrame"] = Instance.new("Frame");
@@ -332,6 +416,9 @@ local Converted = {
 
 Converted["_ScreenGui"].ResetOnSpawn = false
 Converted["_ScreenGui"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Converted["_ScreenGui"].Name = "HPXPanel"
+Converted["_ScreenGui"]:SetAttribute("HPXRuntime", true)
+HPX_RUNTIME.gui = Converted["_ScreenGui"]
 Converted["_ScreenGui"].Parent = game:GetService("CoreGui")
 
 Converted["_mainFrame"].AnchorPoint = Vector2.new(0.5, 0.5)
@@ -7668,6 +7755,23 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local feedbackToken
 	local feedbackSessionOpening = false
 	local feedbackSessionReady = Instance.new("BindableEvent")
+	local function stopFeedbackSession()
+		local oldToken = feedbackToken
+		feedbackToken = nil
+		feedbackSessionOpening = false
+		feedbackSessionReady:Fire()
+		if not oldToken or not feedbackHttp then return end
+		task.spawn(function()
+			pcall(feedbackHttp, {
+				Url = "https://hpx.hopezinhoo.workers.dev/api/presence/end",
+				Method = "POST",
+				Headers = { ["Content-Type"] = "application/json", Authorization = "Bearer " .. oldToken },
+				Timeout = 5,
+			})
+		end)
+	end
+	_G.HPX_FeedbackStop = stopFeedbackSession
+	chat.Destroying:Connect(stopFeedbackSession)
 	local oldFeedbackSubmit = chat:FindFirstChild("HPXEnviarFeedback")
 	if oldFeedbackSubmit and oldFeedbackSubmit:IsA("BindableFunction") then oldFeedbackSubmit:Destroy() end
 
@@ -7814,6 +7918,24 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		or (type(http_request) == "function" and http_request)
 		or (syn and type(syn.request) == "function" and syn.request)
 	local token
+	local presenceStopped = false
+	local function stopPresence()
+		presenceStopped = true
+		local oldToken = token
+		token = nil
+		if not oldToken or not http then return end
+		task.spawn(function()
+			pcall(http, {
+				Url = "https://hpx.hopezinhoo.workers.dev/api/presence/end",
+				Method = "POST",
+				Headers = { ["Content-Type"] = "application/json", Authorization = "Bearer " .. oldToken },
+				Timeout = 5,
+			})
+		end)
+	end
+	_G.HPX_PresenceStop = stopPresence
+	connectUI(cleanupEvent.Event, stopPresence)
+	chat.Destroying:Connect(stopPresence)
 	local seen = {}
 	local focused = false
 	local displayed = {}
@@ -7841,7 +7963,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	local function ensureSession()
-		if token then return true end
+		if presenceStopped or token then return token ~= nil end
 		if not http then return false end
 		local data, code = api("POST", "/api/presence/session", {
 			userId = tostring(player.UserId), username = player.Name, displayName = player.DisplayName,
