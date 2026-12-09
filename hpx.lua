@@ -326,7 +326,26 @@ local Converted = {
 
 Converted["_ScreenGui"].ResetOnSpawn = false
 Converted["_ScreenGui"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-Converted["_ScreenGui"].Parent = game:GetService("CoreGui")
+local function HPXGuiParent()
+    local ok, hui = pcall(function()
+        if type(gethui) == "function" then
+            return gethui()
+        end
+        return nil
+    end)
+    if ok and hui then return hui end
+
+    local player = game:GetService("Players").LocalPlayer
+    if player then
+        local playerGui = player:FindFirstChildOfClass("PlayerGui")
+            or player:WaitForChild("PlayerGui", 10)
+        if playerGui then return playerGui end
+    end
+
+    return game:GetService("CoreGui")
+end
+
+Converted["_ScreenGui"].Parent = HPXGuiParent()
 
 Converted["_mainFrame"].AnchorPoint = Vector2.new(0.5, 0.5)
 Converted["_mainFrame"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
