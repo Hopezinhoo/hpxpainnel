@@ -11766,21 +11766,8 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end
 	
-			-- No PlayerModule classico, o vetor do thumbstick ja e relativo a camera.
-			if not runtime.lookedUpTouchControls then
-				runtime.lookedUpTouchControls = true
-				task.defer(function()
-					local playerScripts = localPlayer:FindFirstChildOfClass("PlayerScripts")
-					local playerModule = playerScripts and playerScripts:FindFirstChild("PlayerModule")
-					if not playerModule or not playerModule:IsA("ModuleScript") then return end
-					local ok, controls = pcall(function()
-						return require(playerModule):GetControls()
-					end)
-					if ok and type(controls) == "table" and type(controls.GetMoveVector) == "function" then
-						runtime.touchControls = controls
-					end
-				end)
-			end
+			-- O movimento padrao do Humanoid e usado abaixo; nao carregue PlayerModule
+			-- para evitar dependencias internas do Roblox em executores externos.
 			if runtime.touchControls then
 				local axis = runtime.touchControls:GetMoveVector()
 				if typeof(axis) == "Vector3" then
