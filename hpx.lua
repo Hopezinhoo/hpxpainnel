@@ -327,14 +327,6 @@ local Converted = {
 Converted["_ScreenGui"].ResetOnSpawn = false
 Converted["_ScreenGui"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 local function HPXGuiParent()
-    local ok, hui = pcall(function()
-        if type(gethui) == "function" then
-            return gethui()
-        end
-        return nil
-    end)
-    if ok and hui then return hui end
-
     local player = game:GetService("Players").LocalPlayer
     if player then
         local playerGui = player:FindFirstChildOfClass("PlayerGui")
@@ -342,7 +334,7 @@ local function HPXGuiParent()
         if playerGui then return playerGui end
     end
 
-    return game:GetService("CoreGui")
+    error("[HPX] PlayerGui indisponivel")
 end
 
 Converted["_ScreenGui"].Parent = HPXGuiParent()
