@@ -2,6 +2,12 @@
 
 -- Instances:
 
+local HPX_DEBUG = false
+local HPX_PRINT = print
+local function hpxLog(...)
+	if HPX_DEBUG then HPX_PRINT(...) end
+end
+
 local Converted = {
 	["_ScreenGui"] = Instance.new("ScreenGui");
 	["_mainFrame"] = Instance.new("Frame");
@@ -31,7 +37,7 @@ local Converted = {
 	["_UIStroke1"] = Instance.new("UIStroke");
 	["_UICorner2"] = Instance.new("UICorner");
 	["_UIStroke2"] = Instance.new("UIStroke");
-	["_animaÁıes"] = Instance.new("Frame");
+	["_anima√ß√µes"] = Instance.new("Frame");
 	["_UICorner3"] = Instance.new("UICorner");
 	["_ScrollingFrame"] = Instance.new("ScrollingFrame");
 	["_UIPadding"] = Instance.new("UIPadding");
@@ -489,21 +495,21 @@ Converted["_UIStroke2"].Color = Color3.fromRGB(255, 255, 255)
 Converted["_UIStroke2"].Thickness = 1.2000000476837158
 Converted["_UIStroke2"].Parent = Converted["_Nota"]
 
-Converted["_animaÁıes"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
-Converted["_animaÁıes"].BackgroundTransparency = 1
-Converted["_animaÁıes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_animaÁıes"].BorderSizePixel = 0
-Converted["_animaÁıes"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
-Converted["_animaÁıes"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
-Converted["_animaÁıes"].Name = "animaÁıes"
-Converted["_animaÁıes"].Parent = Converted["_mainFrame"]
+Converted["_anima√ß√µes"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
+Converted["_anima√ß√µes"].BackgroundTransparency = 1
+Converted["_anima√ß√µes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_anima√ß√µes"].BorderSizePixel = 0
+Converted["_anima√ß√µes"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
+Converted["_anima√ß√µes"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
+Converted["_anima√ß√µes"].Name = "anima√ß√µes"
+Converted["_anima√ß√µes"].Parent = Converted["_mainFrame"]
 
 Converted["_UICorner3"].BottomLeftRadius = UDim.new(0, 9)
 Converted["_UICorner3"].BottomRightRadius = UDim.new(0, 9)
 Converted["_UICorner3"].CornerRadius = UDim.new(0, 9)
 Converted["_UICorner3"].TopLeftRadius = UDim.new(0, 9)
 Converted["_UICorner3"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner3"].Parent = Converted["_animaÁıes"]
+Converted["_UICorner3"].Parent = Converted["_anima√ß√µes"]
 
 Converted["_ScrollingFrame"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_ScrollingFrame"].ScrollBarThickness = 0
@@ -514,7 +520,7 @@ Converted["_ScrollingFrame"].BorderColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_ScrollingFrame"].BorderSizePixel = 0
 Converted["_ScrollingFrame"].Position = UDim2.new(0, 0, -7.37125205e-08, 0)
 Converted["_ScrollingFrame"].Size = UDim2.new(0.99000001, 0, 0.99000001, 0)
-Converted["_ScrollingFrame"].Parent = Converted["_animaÁıes"]
+Converted["_ScrollingFrame"].Parent = Converted["_anima√ß√µes"]
 
 Converted["_UIPadding"].PaddingBottom = UDim.new(0, 10)
 Converted["_UIPadding"].PaddingLeft = UDim.new(0, 10)
@@ -1226,7 +1232,7 @@ Converted["_UIListLayout1"].HorizontalAlignment = Enum.HorizontalAlignment.Cente
 Converted["_UIListLayout1"].SortOrder = Enum.SortOrder.LayoutOrder
 Converted["_UIListLayout1"].Parent = Converted["_ChatFrame"]
 
-Converted["_hpx"].Font = Enum.Font.Unknown
+Converted["_hpx"].Font = Enum.Font.FredokaOne
 Converted["_hpx"].Text = "HPX"
 Converted["_hpx"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_hpx"].TextScaled = true
@@ -1481,7 +1487,7 @@ Converted["_UIStroke5"].Thickness = 2
 Converted["_UIStroke5"].Parent = Converted["_EspButton"]
 
 Converted["_TextLabel7"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel7"].Text = "Espi„o "
+Converted["_TextLabel7"].Text = "Espi√£o "
 Converted["_TextLabel7"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_TextLabel7"].TextScaled = true
 Converted["_TextLabel7"].TextSize = 14
@@ -1829,7 +1835,7 @@ Converted["_UICorner42"].TopRightRadius = UDim.new(0, 9)
 Converted["_UICorner42"].Parent = Converted["_waterButton"]
 
 Converted["_TextLabel12"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel12"].Text = "Andar na ·gua"
+Converted["_TextLabel12"].Text = "Andar na √°gua"
 Converted["_TextLabel12"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_TextLabel12"].TextScaled = true
 Converted["_TextLabel12"].TextSize = 14
@@ -2258,7 +2264,7 @@ Converted["_UITextSizeConstraint54"].MaxTextSize = 25
 Converted["_UITextSizeConstraint54"].Parent = Converted["_animaButton"]
 
 Converted["_TextLabel17"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel17"].Text = "animaÁıes "
+Converted["_TextLabel17"].Text = "anima√ß√µes "
 Converted["_TextLabel17"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_TextLabel17"].TextScaled = true
 Converted["_TextLabel17"].TextSize = 14
@@ -2558,7 +2564,7 @@ Converted["_UIAspectRatioConstraint2"].AspectType = Enum.AspectType.ScaleWithPar
 Converted["_UIAspectRatioConstraint2"].Parent = Converted["_feedbackFrame"]
 
 Converted["_TextLabel23"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel23"].Text = "Deixe seu feedback aqui sobre o que est· achando do painel ou escreva sugestıes de comandos para melhorar."
+Converted["_TextLabel23"].Text = "Deixe seu feedback aqui sobre o que est√° achando do painel ou escreva sugest√µes de comandos para melhorar."
 Converted["_TextLabel23"].TextColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_TextLabel23"].TextScaled = true
 Converted["_TextLabel23"].TextSize = 14
@@ -2735,11 +2741,11 @@ local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local mainFrame = script.Parent
 	local menu = mainFrame:WaitForChild("menu")
 	
-	-- BOT’ES E FRAMES
+	-- BOT√ïES E FRAMES
 	local menus = {
 		ConfigButton = "configUS",
 		MoviButton = "movi",
-		animaButton = "animaÁıes",
+		animaButton = "anima√ß√µes",
 		stalkerButton = "stalker",
 		voxupButton = "voxUp",
 		ChatButton = "ChatFrame",
@@ -2763,7 +2769,7 @@ local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		local frame = mainFrame:FindFirstChild(frameName)
 	
 		if not frame then
-			warn("HPX: Frame n„o encontrado: " .. frameName)
+			warn("HPX: Frame n√£o encontrado: " .. frameName)
 			return
 		end
 	
@@ -2771,7 +2777,7 @@ local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		frame.Visible = true
 	end
 	
-	-- CONECTAR OS BOT’ES
+	-- CONECTAR OS BOT√ïES
 	for buttonName, frameName in pairs(menus) do
 		local button = menu:FindFirstChild(buttonName)
 	
@@ -2780,7 +2786,7 @@ local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				abrirMenu(frameName)
 			end)
 		else
-			warn("HPX: Bot„o n„o encontrado: " .. buttonName)
+			warn("HPX: Bot√£o n√£o encontrado: " .. buttonName)
 		end
 	end
 	
@@ -2861,7 +2867,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local releaseMobileInput
 	
 	-- =========================
-	-- ?? SONS DOS BOT’ES
+	-- ?? SONS DOS BOT√ïES
 	-- =========================
 	
 	local hoverSound = Instance.new("Sound")
@@ -2900,12 +2906,12 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	
-	-- Configura os botıes que j· existem
+	-- Configura os bot√µes que j√° existem
 	for _, obj in ipairs(mainFrame:GetDescendants()) do
 		configurarBotao(obj)
 	end
 	
-	-- Configura botıes criados depois
+	-- Configura bot√µes criados depois
 	connect(mainFrame.DescendantAdded, function(obj)
 		configurarBotao(obj)
 	end)
@@ -3216,12 +3222,26 @@ local function RLWG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local Stats = game:GetService("Stats")
 	
 	local pingLabel = script.Parent
+	local configFrame = pingLabel:FindFirstAncestor("configUS")
+	local function configVisible()
+		local node = configFrame
+		while node do
+			if node:IsA("GuiObject") and not node.Visible then return false end
+			if node:IsA("LayerCollector") and not node.Enabled then return false end
+			node = node.Parent
+		end
+		return true
+	end
 	
 	pingLabel.BackgroundTransparency = 1
 	pingLabel.TextStrokeTransparency = 1
 	pingLabel.Visible = true
 	
-	while true do
+	while pingLabel.Parent do
+		if not configVisible() then
+			task.wait(2)
+			continue
+		end
 		local ping = 0
 	
 		local success, result = pcall(function()
@@ -3261,6 +3281,16 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local RunService = game:GetService("RunService")
 	
 	local fpsLabel = script.Parent
+	local configFrame = fpsLabel:FindFirstAncestor("configUS")
+	local function configVisible()
+		local node = configFrame
+		while node do
+			if node:IsA("GuiObject") and not node.Visible then return false end
+			if node:IsA("LayerCollector") and not node.Enabled then return false end
+			node = node.Parent
+		end
+		return true
+	end
 	
 	fpsLabel.BackgroundTransparency = 1
 	fpsLabel.TextStrokeTransparency = 1
@@ -3270,6 +3300,7 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local lastTime = tick()
 	
 	RunService.RenderStepped:Connect(function()
+		if not configVisible() then return end
 		frames += 1
 	
 		if tick() - lastTime >= 1 then
@@ -3283,7 +3314,7 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			if fps >= 50 then
 				fpsLabel.TextColor3 = Color3.fromRGB(0, 255, 0)
 	
-				-- ?? FPS mÈdio
+				-- ?? FPS m√©dio
 			elseif fps >= 30 then
 				fpsLabel.TextColor3 = Color3.fromRGB(255, 255, 0)
 	
@@ -3456,7 +3487,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			app.Phase=phase;app.Status=message;notify()
 		end
 		local function errorRecord(err)
-			app.Errors+=1;app.LastError=tostring(err);status("retry","Tentativa n„o concluÌda ï tentando novamente")
+			app.Errors+=1;app.LastError=tostring(err);status("retry","Tentativa n√£o conclu√≠da ‚Ä¢ tentando novamente")
 		end
 		local function connect(signal,fn,bucket)
 			local c=signal:Connect(function(...)
@@ -3532,7 +3563,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			knownSpawns[#knownSpawns+1]={pos=pos,name=name}
 			newSpawns+=1
 			-- Nova posicao participara da rota na proxima rodada.
-			print(string.format("[HPX GRIM NOVO SPAWN] X: %.2f | Y: %.2f | Z: %.2f | Total: %d | %s", pos.X,pos.Y,pos.Z,#knownSpawns,tostring(name)))
+			hpxLog(string.format("[HPX GRIM NOVO SPAWN] X: %.2f | Y: %.2f | Z: %.2f | Total: %d | %s", pos.X,pos.Y,pos.Z,#knownSpawns,tostring(name)))
 			notify()
 		end
 		local function nearest(root)
@@ -3618,7 +3649,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 							app.Hops+=1
 							nextScanUntil=now()+SCAN_SECONDS
 							nextHop=now()+math.max(SCAN_SECONDS,app.Interval)
-							status("explore",string.format("Arvore %d/%d ï analisando rapidamente",routeIndex-1,#route))
+							status("explore",string.format("Arvore %d/%d ‚Ä¢ analisando rapidamente",routeIndex-1,#route))
 							notify()
 							return
 						end
@@ -3669,7 +3700,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 				nextScanUntil=now()+SCAN_SECONDS
 				nextHop=now()+SCAN_SECONDS
 				status("explore",string.format("Varrendo area %d/%d",spawnIndex-1,#spawnOrder))
-				if app.Hops%10==1 then print("[HPX GRIM] Explorando area",app.Hops,"posicao",destination) end
+				if app.Hops%10==1 then hpxLog("[HPX GRIM] Explorando area",app.Hops,"posicao",destination) end
 				notify()
 			end
 		end
@@ -3684,11 +3715,11 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			local gone=c.removed or not belongs(c.object)
 			if gone then
 				if not c.removedAt then c.removedAt=now()end
-				if not c.confirmed and now()-c.removedAt<.8 then status("confirming","Aguardando atualizaÁ„o do saldo");return end
+				if not c.confirmed and now()-c.removedAt<.8 then status("confirming","Aguardando atualiza√ß√£o do saldo");return end
 				-- Observed removal is kept separate from a server inventory grant.
 				if c.confirmed then app.LastCollected=c.record.name;status("collected","Coleta confirmada pelo progresso do jogo")
-				elseif now()-c.started<=5 and(root.Position-c.lastPosition).Magnitude<12 then app.Observed+=1;app.LastCollected=c.record.name;status("observed","Item removido ï aguardando confirmaÁ„o do saldo")
-				else status("waiting","GrimÛrio saiu da regi„o carregada")end
+				elseif now()-c.started<=5 and(root.Position-c.lastPosition).Magnitude<12 then app.Observed+=1;app.LastCollected=c.record.name;status("observed","Item removido ‚Ä¢ aguardando confirma√ß√£o do saldo")
+				else status("waiting","Grim√≥rio saiu da regi√£o carregada")end
 				clearCurrent();nextHop=now()+.4;notify();return
 			end
 			local part=c.record.part
@@ -3700,7 +3731,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			end
 			if now()>=c.deadline then
 				c.record.failures+=1;c.record.retryAt=now()+math.min(30,4*2^math.min(3,c.record.failures-1))
-				app.Unconfirmed+=1;clearCurrent();status("retry","Sem confirmaÁ„o ï procurando outro grimÛrio");notify();return
+				app.Unconfirmed+=1;clearCurrent();status("retry","Sem confirma√ß√£o ‚Ä¢ procurando outro grim√≥rio");notify();return
 			end
 			if c.prompt and now()>=c.releaseAt then releasePrompt()end
 			if now()>=c.nextMove and c.moves<3 then
@@ -3871,7 +3902,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		if not active then return end
 		core.SetEnabled(not core.Enabled)
 		refresh()
-		print("[HPX GRIM] "..(core.Enabled and "ATIVADO" or "DESATIVADO"))
+		hpxLog("[HPX GRIM] "..(core.Enabled and "ATIVADO" or "DESATIVADO"))
 	end
 	local function link(signal,fn)links[#links+1]=signal:Connect(fn)end
 	if keyField and keyField:IsA("TextBox") then
@@ -3926,7 +3957,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	link(button.Destroying,shutdown)
 	refreshKey()
 	refresh()
-	print("[HPX GRIM] Pronto: GrimoryButton + atalho configuravel, sem painel extra.")
+	hpxLog("[HPX GRIM] Pronto: GrimoryButton + atalho configuravel, sem painel extra.")
 	
 end
 local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.voxUp.RoVibes.LuckButton.LocalScript
@@ -3986,7 +4017,7 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			if ancestor:IsA("Model") and ancestor:FindFirstChildOfClass("Humanoid") then return nil end
 			local n=normalize(ancestor.Name)
 			if n:find("npc",1,true) then return nil end
-			-- N„o confundir a pasta LuckyBlocksActive com um bloco individual.
+			-- N√£o confundir a pasta LuckyBlocksActive com um bloco individual.
 			if not found and (ancestor:IsA("Model") or ancestor:IsA("BasePart")) and (n:find("luckyblock",1,true) or n:find("luckblock",1,true)) then found=ancestor end
 			ancestor=ancestor.Parent
 		end
@@ -4259,7 +4290,11 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	function app.Show()return app.Alive end
 	updateButton()
 	scanTask=task.spawn(function()
-		while app.Alive do app.Scan();local untilTime=os.clock()+Config.ScanInterval;repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime end
+		while app.Alive do
+			if app.Enabled then app.Scan() end
+			local untilTime=os.clock()+(app.Enabled and Config.ScanInterval or 1.5)
+			repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime
+		end
 	end)
 	worker=task.spawn(function()
 		while app.Alive do
@@ -4336,7 +4371,7 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			if ancestor:IsA("Model") and ancestor:FindFirstChildOfClass("Humanoid") then return nil end
 			local n=normalize(ancestor.Name)
 			if n:find("npc",1,true) then return nil end
-			-- N„o confundir a pasta LuckyBlocksActive com um bloco individual.
+			-- N√£o confundir a pasta LuckyBlocksActive com um bloco individual.
 			if not found and (ancestor:IsA("Model") or ancestor:IsA("BasePart")) and (n:find("luckyblock",1,true) or n:find("luckblock",1,true)) then found=ancestor end
 			ancestor=ancestor.Parent
 		end
@@ -4609,7 +4644,11 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	function app.Show()return app.Alive end
 	updateButton()
 	scanTask=task.spawn(function()
-		while app.Alive do app.Scan();local untilTime=os.clock()+Config.ScanInterval;repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime end
+		while app.Alive do
+			if app.Enabled then app.Scan() end
+			local untilTime=os.clock()+(app.Enabled and Config.ScanInterval or 1.5)
+			repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime
+		end
 	end)
 	worker=task.spawn(function()
 		while app.Alive do
@@ -4642,416 +4681,544 @@ local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
         end
         return req(obj)
     end
+-- LocalScript para ficar dentro de PumpkinGunButton.
+-- O botao ativa/desativa o aimbot e o keybutton permite definir um atalho.
 
-	-- LocalScript para ficar dentro de PumpkinGunButton.
-	-- O botao ativa/desativa o aimbot e o keybutton permite definir um atalho.
-	
-	local Players = game:GetService("Players")
-	local ReplicatedStorage = game:GetService("ReplicatedStorage")
-	local RunService = game:GetService("RunService")
-	local UserInputService = game:GetService("UserInputService")
-	
-	local button = script.Parent
-	local player = assert(Players.LocalPlayer, "Execute no cliente Roblox")
-	local env = type(getgenv) == "function" and getgenv() or _G
-	
-	if type(env.RoVibesAimPanel) == "table" and type(env.RoVibesAimPanel.Shutdown) == "function" then
-		pcall(env.RoVibesAimPanel.Shutdown)
-		env.RoVibesAimPanel = nil
-	end
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local OWNER = "PumpkinGunAimbot"
-	local CONFIG = {
-		AimInterval = 0.1,
-		ProjectileTravel = 0.1,
-		ShotCooldown = 0.25,
-	}
-	
-	local state = {
-		alive = true,
-		active = false,
-		featureConns = {},
-		touchPosition = nil,
-		touchAt = 0,
-		aimClock = 0,
-		lastShot = -math.huge,
-	}
-	
-	local keyButton = button:FindFirstChild("keybutton", true)
-		or button:FindFirstChild("keybuton", true)
-		or button:FindFirstChild("key", true)
-		or button:FindFirstChild("tecla", true)
-	
-	local originalColor = button.BackgroundColor3
-	local activeColor = Color3.fromRGB(0, 170, 0)
-	
-	local activeState = env.RoVibesPumpkinAimbotActive == true
-	local chosenKey = nil
-	local capturingKey = false
-	local changingKeyText = false
-	local warningSequence = 0
-	
-	local function connectFeature(signal, callback)
-		local connection = signal:Connect(callback)
-		state.featureConns[#state.featureConns + 1] = connection
-		return connection
-	end
-	
-	local function disconnectFeatures()
-		for _, connection in ipairs(state.featureConns) do
-			pcall(function()
-				connection:Disconnect()
-			end)
-		end
-		table.clear(state.featureConns)
-	end
-	
-	local function pumpkinRemote()
-		local features = ReplicatedStorage:FindFirstChild("Features")
-		local gun = features and features:FindFirstChild("PumpkinGun")
-		local remotes = gun and gun:FindFirstChild("Remotes")
-		local action = remotes and remotes:FindFirstChild("Action")
-		return action and action:IsA("RemoteEvent") and action or nil
-	end
-	
-	local function heldGun()
-		local character = player.Character
-		local tool = character and character:FindFirstChild("PumpkinGun")
-		return tool and tool:IsA("Tool") and tool or nil
-	end
-	
-	local function targetPart(character)
-		return character and (
-			character:FindFirstChild("UpperTorso")
-				or character:FindFirstChild("Torso")
-				or character:FindFirstChild("HumanoidRootPart")
-		)
-	end
-	
-	local function cursor(camera)
-		if UserInputService.TouchEnabled and state.touchPosition and os.clock() - state.touchAt < 0.3 then
-			return state.touchPosition
-		end
-		return UserInputService.MouseEnabled and UserInputService:GetMouseLocation() or camera.ViewportSize * 0.5
-	end
-	
-	local function chooseTarget()
-		local camera = workspace.CurrentCamera
-		if not camera then
-			return nil
-		end
-	
-		local mouse = cursor(camera)
-		local chosen, distance = nil, math.huge
-		for _, other in ipairs(Players:GetPlayers()) do
-			if other ~= player and other.Character then
-				local humanoid = other.Character:FindFirstChildOfClass("Humanoid")
-				local part = targetPart(other.Character)
-				if part and humanoid and humanoid.Health > 0 then
-					local point, visible = camera:WorldToViewportPoint(part.Position)
-					if visible and point.Z > 0 then
-						local offset = (Vector2.new(point.X, point.Y) - mouse).Magnitude
-						if offset < distance then
-							chosen, distance = other, offset
-						end
-					end
-				end
-			end
-		end
-		return chosen
-	end
-	
-	local function predict(other)
-		local character = other and other.Character
-		local part = targetPart(character)
-		if not part then
-			return nil
-		end
-	
-		local rootPart = character:FindFirstChild("HumanoidRootPart") or part
-		local velocity = rootPart.AssemblyLinearVelocity
-		return part.Position + Vector3.new(
-			velocity.X,
-			math.clamp(velocity.Y, -20, 20) * 0.5,
-			velocity.Z
-		) * CONFIG.ProjectileTravel
-	end
-	
-	local function clearMark()
-		if state.mark then
-			state.mark:Destroy()
-			state.mark = nil
-		end
-		state.marked = nil
-	end
-	
-	local function mark(other)
-		if other == state.marked and state.mark and state.mark.Parent and state.mark.Adornee == other.Character then
-			return
-		end
-	
-		clearMark()
-		if not other or not other.Character then
-			return
-		end
-	
-		state.marked = other
-		state.mark = Instance.new("Highlight")
-		state.mark.Name = "HPXPumpkinTarget"
-		state.mark.Adornee = other.Character
-		state.mark.FillColor = Color3.new(1, 1, 1)
-		state.mark.FillTransparency = 0.55
-		state.mark.OutlineColor = Color3.new(1, 1, 1)
-		state.mark.OutlineTransparency = 0
-		state.mark.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
-		state.mark.Parent = workspace
-	end
-	
-	local function shoot()
-		if not state.alive or not state.active or not heldGun() then
-			return
-		end
-		if os.clock() - state.lastShot < CONFIG.ShotCooldown then
-			return
-		end
-	
-		local action = pumpkinRemote()
-		if not action then
-			warn("[HPX PumpkinGun] Remote da PumpkinGun nao encontrado")
-			return
-		end
-	
-		local target = chooseTarget()
-		local point = target and predict(target)
-		if not point then
-			return
-		end
-	
-		local ok, err = pcall(function()
-			action:FireServer("Fire", point, 1)
-		end)
-		if ok then
-			state.lastShot = os.clock()
-		else
-			warn("[HPX PumpkinGun] Falha no disparo: " .. tostring(err))
-		end
-	end
-	
-	local function bindTool(tool)
-		if not tool or not tool:IsA("Tool") or tool.Name ~= "PumpkinGun" then
-			return
-		end
-		connectFeature(tool.Activated, shoot)
-		connectFeature(tool.Unequipped, clearMark)
-	end
-	
-	local function watchCharacter(character)
-		if not character then
-			return
-		end
-		connectFeature(character.ChildAdded, bindTool)
-		bindTool(character:FindFirstChild("PumpkinGun"))
-	end
-	
-	local function setButton(active)
-		button.BackgroundColor3 = active and activeColor or originalColor
-		button:SetAttribute("HPXPumpkinAimbotActive", active)
-	end
-	
-	local function keyName(keyCode)
-		if not keyCode then
-			return nil
-		end
-		local numberNames = {
-			Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
-			Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9",
-		}
-		return numberNames[keyCode.Name] or keyCode.Name
-	end
-	
-	local function parseKey(text)
-		local value = string.upper((text or ""):sub(1, 1))
-		if #value ~= 1 then
-			return nil
-		end
-	
-		local code = string.byte(value)
-		if code >= 48 and code <= 57 then
-			local names = { "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine" }
-			return Enum.KeyCode[names[code - 47]]
-		end
-		if code >= 65 and code <= 90 then
-			return Enum.KeyCode[value]
-		end
-		return nil
-	end
-	
-	local function refreshKeyText()
-		if not keyButton or not keyButton.Parent then
-			return
-		end
-		changingKeyText = true
-		keyButton.Text = chosenKey and keyName(chosenKey) or "-"
-		changingKeyText = false
-	end
-	
-	local function setKey(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-	
-		local visibleName = keyName(keyCode)
-		local owner = _G.HPX_Atalhos[visibleName]
-		if owner and owner ~= OWNER then
-			warningSequence += 1
-			local sequence = warningSequence
-			if keyButton then
-				changingKeyText = true
-				keyButton.Text = "USADA"
-				changingKeyText = false
-			end
-			task.delay(1.2, function()
-				if sequence == warningSequence then
-					refreshKeyText()
-				end
-			end)
-			return false
-		end
-	
-		if chosenKey then
-			local oldName = keyName(chosenKey)
-			if _G.HPX_Atalhos[oldName] == OWNER then
-				_G.HPX_Atalhos[oldName] = nil
-			end
-		end
-	
-		chosenKey = keyCode
-		_G.HPX_Atalhos[visibleName] = OWNER
-		capturingKey = false
-		refreshKeyText()
-		if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
-			keyButton:ReleaseFocus()
-		end
-		return true
-	end
-	
-	local function setActive(active)
-		disconnectFeatures()
-		clearMark()
-		activeState = active == true
-		state.active = activeState
-		state.aimClock = 0
-		env.RoVibesPumpkinAimbotActive = activeState
-	
-		if activeState then
-			connectFeature(player.CharacterAdded, watchCharacter)
-			watchCharacter(player.Character)
-			connectFeature(UserInputService.TouchStarted, function(touch, processed)
-				if not processed then
-					state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
-					state.touchAt = os.clock()
-				end
-			end)
-			connectFeature(UserInputService.TouchMoved, function(touch)
-				state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
-				state.touchAt = os.clock()
-			end)
-			connectFeature(RunService.RenderStepped, function(deltaTime)
-				state.aimClock += deltaTime
-				if state.aimClock < CONFIG.AimInterval then
-					return
-				end
-				state.aimClock = 0
-				if heldGun() then
-					mark(chooseTarget())
-				else
-					clearMark()
-				end
-			end)
-		end
-	
-		setButton(activeState)
-	end
-	
-	local function shutdown()
-		if not state.alive then
-			return
-		end
-		state.alive = false
-		setActive(false)
-		clearMark()
-	
-		if chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-			_G.HPX_Atalhos[keyName(chosenKey)] = nil
-		end
-	end
-	
-	button.Activated:Connect(function()
-		if not capturingKey then
-			setActive(not activeState)
-		end
-	end)
-	
-	if keyButton and keyButton:IsA("TextBox") then
-		keyButton.TextEditable = true
-		keyButton.ClearTextOnFocus = false
-		local initialKey = parseKey(keyButton.Text)
-		if initialKey then
-			setKey(initialKey)
-		end
-	
-		keyButton:GetPropertyChangedSignal("Text"):Connect(function()
-			if changingKeyText then
-				return
-			end
-			local first = string.upper((keyButton.Text or ""):sub(1, 1))
-			local keyCode = parseKey(first)
-			changingKeyText = true
-			keyButton.Text = keyCode and first or ""
-			changingKeyText = false
-			if keyCode then
-				setKey(keyCode)
-			end
-		end)
-		keyButton.FocusLost:Connect(refreshKeyText)
-	elseif keyButton and keyButton:IsA("TextButton") then
-		local initialKey = parseKey(keyButton.Text)
-		if initialKey then
-			setKey(initialKey)
-		end
-		keyButton.Activated:Connect(function()
-			capturingKey = true
-			keyButton.Text = "..."
-		end)
-	end
-	
-	UserInputService.InputBegan:Connect(function(input, gameProcessed)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-	
-		if capturingKey then
-			if input.KeyCode == Enum.KeyCode.Escape then
-				capturingKey = false
-				refreshKeyText()
-			else
-				setKey(input.KeyCode)
-			end
-			return
-		end
-	
-		if gameProcessed or UserInputService:GetFocusedTextBox() then
-			return
-		end
-		if chosenKey and input.KeyCode == chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-			setActive(not activeState)
-		end
-	end)
-	
-	button.Destroying:Connect(shutdown)
-	setActive(activeState)
-	
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local UserInputService = game:GetService("UserInputService")
+
+local player = assert(Players.LocalPlayer, "Execute no cliente Roblox")
+local env = type(getgenv) == "function" and getgenv() or _G
+
+local button = script.Parent
+if not button or not button:IsA("GuiButton") then
+    warn("[HPX PumpkinGun] O script precisa ficar dentro de PumpkinGunButton.")
+    return
+end
+if type(env.RoVibesAimPanel) == "table" and type(env.RoVibesAimPanel.Shutdown) == "function" then
+    pcall(env.RoVibesAimPanel.Shutdown)
+    env.RoVibesAimPanel = nil
+end
+
+_G.HPX_Atalhos = _G.HPX_Atalhos or {}
+local OWNER = "PumpkinGunAimbot"
+local CONFIG = {
+    ProjectileTravel = 0.1,
+    ShotCooldown = 0.25,
+    TargetInterval = 0.08,
+    CrosshairTexture = "rbxassetid://8360620314",
+    CrosshairColor = Color3.fromRGB(255, 45, 45),
+    CrosshairSize = 40,
+    CrosshairPulseSpeed = 4,
+    CrosshairPulseScale = 0.14,
+    CrosshairDepth = 0.12,
+}
+
+local state = {
+    alive = true,
+    active = false,
+    featureConns = {},
+    touchPosition = nil,
+    touchAt = 0,
+    tool = nil,
+    action = nil,
+    lastShot = -math.huge,
+    crosshair = nil,
+    crosshairPart = nil,
+    crosshairTarget = nil,
+    outline = nil,
+    targetClock = 0,
+}
+
+local keyButton = button:FindFirstChild("keybutton", true)
+    or button:FindFirstChild("keybuton", true)
+    or button:FindFirstChild("key", true)
+    or button:FindFirstChild("tecla", true)
+
+local originalColor = button.BackgroundColor3
+local activeColor = Color3.fromRGB(0, 170, 0)
+local activeState = env.RoVibesPumpkinAimbotActive == true
+local chosenKey = nil
+local capturingKey = false
+local changingKeyText = false
+local warningSequence = 0
+
+local function connectFeature(signal, callback)
+    local connection = signal:Connect(callback)
+    state.featureConns[#state.featureConns + 1] = connection
+    return connection
+end
+
+local function disconnectFeatures()
+    for _, connection in ipairs(state.featureConns) do
+        pcall(function()
+            connection:Disconnect()
+        end)
+    end
+    table.clear(state.featureConns)
+end
+
+local function getPumpkinRemote()
+    if state.action and state.action.Parent then
+        return state.action
+    end
+
+    local features = ReplicatedStorage:FindFirstChild("Features")
+    local gun = features and features:FindFirstChild("PumpkinGun")
+    local remotes = gun and gun:FindFirstChild("Remotes")
+    local action = remotes and remotes:FindFirstChild("Action")
+    state.action = action and action:IsA("RemoteEvent") and action or nil
+    return state.action
+end
+
+local function heldGun()
+    local character = player.Character
+    if state.tool and state.tool.Parent == character then
+        return state.tool
+    end
+
+    local tool = character and character:FindFirstChild("PumpkinGun")
+    state.tool = tool and tool:IsA("Tool") and tool or nil
+    return state.tool
+end
+
+local function targetPart(character)
+    if not character then
+        return nil
+    end
+    return character:FindFirstChild("UpperTorso")
+        or character:FindFirstChild("Torso")
+        or character:FindFirstChild("HumanoidRootPart")
+        or character:FindFirstChild("Head")
+        or character.PrimaryPart
+        or character:FindFirstChildWhichIsA("BasePart", true)
+end
+
+local function cursor(camera)
+    if UserInputService.TouchEnabled and state.touchPosition and os.clock() - state.touchAt < 0.3 then
+        return state.touchPosition
+    end
+    if UserInputService.MouseEnabled then
+        return UserInputService:GetMouseLocation()
+    end
+    return camera.ViewportSize * 0.5
+end
+
+local function removeCrosshair()
+    if state.crosshair then
+        state.crosshair:Destroy()
+    end
+    if state.outline then
+        state.outline:Destroy()
+    end
+    state.crosshair = nil
+    state.crosshairPart = nil
+    state.crosshairTarget = nil
+    state.outline = nil
+end
+
+local function playerFromInstance(instance)
+    while instance and instance ~= workspace do
+        if instance:IsA("Model") then
+            local other = Players:GetPlayerFromCharacter(instance)
+            local character = other and other.Character
+            local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+            if other and other ~= player and humanoid and humanoid.Health > 0 then
+                return other
+            end
+        end
+        instance = instance.Parent
+    end
+    return nil
+end
+
+local function hoveredPlayer()
+    local ok, target = pcall(function()
+        return player:GetMouse().Target
+    end)
+    local direct = ok and playerFromInstance(target)
+    if direct then
+        return direct
+    end
+    return nil
+end
+local function animateCrosshair()
+    local billboard = state.crosshair
+    local camera = workspace.CurrentCamera
+    if not billboard or not billboard.Parent or not camera then
+        return
+    end
+
+    local pulse = math.sin(os.clock() * CONFIG.CrosshairPulseSpeed)
+    local scale = 1 + pulse * CONFIG.CrosshairPulseScale
+    local size = CONFIG.CrosshairSize * scale
+    billboard.Size = UDim2.fromOffset(size, size)
+    billboard.ExtentsOffsetWorldSpace = camera.CFrame.LookVector * (pulse * CONFIG.CrosshairDepth)
+end
+
+local function updateCrosshair(deltaTime)
+    local gun = state.active and heldGun() or nil
+
+    if not state.active or not gun then
+        removeCrosshair()
+        return
+    end
+
+    state.targetClock += deltaTime or (1 / 60)
+    if state.targetClock < CONFIG.TargetInterval then
+        animateCrosshair()
+        return
+    end
+    state.targetClock = 0
+
+    local other = hoveredPlayer()
+    local part = targetPart(other and other.Character)
+    if not other or not part then
+        removeCrosshair()
+        return
+    end
+
+    if state.crosshair and state.crosshair.Parent and state.crosshair.Adornee == part then
+        animateCrosshair()
+        return
+    end
+
+    removeCrosshair()
+    local playerGui = player:FindFirstChildOfClass("PlayerGui")
+    if not playerGui then
+        return
+    end
+
+    local billboard = Instance.new("BillboardGui")
+    billboard.Name = "HPXPumpkinCrosshair"
+    billboard.Adornee = part
+    billboard.AlwaysOnTop = true
+    billboard.LightInfluence = 0
+    billboard.MaxDistance = 1000
+    billboard.Size = UDim2.fromOffset(CONFIG.CrosshairSize, CONFIG.CrosshairSize)
+    billboard.Parent = playerGui
+
+    local image = Instance.new("ImageLabel")
+    image.Name = "Crosshair"
+    image.BackgroundTransparency = 1
+    image.Size = UDim2.fromScale(1, 1)
+    image.Image = CONFIG.CrosshairTexture
+    image.ImageColor3 = CONFIG.CrosshairColor
+    image.ScaleType = Enum.ScaleType.Fit
+    image.Parent = billboard
+
+    local outline = Instance.new("Highlight")
+    outline.Name = "HPXPumpkinTargetOutline"
+    outline.Adornee = other.Character
+    outline.FillTransparency = 1
+    outline.OutlineColor = CONFIG.CrosshairColor
+    outline.OutlineTransparency = 0
+    outline.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+    outline.Parent = playerGui
+
+    state.crosshair = billboard
+    state.crosshairPart = part
+    state.crosshairTarget = other
+    state.outline = outline
+    animateCrosshair()
+end
+
+local function chooseTarget()
+    local camera = workspace.CurrentCamera
+    if not camera then
+        return nil
+    end
+
+    local hovered = state.crosshairTarget or hoveredPlayer()
+    if hovered then
+        return hovered
+    end
+
+    local mouse = cursor(camera)
+    local chosen, distanceSquared = nil, math.huge
+    for _, other in ipairs(Players:GetPlayers()) do
+        if other ~= player then
+            local character = other.Character
+            local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+            local part = targetPart(character)
+            if part and humanoid and humanoid.Health > 0 then
+                local point, visible = camera:WorldToScreenPoint(part.Position)
+                if visible and point.Z > 0 then
+                    local dx = point.X - mouse.X
+                    local dy = point.Y - mouse.Y
+                    local distance = dx * dx + dy * dy
+                    if distance < distanceSquared then
+                        chosen, distanceSquared = other, distance
+                    end
+                end
+            end
+        end
+    end
+    return chosen
+end
+
+local function predict(other)
+    local character = other and other.Character
+    local part = targetPart(character)
+    if not part then
+        return nil
+    end
+
+    local rootPart = character:FindFirstChild("HumanoidRootPart") or part
+    local velocity = rootPart.AssemblyLinearVelocity
+    return part.Position + Vector3.new(
+        velocity.X,
+        math.clamp(velocity.Y, -20, 20) * 0.5,
+        velocity.Z
+    ) * CONFIG.ProjectileTravel
+end
+
+local function shoot()
+    if not state.alive or not state.active or not heldGun() then
+        return
+    end
+
+    local now = os.clock()
+    if now - state.lastShot < CONFIG.ShotCooldown then
+        return
+    end
+
+    local action = getPumpkinRemote()
+    if not action then
+        warn("[HPX PumpkinGun] Remote da PumpkinGun nao encontrado")
+        return
+    end
+
+    local target = chooseTarget()
+    local point = target and predict(target)
+    if not point then
+        return
+    end
+
+    local ok, err = pcall(function()
+        action:FireServer("Fire", point, 1)
+    end)
+    if ok then
+        state.lastShot = now
+    else
+        warn("[HPX PumpkinGun] Falha no disparo: " .. tostring(err))
+    end
+end
+
+local function bindTool(tool)
+    if not tool or not tool:IsA("Tool") or tool.Name ~= "PumpkinGun" then
+        return
+    end
+    state.tool = tool
+    connectFeature(tool.Activated, shoot)
+    connectFeature(tool.Unequipped, function()
+        state.tool = nil
+    end)
+end
+
+local function watchCharacter(character)
+    state.tool = nil
+    state.action = nil
+    if not character then
+        return
+    end
+    connectFeature(character.ChildAdded, bindTool)
+    bindTool(character:FindFirstChild("PumpkinGun"))
+end
+
+local function setButton(active)
+    button.BackgroundColor3 = active and activeColor or originalColor
+    button:SetAttribute("HPXPumpkinAimbotActive", active)
+end
+
+local function keyName(keyCode)
+    if not keyCode then
+        return nil
+    end
+    local numberNames = {
+        Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
+        Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9",
+    }
+    return numberNames[keyCode.Name] or keyCode.Name
+end
+
+local function parseKey(text)
+    local value = string.upper((text or ""):sub(1, 1))
+    if #value ~= 1 then
+        return nil
+    end
+
+    local code = string.byte(value)
+    if code >= 48 and code <= 57 then
+        local names = { "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine" }
+        return Enum.KeyCode[names[code - 47]]
+    end
+    if code >= 65 and code <= 90 then
+        return Enum.KeyCode[value]
+    end
+    return nil
+end
+
+local function refreshKeyText()
+    if not keyButton or not keyButton.Parent then
+        return
+    end
+    changingKeyText = true
+    keyButton.Text = chosenKey and keyName(chosenKey) or "-"
+    changingKeyText = false
+end
+
+local function setKey(keyCode)
+    if not keyCode or keyCode == Enum.KeyCode.Unknown then
+        return false
+    end
+
+    local visibleName = keyName(keyCode)
+    local owner = _G.HPX_Atalhos[visibleName]
+    if owner and owner ~= OWNER then
+        warningSequence += 1
+        local sequence = warningSequence
+        if keyButton then
+            changingKeyText = true
+            keyButton.Text = "USADA"
+            changingKeyText = false
+        end
+        task.delay(1.2, function()
+            if sequence == warningSequence then
+                refreshKeyText()
+            end
+        end)
+        return false
+    end
+
+    if chosenKey then
+        local oldName = keyName(chosenKey)
+        if _G.HPX_Atalhos[oldName] == OWNER then
+            _G.HPX_Atalhos[oldName] = nil
+        end
+    end
+
+    chosenKey = keyCode
+    _G.HPX_Atalhos[visibleName] = OWNER
+    capturingKey = false
+    refreshKeyText()
+    if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
+        keyButton:ReleaseFocus()
+    end
+    return true
+end
+
+local function setActive(active)
+    disconnectFeatures()
+    removeCrosshair()
+    state.targetClock = 0
+    activeState = active == true
+    state.active = activeState
+    env.RoVibesPumpkinAimbotActive = activeState
+
+    if activeState then
+        connectFeature(player.CharacterAdded, watchCharacter)
+        task.spawn(function()
+            while state.alive and state.active do
+                updateCrosshair(CONFIG.TargetInterval)
+                task.wait(CONFIG.TargetInterval)
+            end
+            removeCrosshair()
+        end)
+        watchCharacter(player.Character)
+        connectFeature(UserInputService.TouchStarted, function(touch, processed)
+            if not processed then
+                state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
+                state.touchAt = os.clock()
+            end
+        end)
+        connectFeature(UserInputService.TouchMoved, function(touch)
+            state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
+            state.touchAt = os.clock()
+        end)
+    end
+
+    setButton(activeState)
+end
+
+local function shutdown()
+    if not state.alive then
+        return
+    end
+    state.alive = false
+    setActive(false)
+
+    if chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
+        _G.HPX_Atalhos[keyName(chosenKey)] = nil
+    end
+end
+
+button.Activated:Connect(function()
+    if not capturingKey then
+        setActive(not activeState)
+    end
+end)
+
+if keyButton and keyButton:IsA("TextBox") then
+    keyButton.TextEditable = true
+    keyButton.ClearTextOnFocus = false
+    local initialKey = parseKey(keyButton.Text)
+    if initialKey then
+        setKey(initialKey)
+    end
+
+    keyButton:GetPropertyChangedSignal("Text"):Connect(function()
+        if changingKeyText then
+            return
+        end
+        local first = string.upper((keyButton.Text or ""):sub(1, 1))
+        local keyCode = parseKey(first)
+        changingKeyText = true
+        keyButton.Text = keyCode and first or ""
+        changingKeyText = false
+        if keyCode then
+            setKey(keyCode)
+        end
+    end)
+    keyButton.FocusLost:Connect(refreshKeyText)
+elseif keyButton and keyButton:IsA("TextButton") then
+    local initialKey = parseKey(keyButton.Text)
+    if initialKey then
+        setKey(initialKey)
+    end
+    keyButton.Activated:Connect(function()
+        capturingKey = true
+        keyButton.Text = "..."
+    end)
+end
+
+UserInputService.InputBegan:Connect(function(input, gameProcessed)
+    if input.UserInputType ~= Enum.UserInputType.Keyboard then
+        return
+    end
+
+    if capturingKey then
+        if input.KeyCode == Enum.KeyCode.Escape then
+            capturingKey = false
+            refreshKeyText()
+        else
+            setKey(input.KeyCode)
+        end
+        return
+    end
+
+    if gameProcessed or UserInputService:GetFocusedTextBox() then
+        return
+    end
+    if chosenKey and input.KeyCode == chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
+        setActive(not activeState)
+    end
+end)
+
+
+button.Destroying:Connect(shutdown)
+setActive(activeState)
 end
 local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.LocalScript
     local script = Instance.new("LocalScript")
@@ -6067,7 +6234,7 @@ local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		container.Parent = script.Parent.Parent
 	end
 	
-	-- Coletar itens que s„o clones reais de banner (tÍm labels Apelido e/or Nome)
+	-- Coletar itens que s√£o clones reais de banner (t√™m labels Apelido e/or Nome)
 	local function coletarItens()
 		local itens = {}
 		for _, obj in ipairs(container:GetChildren()) do
@@ -6150,7 +6317,7 @@ local function ZXPCECZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local verButton = script.Parent
 	local playerSelecionadoValue = stalkerFrame:FindFirstChild("PlayerSelecionado")
 	
-	-- Salva a cor original do bot„o
+	-- Salva a cor original do bot√£o
 	local corOriginal = verButton.BackgroundColor3
 	
 	if not playerSelecionadoValue then
@@ -6287,7 +6454,7 @@ local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local LocalPlayer = Players.LocalPlayer
 	local button = script.Parent
 	
-	-- Salva a cor original do bot„o
+	-- Salva a cor original do bot√£o
 	local corOriginal = button.BackgroundColor3
 	
 	local cmdsFolder = button.Parent
@@ -6538,7 +6705,7 @@ local function UJJS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	
 	local playerSelecionadoValue = stalkerFrame:WaitForChild("PlayerSelecionado")
 	
-	-- Salva a cor original do bot„o
+	-- Salva a cor original do bot√£o
 	local corOriginal = tpButton.BackgroundColor3
 	
 	-- Cor quando ativado/clicado
@@ -6557,7 +6724,7 @@ local function UJJS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		local alvo = Players:FindFirstChild(nomePlayer)
 	
 		if not alvo then
-			warn("Player n„o encontrado")
+			warn("Player n√£o encontrado")
 			return
 		end
 	
@@ -7829,7 +7996,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if not content:match("%S") then return end
 		if http then
 			if not ensureSession() then
-				typing.Text = "Sem conex„o com o chat. Tente novamente."
+				typing.Text = "Sem conex√£o com o chat. Tente novamente."
 				return
 			end
 			local data, code = api("POST", "/api/chat/messages", { message = content }, true)
@@ -7859,12 +8026,22 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		addMessage(userId, displayName, content)
 		notifyMessage(userId, displayName, content)
 	end)
+
+	local function chatVisible()
+		local node = chat
+		while node do
+			if node:IsA("GuiObject") and not node.Visible then return false end
+			if node:IsA("LayerCollector") and not node.Enabled then return false end
+			node = node.Parent
+		end
+		return true
+	end
 	
 	if http then
 		task.spawn(function()
 			while chat.Parent do
-				if ensureSession() then refresh() end
-				task.wait(3)
+				if chatVisible() and ensureSession() then refresh() end
+				task.wait(chatVisible() and 3 or 8)
 			end
 			if token then api("POST", "/api/presence/end", {}, true) end
 		end)
@@ -7908,8 +8085,8 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
         return req(obj)
     end
 
-	-- Vers„o independente, escrita para este painel.
-	-- LocalScript dentro do bot„o; TextButton/TextBox 'tecla' para o atalho.
+	-- Vers√£o independente, escrita para este painel.
+	-- LocalScript dentro do bot√£o; TextButton/TextBox 'tecla' para o atalho.
 	
 	local Players = game:GetService('Players')
 	local UIS = game:GetService('UserInputService')
@@ -7922,13 +8099,13 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		or button:FindFirstChild('key')
 		or button.Parent:FindFirstChild('atalhotempoButton')
 	
-	assert(button:IsA('GuiButton'), 'Coloque este LocalScript dentro do bot„o.')
+	assert(button:IsA('GuiButton'), 'Coloque este LocalScript dentro do bot√£o.')
 	
 	local HISTORY_SECONDS = 30
 	local RECORD_FPS = 30
 	local REWIND_SPEED = 1
 	
-	-- Vazio: usa as animaÁıes que j· existem no personagem.
+	-- Vazio: usa as anima√ß√µes que j√° existem no personagem.
 	local CUSTOM_WALK_ID = ''
 	
 	local OWNER = 'VoltarNoTempo'
@@ -7958,7 +8135,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local walkId, jumpId, fallId
 	
 	---------------------------------------------------
-	-- CONEX’ES
+	-- CONEX√ïES
 	---------------------------------------------------
 	
 	local function connect(signal, callback)
@@ -7968,7 +8145,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	---------------------------------------------------
-	-- BOT√O
+	-- BOT√ÉO
 	---------------------------------------------------
 	
 	local function refreshButton()
@@ -7999,7 +8176,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	---------------------------------------------------
-	-- HIST”RICO
+	-- HIST√ìRICO
 	---------------------------------------------------
 	
 	local function physical(i)
@@ -8027,7 +8204,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	---------------------------------------------------
-	-- ANIMA«’ES
+	-- ANIMA√á√ïES
 	---------------------------------------------------
 	
 	local function stopVisual()
@@ -8097,7 +8274,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			animationCache[id] = entry
 	
 			if not ok then
-				warn('[TEMPO] N„o foi possÌvel carregar animaÁ„o:', id, track)
+				warn('[TEMPO] N√£o foi poss√≠vel carregar anima√ß√£o:', id, track)
 			end
 		end
 	
@@ -8334,7 +8511,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	---------------------------------------------------
-	-- COME«AR A VOLTAR
+	-- COME√áAR A VOLTAR
 	---------------------------------------------------
 	
 	local function start()
@@ -8361,7 +8538,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			humanoid:FindFirstChildOfClass('Animator')
 	
 		if not animator then
-			warn('[TEMPO] Animator n„o encontrado.')
+			warn('[TEMPO] Animator n√£o encontrado.')
 			return
 		end
 	
@@ -8498,7 +8675,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	
 		local nome = code.Name
 	
-		-- somente uma letra ou n˙mero
+		-- somente uma letra ou n√∫mero
 		if #nome ~= 1 then
 			return false
 		end
@@ -8520,7 +8697,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	
 		choosing = false
 	
-		-- tecla usada em outro bot„o
+		-- tecla usada em outro bot√£o
 		if owner and owner ~= OWNER then
 	
 			label('USADA')
@@ -8587,7 +8764,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			writing = false
 		end)
 	
-		-- N√O DEIXA DIGITAR MAIS DE UMA TECLA
+		-- N√ÉO DEIXA DIGITAR MAIS DE UMA TECLA
 		connect(
 			shortcut:GetPropertyChangedSignal('Text'),
 			function()
@@ -8652,7 +8829,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	
 	---------------------------------------------------
-	-- SEGURAR BOT√O = VOLTAR
+	-- SEGURAR BOT√ÉO = VOLTAR
 	---------------------------------------------------
 	
 	connect(button.InputBegan, function(input)
@@ -8675,7 +8852,7 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end)
 	
 	---------------------------------------------------
-	-- SOLTAR BOT√O = PARAR
+	-- SOLTAR BOT√ÉO = PARAR
 	---------------------------------------------------
 	
 	connect(button.InputEnded, function(input)
@@ -8757,12 +8934,12 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end)
 	
 	---------------------------------------------------
-	-- GRAVA«√O AUTOM¡TICA
+	-- GRAVA√á√ÉO AUTOM√ÅTICA
 	---------------------------------------------------
 	
 	connect(RunService.PostSimulation, function(dt)
 	
-		-- agora n„o precisa clicar para ativar a gravaÁ„o
+		-- agora n√£o precisa clicar para ativar a grava√ß√£o
 		if rewinding
 			or not root
 			or not root.Parent
@@ -8849,7 +9026,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	local OWNER = "ClickTP"
 	
 	---------------------------------------------------
-	-- REFER NCIAS
+	-- REFER√äNCIAS
 	---------------------------------------------------
 	
 	local clickTpButton = script.Parent
@@ -8865,7 +9042,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		or clickTpButton:FindFirstChild("tecla")
 	
 	---------------------------------------------------
-	-- VARI¡VEIS
+	-- VARI√ÅVEIS
 	---------------------------------------------------
 	
 	local clickTpAtivado = false
@@ -8882,7 +9059,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	local corAtiva = Color3.fromRGB(0, 170, 0)
 	
 	---------------------------------------------------
-	-- ATUALIZAR BOT√O
+	-- ATUALIZAR BOT√ÉO
 	---------------------------------------------------
 	
 	local function atualizarBotao()
@@ -9064,7 +9241,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	end
 	
 	---------------------------------------------------
-	-- BOT√O CLICK TP
+	-- BOT√ÉO CLICK TP
 	---------------------------------------------------
 	
 	clickTpButton.MouseButton1Click:Connect(function()
@@ -9176,7 +9353,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		end
 	
 		---------------------------------------------------
-		-- N√O ATIVAR ENQUANTO DIGITA
+		-- N√ÉO ATIVAR ENQUANTO DIGITA
 		---------------------------------------------------
 	
 		if gameProcessed then
@@ -9211,7 +9388,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	
 		-- CORRIGIDO:
 		-- GetGuiObjectsAtPosition pertence ao PlayerGui,
-		-- n„o ao GuiService.
+		-- n√£o ao GuiService.
 	
 		local objetos = playerGui:GetGuiObjectsAtPosition(
 			posicao.X,
@@ -9279,7 +9456,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		end
 	
 		---------------------------------------------------
-		-- IGNORAR DIGITA«√O
+		-- IGNORAR DIGITA√á√ÉO
 		---------------------------------------------------
 	
 		if UserInputService:GetFocusedTextBox() then
@@ -9287,7 +9464,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		end
 	
 		---------------------------------------------------
-		-- N√O TELEPORTAR AO CLICAR NA GUI
+		-- N√ÉO TELEPORTAR AO CLICAR NA GUI
 		---------------------------------------------------
 	
 		if clicouNaInterface() then
@@ -9312,7 +9489,7 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		end
 	
 		---------------------------------------------------
-		-- POSI«√O DO MOUSE
+		-- POSI√á√ÉO DO MOUSE
 		---------------------------------------------------
 	
 		local hit = mouse.Hit
@@ -9384,7 +9561,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
 	
 	---------------------------------------------------
-	-- REFER NCIAS
+	-- REFER√äNCIAS
 	---------------------------------------------------
 	
 	local espButton = script.Parent
@@ -9395,7 +9572,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		or movi:FindFirstChild("BindButton")
 	
 	---------------------------------------------------
-	-- VARI¡VEIS
+	-- VARI√ÅVEIS
 	---------------------------------------------------
 	
 	local espAtivo = false
@@ -9408,7 +9585,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	local renderConnection
 	
 	---------------------------------------------------
-	-- CONFIGURA«’ES
+	-- CONFIGURA√á√ïES
 	---------------------------------------------------
 	
 	local MARKER_SIZE = 24
@@ -9418,20 +9595,20 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	local DISTANCIA_MAXIMA = 120
 	
 	---------------------------------------------------
-	-- COR ORIGINAL DO BOT√O
+	-- COR ORIGINAL DO BOT√ÉO
 	---------------------------------------------------
 	
 	local corOriginal = espButton.BackgroundColor3
 	local corAtiva = Color3.fromRGB(0, 170, 0)
 	
 	---------------------------------------------------
-	-- BOT’ES
+	-- BOT√ïES
 	---------------------------------------------------
 	
 	local function atualizarBotoes()
 	
-		-- N„o altera mais o texto do bot„o,
-		-- porque vocÍ j· tem um Label com o nome.
+		-- N√£o altera mais o texto do bot√£o,
+		-- porque voc√™ j√° tem um Label com o nome.
 	
 		if espAtivo then
 			espButton.BackgroundColor3 = corAtiva
@@ -9592,7 +9769,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	end
 	
 	---------------------------------------------------
-	-- PEGAR POSI«√O ACIMA DA CABE«A
+	-- PEGAR POSI√á√ÉO ACIMA DA CABE√áA
 	---------------------------------------------------
 	
 	local function getPosicaoAcimaDaCabeca(char)
@@ -9768,7 +9945,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	end
 	
 	---------------------------------------------------
-	-- BOT√O ESP
+	-- BOT√ÉO ESP
 	---------------------------------------------------
 	
 	espButton.MouseButton1Click:Connect(function()
@@ -9778,7 +9955,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	end)
 	
 	---------------------------------------------------
-	-- BOT√O ATALHO - IGUAL AO BOT√O CORRER
+	-- BOT√ÉO ATALHO - IGUAL AO BOT√ÉO CORRER
 	---------------------------------------------------
 	
 	if bindButton and bindButton:IsA("TextBox") then
@@ -9821,7 +9998,7 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	UserInputService.InputBegan:Connect(function(input, gameProcessed)
 		if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
 	
-		-- SeleÁ„o por TextButton (TextBox usa mudanÁa de Text acima)
+		-- Sele√ß√£o por TextButton (TextBox usa mudan√ßa de Text acima)
 		if escolhendoTecla and bindButton and not bindButton:IsA("TextBox") then
 			if input.KeyCode == Enum.KeyCode.Escape then
 				escolhendoTecla = false
@@ -10902,7 +11079,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end)
 		end
 	
-		slider("TransparÍncia",65,0,95,CFG.Transparencia,function(v)
+		slider("Transpar√™ncia",65,0,95,CFG.Transparencia,function(v)
 			CFG.Transparencia = v
 			atualizarTodos()
 		end)
@@ -11025,7 +11202,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		toggle.Size = UDim2.new(1,-32,0,38)
 		toggle.Position = UDim2.fromOffset(16,312)
 		toggle.BackgroundColor3 = CFG.Mostrar and TEMA.Azul or TEMA.Caixa
-		toggle.Text = CFG.Mostrar and "FANTASMAS: VISÕVEIS" or "FANTASMAS: OCULTOS"
+		toggle.Text = CFG.Mostrar and "FANTASMAS: VIS√çVEIS" or "FANTASMAS: OCULTOS"
 		toggle.Font = Enum.Font.GothamBold
 		toggle.TextSize = 12
 		toggle.TextColor3 = TEMA.Texto
@@ -11037,7 +11214,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			CFG.Mostrar = not CFG.Mostrar
 	
 			toggle.Text = CFG.Mostrar
-				and "FANTASMAS: VISÕVEIS"
+				and "FANTASMAS: VIS√çVEIS"
 				or "FANTASMAS: OCULTOS"
 	
 			toggle.BackgroundColor3 = CFG.Mostrar
@@ -11245,7 +11422,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
         return req(obj)
     end
 
-	print("[Hpxfly] luz.lua carregado; aguardando o botao Voar")
+	hpxLog("[Hpxfly] luz.lua carregado; aguardando o botao Voar")
 	
 	local function isTouchInput(inputService)
 		return inputService.TouchEnabled
@@ -11529,7 +11706,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				names = { "IntimidatingFly", "AnnoyedIdle", "DemonicFlight", "AggressiveFlight", "Conquest" },
 			},
 			{
-				label = "MARCAS E VARIA«’ES",
+				label = "MARCAS E VARIA√á√ïES",
 				names = {
 					"ViltrimiteMark",
 					"TrackSuitMark",
@@ -11573,20 +11750,20 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			Thragg = "Thragg",
 			RelaxedFly = "Voo Relaxado",
 			ZombieMark = "Marca Zumbi",
-			ChillLevitate = "LevitaÁ„o Relaxante",
+			ChillLevitate = "Levita√ß√£o Relaxante",
 			ViltrimiteMark = "Marca Viltrimite",
-			NoGoggles = "Sem ”culos",
+			NoGoggles = "Sem √ìculos",
 			TargetMark = "Marca Alvo",
 			Sinisterv3 = "Sinistro v3",
 			TrackSuitMark = "Marca de Moletom",
 			BaldMark = "Marca Careca",
 			LongHairMark = "Marca Cabelo Longo",
 			FlaxanMark = "Marca Flaxan",
-			MasklessMark = "Marca Sem M·scara",
+			MasklessMark = "Marca Sem M√°scara",
 			BulletProofMark = "Marca Blindada",
 			PrisonerMark = "Marca Prisioneiro",
-			UpsideDown = "De CabeÁa para Baixo",
-			CasualFloat = "FlutuaÁ„o Casual",
+			UpsideDown = "De Cabe√ßa para Baixo",
+			CasualFloat = "Flutua√ß√£o Casual",
 			SheistyMark = "Marca Suspeita",
 			PreparedIdle = "Pose Preparada",
 			AnnoyedIdle = "Pose Irritada",
@@ -11595,7 +11772,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			Conquest = "Conquista",
 			MohawkMark = "Marca Moicano",
 			MainInvincible = "Principal Hpxfly",
-			BasicIdle = "Pose B·sica",
+			BasicIdle = "Pose B√°sica",
 			HomelanderV2 = "Pose do Homelander",
 			IntimidatingFly = "Voo Intimidante",
 			OmniMan = "Homem Omni",
@@ -11603,7 +11780,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			MetroMan = "Homem Metro",
 			LaidBackFlight = "Voo Tranquilo",
 			AuraFarming = "Coleta de Aura",
-			DemonicFlight = "Voo DemonÌaco",
+			DemonicFlight = "Voo Demon√≠aco",
 			CockyFlight = "Voo Arrogante",
 			MainMarkII = "Marca Principal II",
 			AggressiveFlight = "Voo Agressivo",
@@ -11637,9 +11814,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		local q = {
 			Homelander = "Homelander",
 			Backflip = "Mortal",
-			StandardJump = "Salto Padr„o",
-			SuperheroTakeoff = "Decolagem de Super-herÛi",
-			SuperheroTakeoff2 = "Decolagem de Super-herÛi 2",
+			StandardJump = "Salto Padr√£o",
+			SuperheroTakeoff = "Decolagem de Super-her√≥i",
+			SuperheroTakeoff2 = "Decolagem de Super-her√≥i 2",
 			YujiJumps = "Saltos do Yuji",
 			CleanTakeoff = "Decolagem Limpa",
 		}
@@ -15671,7 +15848,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				N.Size = UDim2.new(1, -56, 1, 0)
 				N.Position = UDim2.new(0, 10, 0, 0)
 				N.BackgroundTransparency = 1
-				N.Text = "AnimaÁ„o de Decolagem"
+				N.Text = "Anima√ß√£o de Decolagem"
 				N.TextColor3 = fg
 				N.TextSize = 11
 				N.Font = Enum.Font.GothamSemibold
@@ -16122,7 +16299,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				v.Size = UDim2.new(0.64, 0, 1, 0)
 				v.Position = UDim2.new(0.5, 0, 0.5, 0)
 				v.BackgroundTransparency = 1
-				v.Text = "AVAN«ADO  \226\150\182"
+				v.Text = "AVAN√áADO  \226\150\182"
 				v.TextColor3 = dg
 				v.Font = Enum.Font.GothamBold
 				v.TextSize = 10
@@ -16283,7 +16460,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				B.MouseButton1Click:Connect(function()
 					t()
 					Q = not Q
-					v.Text = "AVAN«ADO" .. (Q and "  \226\150\188" or "  \226\150\182")
+					v.Text = "AVAN√áADO" .. (Q and "  \226\150\188" or "  \226\150\182")
 					if Q then
 						q.Visible = true
 						FlyController.uiTween(
@@ -16626,7 +16803,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 						H(E, U, C)
 					end
 				end
-				local P = X(#n + 0, "Restaurar teclas padr„o", function()
+				local P = X(#n + 0, "Restaurar teclas padr√£o", function()
 					for C, J in ipairs(n) do
 						local E, N = pcall(function()
 							return Enum.KeyCode[J.default]
@@ -16648,7 +16825,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					FlyController.notify("Teclas restauradas", "Todas as teclas voltaram ao padrao", hg, "success", 2)
 				end)
 				local u = #n + 1
-				A("ALTERN¬NCIAS R¡PIDAS", u)
+				A("ALTERN√ÇNCIAS R√ÅPIDAS", u)
 				u = u + 1
 				local B = u
 				u = u + 1
@@ -16677,7 +16854,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				for U, C in ipairs(q) do
 					H(W, U, C)
 				end
-				local f = o(B, "Ativar altern‚ncias r·pidas", flightState.quickTogglesEnabled, function(C)
+				local f = o(B, "Ativar altern√¢ncias r√°pidas", flightState.quickTogglesEnabled, function(C)
 					flightState.quickTogglesEnabled = C
 					FlyController.persistSettings()
 					if C then
@@ -16693,7 +16870,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					end
 				end)
 				f.frame.Parent = E
-				local d = X(u, "Restaurar altern‚ncias r·pidas", function()
+				local d = X(u, "Restaurar altern√¢ncias r√°pidas", function()
 					for C, J in ipairs(q) do
 						local E, N = pcall(function()
 							return Enum.KeyCode[J.default]
@@ -16718,7 +16895,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					)
 				end)
 				u = u + 1
-				A("¡UDIO", u)
+				A("√ÅUDIO", u)
 				u = u + 1
 				local y = o(u, "Efeitos sonoros", flightState.sfxEnabled, function(C)
 					flightState.sfxEnabled = C
@@ -16736,7 +16913,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				I.frame.Parent = E
 				local x = I.slider
 				u = u + 1
-				local g = X(u, "Restaurar ·udio padr„o", function()
+				local g = X(u, "Restaurar √°udio padr√£o", function()
 					flightState.sfxEnabled = true
 					flightState.sfxVolume = 1
 					b.set(true)
@@ -16890,7 +17067,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					N.TextSize = 11
 					N.Font = Enum.Font.GothamBold
 					N.TextXAlignment = Enum.TextXAlignment.Left
-					N.Text = "AVAN«ADO  \226\150\182"
+					N.Text = "AVAN√áADO  \226\150\182"
 					local t = Instance.new("Frame")
 					t.Size = UDim2.new(1, 0, 0, 0)
 					t.AutomaticSize = Enum.AutomaticSize.Y
@@ -16905,7 +17082,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					L.Parent = t
 					C.MouseButton1Click:Connect(function()
 						t.Visible = not t.Visible
-						N.Text = "AVAN«ADO  " .. (t.Visible and "\226\150\188" or "\226\150\182")
+						N.Text = "AVAN√áADO  " .. (t.Visible and "\226\150\188" or "\226\150\182")
 					end)
 					local l = 0
 					local function H(U)
@@ -21398,7 +21575,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			connect(inputService:GetPropertyChangedSignal("TouchEnabled"), updateButton)
 			connect(inputService:GetPropertyChangedSignal("KeyboardEnabled"), updateButton)
 			connect(inputService:GetPropertyChangedSignal("PreferredInput"), updateButton)
-			print("[Hpxfly] HUD mobile criado: Voar, Config, Boost e Cadeado")
+			hpxLog("[Hpxfly] HUD mobile criado: Voar, Config, Boost e Cadeado")
 			updateButton()
 		end
 		local mobileOk, mobileError = pcall(setupMobileControls)
@@ -21520,7 +21697,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local escolhendoTecla = false
 	local gui = button:FindFirstAncestorOfClass("ScreenGui")
 	
-	-- Evita painÈis antigos e conexıes visuais duplicadas quando o script È recarregado.
+	-- Evita pain√©is antigos e conex√µes visuais duplicadas quando o script √© recarregado.
 	local painelAntigo = gui and gui:FindFirstChild("EmotePanel")
 	if painelAntigo then
 		painelAntigo:Destroy()
@@ -21605,13 +21782,13 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		texto = limparNome(texto):lower()
 	
 		local substituicoes = {
-			["·"] = "a", ["‡"] = "a", ["„"] = "a", ["‚"] = "a",
-			["‰"] = "a", ["Â"] = "a",
-			["È"] = "e", ["Ë"] = "e", ["Í"] = "e", ["Î"] = "e",
-			["Ì"] = "i", ["Ï"] = "i", ["Ó"] = "i", ["Ô"] = "i",
-			["Û"] = "o", ["Ú"] = "o", ["ı"] = "o", ["Ù"] = "o", ["ˆ"] = "o",
-			["˙"] = "u", ["˘"] = "u", ["˚"] = "u", ["¸"] = "u",
-			["Á"] = "c",
+			["√°"] = "a", ["√†"] = "a", ["√£"] = "a", ["√¢"] = "a",
+			["√§"] = "a", ["√•"] = "a",
+			["√©"] = "e", ["√®"] = "e", ["√™"] = "e", ["√´"] = "e",
+			["√≠"] = "i", ["√¨"] = "i", ["√Æ"] = "i", ["√Ø"] = "i",
+			["√≥"] = "o", ["√≤"] = "o", ["√µ"] = "o", ["√¥"] = "o", ["√∂"] = "o",
+			["√∫"] = "u", ["√π"] = "u", ["√ª"] = "u", ["√º"] = "u",
+			["√ß"] = "c",
 		}
 	
 		for letra, simples in pairs(substituicoes) do
@@ -21627,9 +21804,9 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		kitten = { "kitten", "kitty", "cat", "gato", "gatinho", "gatinha" },
 		gatinho = { "gatinho", "gatinha", "gato", "cat", "kitten", "kitty" },
 		gatinha = { "gatinha", "gatinho", "gato", "cat", "kitten", "kitty" },
-		danca = { "danca", "dance", "dancing", "danÁa" },
-		dance = { "dance", "dancing", "danca", "danÁa" },
-		dancing = { "dancing", "dance", "danca", "danÁa" },
+		danca = { "danca", "dance", "dancing", "dan√ßa" },
+		dance = { "dance", "dancing", "danca", "dan√ßa" },
+		dancing = { "dancing", "dance", "danca", "dan√ßa" },
 		fofo = { "fofo", "fofa", "cute", "adorable" },
 		cute = { "cute", "adorable", "fofo", "fofa" },
 		feliz = { "feliz", "happy", "joy", "celebrate" },
@@ -21646,8 +21823,8 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		jump = { "jump", "jumping", "pular" },
 		beijo = { "beijo", "kiss", "kissing" },
 		kiss = { "kiss", "kissing", "beijo" },
-		abraco = { "abraco", "hug", "hugging", "abraÁar" },
-		hug = { "hug", "hugging", "abraco", "abraÁar" },
+		abraco = { "abraco", "hug", "hugging", "abra√ßar" },
+		hug = { "hug", "hugging", "abraco", "abra√ßar" },
 		chorar = { "chorar", "cry", "crying", "sad" },
 		cry = { "cry", "crying", "sad", "chorar" },
 		pose = { "pose", "posing" },
@@ -21935,7 +22112,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end)
 	end
 	
-	-- CABE«ALHO
+	-- CABE√áALHO
 	local topBar = emoteBox:FindFirstChild("TopBar")
 	local topBarCriado = not topBar
 	if not topBar then
@@ -22012,7 +22189,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		closeButton.Size = UDim2.fromOffset(44, 44)
 		closeButton.Position = UDim2.new(1, -56, 0, 8)
 		closeButton.BackgroundTransparency = 1
-		closeButton.Text = "◊"
+		closeButton.Text = "√ó"
 		closeButton.TextColor3 = COLORS.text
 		closeButton.Font = Enum.Font.Gotham
 		closeButton.TextSize = 44
@@ -22020,7 +22197,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		closeButton.ZIndex = 3
 	end
 	
-	-- BOT√O DA TECLA: continua disponÌvel, mas n„o cria uma segunda aba.
+	-- BOT√ÉO DA TECLA: continua dispon√≠vel, mas n√£o cria uma segunda aba.
 	local panelKeyButton = Instance.new("TextButton")
 	panelKeyButton.Name = "HotkeyButton"
 	panelKeyButton.Parent = emoteBox
@@ -22077,7 +22254,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 	end
 	
-	-- LISTA ⁄NICA: favoritos ficam sempre antes dos aleatÛrios.
+	-- LISTA √öNICA: favoritos ficam sempre antes dos aleat√≥rios.
 	-- Layout compacto inspirado no frame manual: cards em cima, estrela e busca embaixo.
 	if not usarFrameManual then
 		topBar.Size = UDim2.new(1, -24, 0, 24)
@@ -22178,7 +22355,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			local alturaCard = math.max(1, math.floor(alturaDisponivel / FILEIRAS_VISIVEIS))
 	
 			grid.FillDirectionMaxCells = colunas
-			-- A altura usa a ·rea visÌvel, pois o canvas cresce conforme a lista.
+			-- A altura usa a √°rea vis√≠vel, pois o canvas cresce conforme a lista.
 			grid.CellSize = UDim2.new(larguraCard / tamanho.X, 0, 0, alturaCard)
 		end
 	
@@ -22201,7 +22378,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	
 	-- EmoteContent termina antes do rodape; nenhum frame extra fica por cima.
 	
-	-- PESQUISA FICA FIXA NO RODAP….
+	-- PESQUISA FICA FIXA NO RODAP√â.
 	local manualSearch = usarFrameManual
 		and (emoteBox:FindFirstChild("TextBox") or emoteBox:FindFirstChildWhichIsA("TextBox", true))
 	local search = manualSearch or Instance.new("TextBox")
@@ -22420,7 +22597,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 	
 		if hum.RigType == Enum.HumanoidRigType.R6 then
-			warn("Emote sÛ funciona em R15")
+			warn("Emote s√≥ funciona em R15")
 			return
 		end
 	
@@ -22478,7 +22655,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			hum:PlayEmote(nomeLimpo)
 		end)
 		if not okNome then
-			warn("N„o conseguiu tocar:", nomeLimpo, idNumber)
+			warn("N√£o conseguiu tocar:", nomeLimpo, idNumber)
 		end
 	end
 	
@@ -22856,7 +23033,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			params.SearchKeyword = texto or ""
 			params.AssetTypes = { Enum.AvatarAssetType.EmoteAnimation }
 			params.SortType = Enum.CatalogSortType.Relevance
-			-- O SearchCatalog aceita no m·ximo 30 itens por p·gina.
+			-- O SearchCatalog aceita no m√°ximo 30 itens por p√°gina.
 			params.Limit = math.min(30, math.max(10, tonumber(limite) or 30))
 			return AvatarEditorService:SearchCatalog(params)
 		end)
@@ -23043,7 +23220,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				end
 			end
 	
-			-- Guarda consultas anteriores mesmo quando o usu·rio j· digitou outra letra.
+			-- Guarda consultas anteriores mesmo quando o usu√°rio j√° digitou outra letra.
 			-- Isso permite filtrar progressivamente sem apagar a lista a cada tecla.
 			searchCache[busca] = resultado
 	
@@ -23095,7 +23272,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	end
 	
 	favButton.Activated:Connect(function()
-		-- A estrela n„o troca de aba: ela leva aos favoritos, que ficam no topo da lista.
+		-- A estrela n√£o troca de aba: ela leva aos favoritos, que ficam no topo da lista.
 		scroll.CanvasPosition = Vector2.new(0, 0)
 	end)
 	
@@ -23778,8 +23955,8 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
     end
 
 	-- LocalScript para ficar dentro do CamLivreButton.
-	-- Usa o keybutton (ou um TextBox/TextButton de atalho) dentro do bot„o.
-	-- Controles da c‚mera: WASD, EspaÁo, Ctrl, Shift e bot„o direito do mouse.
+	-- Usa o keybutton (ou um TextBox/TextButton de atalho) dentro do bot√£o.
+	-- Controles da c√¢mera: WASD, Espa√ßo, Ctrl, Shift e bot√£o direito do mouse.
 	
 	local Players = game:GetService("Players")
 	local UserInputService = game:GetService("UserInputService")
@@ -23790,7 +23967,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local playerGui = player:WaitForChild("PlayerGui")
 	
 	---------------------------------------------------
-	-- REFER NCIAS DO PAINEL
+	-- REFER√äNCIAS DO PAINEL
 	---------------------------------------------------
 	
 	local cameraButton = script.Parent
@@ -23819,7 +23996,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local OWNER = "FreeCamera"
 	
 	---------------------------------------------------
-	-- CONFIGURA«’ES
+	-- CONFIGURA√á√ïES
 	---------------------------------------------------
 	
 	local NORMAL_SPEED = 42
@@ -23833,7 +24010,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local BLOCK_ACTION = "HPX_FreeCameraBlockMovement"
 	
 	---------------------------------------------------
-	-- VARI¡VEIS
+	-- VARI√ÅVEIS
 	---------------------------------------------------
 	
 	local cameraEnabled = false
@@ -23859,7 +24036,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local targetPitch = 0
 	
 	---------------------------------------------------
-	-- CORES DO BOT√O
+	-- CORES DO BOT√ÉO
 	---------------------------------------------------
 	
 	local originalColor = cameraButton.BackgroundColor3
@@ -23982,7 +24159,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end
 	
 	---------------------------------------------------
-	-- C¬MERA LIVRE
+	-- C√ÇMERA LIVRE
 	---------------------------------------------------
 	
 	local function stopRotating()
@@ -24086,8 +24263,8 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				movement = movement.Unit
 			end
 	
-			-- Usa tambÈm a inclinaÁ„o vertical: W segue exatamente a direÁ„o
-			-- para onde a c‚mera est· olhando, como no Roblox Studio.
+			-- Usa tamb√©m a inclina√ß√£o vertical: W segue exatamente a dire√ß√£o
+			-- para onde a c√¢mera est√° olhando, como no Roblox Studio.
 			local cameraRotation = CFrame.fromOrientation(pitch, yaw, 0)
 			local worldMovement = cameraRotation:VectorToWorldSpace(movement)
 			worldMovement += Vector3.new(0, vertical, 0)
@@ -24150,7 +24327,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end
 	
 	---------------------------------------------------
-	-- BOT√O PRINCIPAL
+	-- BOT√ÉO PRINCIPAL
 	---------------------------------------------------
 	
 	cameraButton.MouseButton1Click:Connect(function()
@@ -24158,7 +24335,7 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end)
 	
 	---------------------------------------------------
-	-- CAMPO/BOT√O DE ATALHO
+	-- CAMPO/BOT√ÉO DE ATALHO
 	---------------------------------------------------
 	
 	if shortcutButton then
@@ -24323,7 +24500,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
     end
 
 	-- HPX Point V7 | LocalScript dentro de pointButton
-	-- Para uso em sua prÛpria experiÍncia no Roblox Studio.
+	-- Para uso em sua pr√≥pria experi√™ncia no Roblox Studio.
 	local Players = game:GetService('Players')
 	local RunService = game:GetService('RunService')
 	local TweenService = game:GetService('TweenService')
@@ -24376,7 +24553,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local function label(parent,text,x,y,w,h,size,tint)
 		return make('TextLabel',parent,{Position=UDim2.fromOffset(x,y),Size=UDim2.fromOffset(w,h),BackgroundTransparency=1,Text=text,TextColor3=tint or white,TextSize=size,Font=Enum.Font.GothamBold,ZIndex=5})
 	end
-	local status=label(frame,'Clique para ir ï E marca ï Mantenha o mouse para apagar',-30,528,580,28,15,color(190,210,255))
+	local status=label(frame,'Clique para ir ‚Ä¢ E marca ‚Ä¢ Mantenha o mouse para apagar',-30,528,580,28,15,color(190,210,255))
 	local hint=label(frame,'HPX  /  POINT',0,-38,520,30,24,color(83,151,255))
 	local rows={}
 	local chosen=nil
@@ -24393,7 +24570,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		pointButton.BackgroundColor3=v and color(0,170,0) or original
 		if blurTween then blurTween:Cancel() end
 		if v then
-			status.Text="Clique para ir ï E marca ï Segure o mouse para apagar"
+			status.Text="Clique para ir ‚Ä¢ E marca ‚Ä¢ Segure o mouse para apagar"
 			resize(); mouseMode=UIS.MouseBehavior; mouseIcon=UIS.MouseIconEnabled
 			UIS.MouseBehavior=Enum.MouseBehavior.Default; UIS.MouseIconEnabled=true
 			blur.Enabled=true
@@ -24497,7 +24674,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	local function save(i)
 		placing=i; armedAt=os.clock()
-		status.Text='Clique no ch„o ï ESC cancela'
+		status.Text='Clique no ch√£o ‚Ä¢ ESC cancela'
 	end
 	local onClearSpawn
 	local function clear(i)
@@ -24524,12 +24701,12 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local function tp(i)
 		local char=current()
 		if not saved[i] then status.Text='Marque um local primeiro'; return end
-		if not char then status.Text='Personagem indisponÌvel'; return end
+		if not char then status.Text='Personagem indispon√≠vel'; return end
 		move(char,saved[i]); status.Text='Teleportado para Point '..i
 	end
 	UIS.InputBegan:Connect(function(input,processed)
 		if placing==nil then return end
-		if input.KeyCode==Enum.KeyCode.Escape then placing=nil; status.Text='MarcaÁ„o cancelada'; return end
+		if input.KeyCode==Enum.KeyCode.Escape then placing=nil; status.Text='Marca√ß√£o cancelada'; return end
 		if processed or os.clock()-armedAt<.15 then return end
 		if input.UserInputType~=Enum.UserInputType.MouseButton1 and input.UserInputType~=Enum.UserInputType.Touch then return end
 		local cam=workspace.CurrentCamera
@@ -24541,7 +24718,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if player.Character then table.insert(exclude,player.Character) end
 		params.FilterDescendantsInstances=exclude
 		local hit=workspace:Raycast(ray.Origin,ray.Direction*1000,params)
-		if not hit or hit.Normal.Y<.55 then status.Text='Escolha uma superfÌcie de ch„o'; return end
+		if not hit or hit.Normal.Y<.55 then status.Text='Escolha uma superf√≠cie de ch√£o'; return end
 		local i=placing; placing=nil; saved[i]=hit.Position
 		marker(i,hit.Position); refresh(i)
 		status.Text=i==0 and 'Checkpoint marcado' or ('Point '..i..' marcado')
@@ -24707,7 +24884,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		local hum=char:WaitForChild('Humanoid',2)
 		if token~=generation then return end
 		if root and hum and player.Character==char and hum.Health>0 and saved[0] then
-			-- Apenas um reposicionamento, sem espera fixa ou repetiÁ„o.
+			-- Apenas um reposicionamento, sem espera fixa ou repeti√ß√£o.
 			move(char,saved[0])
 			local cam=workspace.CurrentCamera
 			if cam and cam.CameraType~=Enum.CameraType.Scriptable then cam.CameraSubject=hum end
@@ -25070,7 +25247,7 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	atualizarBarra()
 	atualizarTecla()
 	atualizarVisual()
-	print('[HPX CORRER] Scale pronto. Atalho e velocidade configuraveis.')
+	hpxLog('[HPX CORRER] Scale pronto. Atalho e velocidade configuraveis.')
 	
 end
 local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.GirarButton.LocalScript
@@ -25454,7 +25631,7 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	atualizarBarra()
 	atualizarTecla()
 	atualizarVisual()
-	print('[HPX GIRAR] Pronto. Tentativa de registrar Spin no HumanoidDescription ativa.')
+	hpxLog('[HPX GIRAR] Pronto. Tentativa de registrar Spin no HumanoidDescription ativa.')
 	
 end
 local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.feedbackFrame.LocalScript
@@ -25471,7 +25648,7 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
     end
 
 	-- LocalScript dentro de mainFrame > feedbackFrame.
-	-- Usa a conex„o do chat local para enviar o feedback ao site HPX.
+	-- Usa a conex√£o do chat local para enviar o feedback ao site HPX.
 	
 	local frame = script.Parent
 	local mainFrame = frame:FindFirstAncestor("mainFrame") or frame.Parent
@@ -26018,7 +26195,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 					local covers = obj.BackgroundTransparency < 0.95 or control
 					local mainArea = math.max(mainFrame.AbsoluteSize.X * mainFrame.AbsoluteSize.Y, 1)
 					local objectArea = obj.AbsoluteSize.X * obj.AbsoluteSize.Y
-					-- Superficies grandes s„o fundos; seus botıes e textos continuam bloqueando efeitos.
+					-- Superficies grandes s√£o fundos; seus bot√µes e textos continuam bloqueando efeitos.
 					local largeSurface = not control and objectArea > mainArea * 0.18
 					if covers and not largeSurface then
 						local p, s = obj.AbsolutePosition - origin, obj.AbsoluteSize
@@ -26134,7 +26311,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		}, parent)
 		for property, value in pairs(properties) do
 			if property == "ImageTransparency" then
-				-- A transparÍncia È aplicada nas pontas abaixo.
+				-- A transpar√™ncia √© aplicada nas pontas abaixo.
 			else
 				object[property] = value
 			end
@@ -26294,7 +26471,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			})
 		end
 	
-		-- Fitas suaves de nebulosa: s„o camadas achatadas para manter a leitura cartoon.
+		-- Fitas suaves de nebulosa: s√£o camadas achatadas para manter a leitura cartoon.
 		addNebula(0.19, 0.24, 0.46, 0.18, magicViolet, luminousLilac, -18, 0.4)
 		addNebula(0.78, 0.43, 0.42, 0.16, cosmicPurple, celestialBlue, 16, 1.8)
 		addNebula(0.38, 0.78, 0.54, 0.18, galacticBlue, cottonPink, -12, 3.1)
@@ -26461,7 +26638,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end
 	
 	local function addNightDetails()
-		-- Cena fica presa ao painel completo e atr·s dos controles.
+		-- Cena fica presa ao painel completo e atr√°s dos controles.
 		nightScene = make("Frame", {
 			Name = "HPXNightScene", BackgroundTransparency = 1, ClipsDescendants = true,
 			Position = UDim2.fromScale(0, 0), Size = UDim2.fromScale(1, 1), ZIndex = 0,
@@ -26485,7 +26662,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			}), Rotation = 90,
 		}, haze)
 	
-		-- Lua pequena com halo em camadas, visÌvel no quadro inteiro.
+		-- Lua pequena com halo em camadas, vis√≠vel no quadro inteiro.
 		local moonHalo = make("Frame", {
 			Name = "NightMoonHalo", BackgroundColor3 = rgb(114, 186, 255), BackgroundTransparency = 0.91,
 			AnchorPoint = Vector2.new(0.5, 0.5), Position = UDim2.fromScale(0.79, 0.19),
@@ -26512,7 +26689,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		}, nightMoon)
 		round(moonShine, 999)
 	
-		-- Nuvens baixas e largas, sem contorno de bal„o.
+		-- Nuvens baixas e largas, sem contorno de bal√£o.
 		local cloudSpecs = {
 			{0.10, 0.91, 0.36, 0.10, rgb(20, 42, 102), rgb(90, 160, 223), 0.2},
 			{0.52, 0.96, 0.42, 0.12, rgb(16, 34, 87), rgb(80, 143, 210), 1.7},
@@ -26712,7 +26889,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end
 	
 	local function romanceGradient(blend, fromA, fromB)
-		-- Cores fixas e transiÁıes suaves; durante a troca de tema, mistura cada
+		-- Cores fixas e transi√ß√µes suaves; durante a troca de tema, mistura cada
 		-- faixa a partir do fundo atual para evitar um salto no fim do tween.
 		local stops = {
 			{0, rgb(30, 7, 39)},
@@ -27260,7 +27437,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	
 	local function animate(dt)
 		accumulator += dt
-		if accumulator < 1 / 30 then return end
+		if accumulator < 1 / 20 then return end
 		local step = math.min(accumulator, 0.1)
 		accumulator = 0
 		clock += step
