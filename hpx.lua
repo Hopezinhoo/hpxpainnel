@@ -13917,14 +13917,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			U.IgnoreGuiInset = true
 			U.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 			local parented = false
-			if type(gethui) == "function" then
-				parented = pcall(function()
-					local hui = gethui()
-					assert(hui, "gethui returned no parent")
-					U.Parent = hui
-					assert(U.Parent == hui, "notification GUI parent rejected")
-				end)
-			end
 			if not parented then
 				parented = pcall(function()
 					local playerGui = localPlayer:FindFirstChildOfClass("PlayerGui")
@@ -13932,16 +13924,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					assert(playerGui, "PlayerGui unavailable")
 					U.Parent = playerGui
 					assert(U.Parent == playerGui, "PlayerGui rejected notifications")
-				end)
-			end
-			if not parented then
-				parented = pcall(function()
-					local coreGui = game:GetService("CoreGui")
-					if syn and type(syn.protect_gui) == "function" then
-						syn.protect_gui(U)
-					end
-					U.Parent = coreGui
-					assert(U.Parent == coreGui, "CoreGui rejected notifications")
 				end)
 			end
 			if not parented then
@@ -14152,14 +14134,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			N.ResetOnSpawn = false
 			N.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 			N.DisplayOrder = 50
-			if gethui then
-				N.Parent = gethui()
-			elseif syn and syn.protect_gui then
-				syn.protect_gui(N)
-				N.Parent = game:GetService("CoreGui")
-			else
-				N.Parent = game:GetService("CoreGui")
-			end
+			N.Parent = HPXGuiParent()
 			local A = Instance.new("Frame")
 			A.Size = UDim2.new(1, 0, 1, 0)
 			A.BackgroundColor3 = Color3.new(0, 0, 0)
@@ -14688,12 +14663,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				U.IgnoreGuiInset = true
 				U.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 				local parented = false
-				if type(gethui) == "function" then
-					parented = pcall(function()
-						U.Parent = gethui()
-						assert(U.Parent, "GUI parent unavailable")
-					end)
-				end
 				if not parented then
 					parented = pcall(function()
 						local playerGui = localPlayer:FindFirstChildOfClass("PlayerGui")
@@ -14701,13 +14670,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 						assert(playerGui, "PlayerGui unavailable")
 						U.Parent = playerGui
 						assert(U.Parent == playerGui, "PlayerGui rejected the menu")
-					end)
-				end
-				if not parented then
-					parented = pcall(function()
-						local coreGui = game:GetService("CoreGui")
-						U.Parent = coreGui
-						assert(U.Parent == coreGui, "CoreGui rejected the menu")
 					end)
 				end
 				if not parented then
