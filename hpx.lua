@@ -24663,12 +24663,21 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local white = color(240,243,255)
 	gui.IgnoreGuiInset=true
 	local Lighting=game:GetService('Lighting')
+	local pointPlayerGui=player:WaitForChild('PlayerGui')
+	for _,child in ipairs(pointPlayerGui:GetChildren()) do
+		if child~=gui and child.Name=='HPX_PointGui' then child:Destroy() end
+	end
+	local oldPointBlur=Lighting:FindFirstChild('HPX_PointBlur')
+	if oldPointBlur then oldPointBlur:Destroy() end
+	for _,child in ipairs(workspace:GetChildren()) do
+		if child~=folder and child.Name=='HPX_PointModels' then child:Destroy() end
+	end
 	local blur=make('BlurEffect',Lighting,{Name='HPX_PointBlur',Size=0,Enabled=false})
-	local frame=make('Frame',gui,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.58,.5),Size=UDim2.fromOffset(300,164),BackgroundTransparency=1})
+	local frame=make('Frame',gui,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.60,.5),Size=UDim2.fromOffset(390,220),BackgroundTransparency=1})
 	local scale=make('UIScale',frame,{Scale=1})
 	local function resize()
 		local cam=workspace.CurrentCamera
-		if cam then scale.Scale=math.max(.1,math.min(1,(cam.ViewportSize.X-30)/300,(cam.ViewportSize.Y-100)/164)) end
+		if cam then scale.Scale=math.max(.1,math.min(1,(cam.ViewportSize.X-30)/390,(cam.ViewportSize.Y-100)/220)) end
 	end
 	resize()
 	local cameraConnection=workspace.CurrentCamera and workspace.CurrentCamera:GetPropertyChangedSignal('ViewportSize'):Connect(resize)
@@ -24677,6 +24686,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	local status=label(frame,'Clique em um ponto • 1-4 usa • E marca • X apaga',-30,528,580,28,15,color(190,210,255))
 	local hint=label(frame,'HPX  /  POINT',0,-38,520,30,24,color(83,151,255))
+	status.Text=''
 	local rows={}
 	local chosen=nil
 	local blurTween
@@ -24689,17 +24699,16 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if v then
 			status.Text="Clique em um ponto • 1-4 usa • E marca • X apaga"
 			resize()
-			blur.Enabled=true
+			status.Text='1-4 IR  |  E marcar  |  X apagar'
+			blur.Enabled=false
 		end
-		blurTween=TweenService:Create(blur,TweenInfo.new(.12),{Size=v and 15 or 0})
-		blurTween:Play()
-		if not v then task.delay(.13,function() if not open and blur.Parent then blur.Enabled=false end end) end
+		blur.Size=0
 	end
 	-- Painel compacto: pontos e spawn no mesmo estilo.
 	local sectors={}
 	local slotButtons={}
 	local slots={1,2,3,4,0}
-	local panel=make('Frame',frame,{Name='PointPanel',AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UDim2.fromOffset(300,164),BackgroundColor3=color(15,24,43),BorderSizePixel=0,ZIndex=2})
+	local panel=make('Frame',frame,{Name='PointPanel',AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UDim2.fromOffset(390,220),BackgroundColor3=color(15,24,43),BorderSizePixel=0,ZIndex=2})
 	round(panel,14)
 	make('UIStroke',panel,{Color=color(55,150,235),Thickness=1.5,Transparency=.1})
 	hint.Parent=panel
@@ -24716,22 +24725,25 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	closeButton.Visible=false
 	closeButton:Destroy()
 	make('Frame',panel,{Visible=false,Position=UDim2.fromOffset(0,0),Size=UDim2.fromOffset(0,0),BackgroundColor3=color(55,85,125),BorderSizePixel=0,ZIndex=3})
-	local rowsFrame=make('Frame',panel,{Position=UDim2.fromOffset(10,10),Size=UDim2.fromOffset(280,114),BackgroundTransparency=1,ZIndex=3})
-	make('UIGridLayout',rowsFrame,{CellSize=UDim2.fromOffset(136,34),CellPadding=UDim2.fromOffset(8,6),FillDirection=Enum.FillDirection.Horizontal,FillDirectionMaxCells=2,SortOrder=Enum.SortOrder.LayoutOrder})
+	local rowsFrame=make('Frame',panel,{Position=UDim2.fromOffset(12,12),Size=UDim2.fromOffset(366,150),BackgroundTransparency=1,ZIndex=3})
+	make('UIGridLayout',rowsFrame,{CellSize=UDim2.fromOffset(177,42),CellPadding=UDim2.fromOffset(8,8),FillDirection=Enum.FillDirection.Horizontal,FillDirectionMaxCells=2,SortOrder=Enum.SortOrder.LayoutOrder})
 	local function createRow(slot)
 		local row=make('Frame',rowsFrame,{Name='PointRow'..slot,BackgroundColor3=color(24,35,57),BorderSizePixel=0,ZIndex=4,LayoutOrder=slot==0 and 5 or slot})
 		round(row,10)
 		local icon=label(row,'●',10,10,18,22,16,color(150,175,205))
-		local name=label(row,slot==0 and 'SPAWN' or 'P'..slot,22,6,44,22,12,white)
+		local name=label(row,slot==0 and 'SPAWN' or 'P'..slot,28,10,58,22,14,white)
 		name.TextXAlignment=Enum.TextXAlignment.Left
 		local action=make('TextButton',row,{Position=UDim2.fromOffset(70,7),Size=UDim2.fromOffset(55,30),BackgroundColor3=color(64,82,110),BorderSizePixel=0,Text='MARCAR',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=10,ZIndex=6,AutoButtonColor=false})
 		round(action,8)
-		action.Position=UDim2.fromOffset(68,5)
-		action.Size=UDim2.fromOffset(38,24)
+		action.Position=UDim2.fromOffset(92,7)
+		action.Size=UDim2.fromOffset(58,28)
+		action.TextSize=10
 		local trash=make('TextButton',row,{Position=UDim2.fromOffset(128,7),Size=UDim2.fromOffset(24,30),BackgroundColor3=color(100,40,55),BorderSizePixel=0,Text='🗑',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=13,ZIndex=6,AutoButtonColor=false,Visible=false})
 		round(trash,8)
-		trash.Position=UDim2.fromOffset(110,5)
-		trash.Size=UDim2.fromOffset(20,24)
+		trash.Position=UDim2.fromOffset(154,7)
+		trash.Size=UDim2.fromOffset(22,28)
+		trash.Text='X'
+		trash.TextSize=14
 		sectors[slot]={row=row,icon=icon,name=name,action=action,trash=trash}
 		slotButtons[slot]=action
 	end
@@ -24745,10 +24757,10 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	spawnButton=slotButtons[0]
 	round(spawnButton,8)
 	status.Parent=panel
-	status.Position=UDim2.fromOffset(10,130)
-	status.Size=UDim2.fromOffset(280,20)
+	status.Position=UDim2.fromOffset(12,178)
+	status.Size=UDim2.fromOffset(366,24)
 	status.TextXAlignment=Enum.TextXAlignment.Center
-	status.TextSize=9
+	status.TextSize=10
 	local hubHint={Text=''}
 	local function current()
 		local char=player.Character
