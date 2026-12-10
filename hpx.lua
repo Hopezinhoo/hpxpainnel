@@ -24664,76 +24664,92 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	gui.IgnoreGuiInset=true
 	local Lighting=game:GetService('Lighting')
 	local blur=make('BlurEffect',Lighting,{Name='HPX_PointBlur',Size=0,Enabled=false})
-	local frame=make('Frame',gui,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UDim2.fromOffset(520,520),BackgroundTransparency=1})
+	local frame=make('Frame',gui,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.58,.5),Size=UDim2.fromOffset(300,164),BackgroundTransparency=1})
 	local scale=make('UIScale',frame,{Scale=1})
 	local function resize()
 		local cam=workspace.CurrentCamera
-		if cam then scale.Scale=math.max(.1,math.min(1,(cam.ViewportSize.X-30)/520,(cam.ViewportSize.Y-100)/520)) end
+		if cam then scale.Scale=math.max(.1,math.min(1,(cam.ViewportSize.X-30)/300,(cam.ViewportSize.Y-100)/164)) end
 	end
 	resize()
 	local cameraConnection=workspace.CurrentCamera and workspace.CurrentCamera:GetPropertyChangedSignal('ViewportSize'):Connect(resize)
 	local function label(parent,text,x,y,w,h,size,tint)
 		return make('TextLabel',parent,{Position=UDim2.fromOffset(x,y),Size=UDim2.fromOffset(w,h),BackgroundTransparency=1,Text=text,TextColor3=tint or white,TextSize=size,Font=Enum.Font.GothamBold,ZIndex=5})
 	end
-	local status=label(frame,'Clique para ir • E marca • Mantenha o mouse para apagar',-30,528,580,28,15,color(190,210,255))
+	local status=label(frame,'Clique em um ponto • 1-4 usa • E marca • X apaga',-30,528,580,28,15,color(190,210,255))
 	local hint=label(frame,'HPX  /  POINT',0,-38,520,30,24,color(83,151,255))
 	local rows={}
 	local chosen=nil
-	local hoverSince=0
-	local deleting=false
-	local HOLD_DELETE=.7
-	local previous=nil
-	local mouseMode,mouseIcon
 	local blurTween
 	local function setOpen(v)
 		if open==v then return end
 		open=v; gui.Enabled=v
-		chosen=nil; previous=nil; deleting=false; hoverSince=os.clock()
+		chosen=nil
 		pointButton.BackgroundColor3=v and color(0,170,0) or original
 		if blurTween then blurTween:Cancel() end
 		if v then
-			status.Text="Clique para ir • E marca • Segure o mouse para apagar"
-			resize(); mouseMode=UIS.MouseBehavior; mouseIcon=UIS.MouseIconEnabled
-			UIS.MouseBehavior=Enum.MouseBehavior.Default; UIS.MouseIconEnabled=true
+			status.Text="Clique em um ponto • 1-4 usa • E marca • X apaga"
+			resize()
 			blur.Enabled=true
-		else
-			if mouseMode then UIS.MouseBehavior=mouseMode; UIS.MouseIconEnabled=mouseIcon end
 		end
 		blurTween=TweenService:Create(blur,TweenInfo.new(.12),{Size=v and 15 or 0})
 		blurTween:Play()
 		if not v then task.delay(.13,function() if not open and blur.Parent then blur.Enabled=false end end) end
 	end
-	-- Ring geometry: four sectors drawn with narrow radial strips, no external assets.
+	-- Painel compacto: pontos e spawn no mesmo estilo.
 	local sectors={}
-	local slots={1,2,3,4}
-	local function strip(parent,angle,r1,r2,width,tint,z)
-		local r=(r1+r2)/2
-		return make('Frame',parent,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromOffset(260+math.sin(angle)*r,260-math.cos(angle)*r),Size=UDim2.fromOffset(width,r2-r1),Rotation=math.deg(angle),BackgroundColor3=tint,BorderSizePixel=0,ZIndex=z})
+	local slotButtons={}
+	local slots={1,2,3,4,0}
+	local panel=make('Frame',frame,{Name='PointPanel',AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UDim2.fromOffset(300,164),BackgroundColor3=color(15,24,43),BorderSizePixel=0,ZIndex=2})
+	round(panel,14)
+	make('UIStroke',panel,{Color=color(55,150,235),Thickness=1.5,Transparency=.1})
+	hint.Parent=panel
+	hint.Position=UDim2.fromOffset(18,12)
+	hint.Size=UDim2.fromOffset(270,28)
+	hint.Text='HPX  /  POINT'
+	hint.TextXAlignment=Enum.TextXAlignment.Left
+	hint.TextSize=20
+	hint.Visible=false
+	hint:Destroy()
+	local closeButton=make('TextButton',panel,{Position=UDim2.fromOffset(318,12),Size=UDim2.fromOffset(28,28),BackgroundColor3=color(32,46,70),BorderSizePixel=0,Text='×',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=20,ZIndex=8,AutoButtonColor=false})
+	round(closeButton,8)
+	closeButton.Activated:Connect(function() setOpen(false) end)
+	closeButton.Visible=false
+	closeButton:Destroy()
+	make('Frame',panel,{Visible=false,Position=UDim2.fromOffset(0,0),Size=UDim2.fromOffset(0,0),BackgroundColor3=color(55,85,125),BorderSizePixel=0,ZIndex=3})
+	local rowsFrame=make('Frame',panel,{Position=UDim2.fromOffset(10,10),Size=UDim2.fromOffset(280,114),BackgroundTransparency=1,ZIndex=3})
+	make('UIGridLayout',rowsFrame,{CellSize=UDim2.fromOffset(136,34),CellPadding=UDim2.fromOffset(8,6),FillDirection=Enum.FillDirection.Horizontal,FillDirectionMaxCells=2,SortOrder=Enum.SortOrder.LayoutOrder})
+	local function createRow(slot)
+		local row=make('Frame',rowsFrame,{Name='PointRow'..slot,BackgroundColor3=color(24,35,57),BorderSizePixel=0,ZIndex=4,LayoutOrder=slot==0 and 5 or slot})
+		round(row,10)
+		local icon=label(row,'●',10,10,18,22,16,color(150,175,205))
+		local name=label(row,slot==0 and 'SPAWN' or 'P'..slot,22,6,44,22,12,white)
+		name.TextXAlignment=Enum.TextXAlignment.Left
+		local action=make('TextButton',row,{Position=UDim2.fromOffset(70,7),Size=UDim2.fromOffset(55,30),BackgroundColor3=color(64,82,110),BorderSizePixel=0,Text='MARCAR',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=10,ZIndex=6,AutoButtonColor=false})
+		round(action,8)
+		action.Position=UDim2.fromOffset(68,5)
+		action.Size=UDim2.fromOffset(38,24)
+		local trash=make('TextButton',row,{Position=UDim2.fromOffset(128,7),Size=UDim2.fromOffset(24,30),BackgroundColor3=color(100,40,55),BorderSizePixel=0,Text='🗑',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=13,ZIndex=6,AutoButtonColor=false,Visible=false})
+		round(trash,8)
+		trash.Position=UDim2.fromOffset(110,5)
+		trash.Size=UDim2.fromOffset(20,24)
+		sectors[slot]={row=row,icon=icon,name=name,action=action,trash=trash}
+		slotButtons[slot]=action
 	end
-	for n,slot in ipairs(slots) do
-		local group=make('Frame',frame,{Size=UDim2.fromScale(1,1),BackgroundTransparency=1})
-		local pieces={}; local rims={}
-		local angle=(n-1)*math.pi/2
-		for j=-21,21 do
-			local a=angle+j*math.pi/90
-			table.insert(pieces,strip(group,a,123,253,10,color(24,35,57),2))
-			table.insert(rims,strip(group,a,251,255,10,color(83,108,160),3))
-		end
-		local x=260+math.sin(angle)*188; local y=260-math.cos(angle)*188
-		local icon=label(group,'+',x-55,y-39,110,42,32,color(95,174,255))
-		label(group,'Point '..slot,x-72,y+3,144,23,17)
-		local info=label(group,'Marcar',x-67,y+25,134,18,11,color(170,190,220))
-		rows[slot]=info
-		sectors[slot]={pieces=pieces,rims=rims,icon=icon}
-	end
-	local hub=make('Frame',frame,{AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UDim2.fromOffset(236,236),BackgroundColor3=color(15,24,43),BorderSizePixel=0,ZIndex=4})
-	make('UICorner',hub,{CornerRadius=UDim.new(1,0)})
-	make('UIStroke',hub,{Color=color(72,132,220),Thickness=2})
-	local hubTitle=label(hub,'?? Spawn',8,53,220,36,24)
-	local hubInfo=label(hub,'Checkpoint',8,94,220,25,14,color(170,190,220))
-	local hubHint=label(hub,'E: remarcar',8,145,220,26,13,color(170,190,220))
-	local spawnButton=make('TextButton',hub,{Position=UDim2.fromOffset(28,178),Size=UDim2.fromOffset(180,32),BackgroundColor3=color(39,77,143),Text='Marcar spawn',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=14,ZIndex=6,BorderSizePixel=0})
+	for _,slot in ipairs(slots) do createRow(slot) end
+	-- A linha SPAWN usa o mesmo layout dos outros pontos.
+	local oldSpawnButton
+	local spawnButton=make('TextButton',panel,{Position=UDim2.fromOffset(18,170),Size=UDim2.fromOffset(324,32),BackgroundColor3=color(39,77,143),BorderSizePixel=0,Text='SPAWN  •  MARCAR',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=12,ZIndex=6,AutoButtonColor=false})
 	round(spawnButton,8)
+	oldSpawnButton=spawnButton
+	oldSpawnButton:Destroy()
+	spawnButton=slotButtons[0]
+	round(spawnButton,8)
+	status.Parent=panel
+	status.Position=UDim2.fromOffset(10,130)
+	status.Size=UDim2.fromOffset(280,20)
+	status.TextXAlignment=Enum.TextXAlignment.Center
+	status.TextSize=9
+	local hubHint={Text=''}
 	local function current()
 		local char=player.Character
 		local hum=char and char:FindFirstChildOfClass('Humanoid')
@@ -24787,12 +24803,12 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end)
 	local function refresh(i)
 		local pos=saved[i]
-		if rows[i] then
-			rows[i].Text=pos and '' or 'Marcar'
-			rows[i].TextColor3=color(166,180,207)
-			sectors[i].icon.Text=pos and '??' or '+'
+		if sectors[i] then
+			sectors[i].icon.TextColor3=pos and color(0,225,125) or color(150,175,205)
+			sectors[i].action.Text=pos and 'IR' or 'MARCAR'
+			sectors[i].action.BackgroundColor3=pos and color(35,118,190) or color(64,82,110)
+			sectors[i].trash.Visible=pos~=nil
 		end
-		previous=nil
 	end
 	local function save(i)
 		placing=i; armedAt=os.clock()
@@ -24845,62 +24861,45 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		marker(i,hit.Position); refresh(i)
 		status.Text=i==0 and 'Checkpoint marcado' or ('Point '..i..' marcado')
 	end)
-	local function selectSlot()
-		local center=frame.AbsolutePosition+frame.AbsoluteSize/2
-		local delta=UIS:GetMouseLocation()-center
-		if delta.Magnitude<frame.AbsoluteSize.X*.225 then return 0 end
-		local angle=math.atan2(delta.X,-delta.Y)
-		return slots[math.floor((angle+math.pi/4)/(math.pi/2))%4+1]
-	end
 	local function paint(slot)
-		previous=slot
 		for k,sector in pairs(sectors) do
 			local selected=k==slot
-			local removing=selected and deleting
-			for _,p in ipairs(sector.pieces) do
-				p.BackgroundColor3=removing and color(130,40,55) or selected and color(30,84,164) or color(24,35,57)
-				p.BackgroundTransparency=0
-			end
-			for _,p in ipairs(sector.rims) do p.BackgroundColor3=removing and color(255,85,100) or selected and color(38,192,255) or color(83,108,160) end
-			sector.icon.Text=removing and '??' or saved[k] and '??' or '+'
+			local marked=saved[k]~=nil
+			sector.row.BackgroundColor3=selected and color(30,70,110) or color(24,35,57)
+			sector.icon.TextColor3=marked and color(0,225,125) or color(150,175,205)
+			sector.action.Text=marked and 'IR' or 'MARCAR'
+			sector.action.BackgroundColor3=marked and color(35,118,190) or color(64,82,110)
+			sector.trash.Visible=marked
 		end
-		hubTitle.Text=slot==0 and (deleting and '?? Spawn' or '?? Spawn') or 'Point '..slot
-		hubInfo.Text=deleting and 'Clique para apagar' or saved[slot] and 'Clique para ir' or 'Clique para marcar'
-		hubHint.Text=saved[slot] and 'E: remarcar' or ''
-		spawnButton.Text=saved[0] and 'Remarcar spawn' or 'Marcar spawn'
-		spawnButton.Visible=slot==0 and not deleting
+		hubHint.Text=saved[slot] and 'E: remarcar • X: apagar' or 'E: marcar'
 	end
-	local function updateSelection()
-		local slot=selectSlot()
-		if chosen~=slot then chosen=slot; hoverSince=os.clock(); deleting=false; previous=nil end
-		-- Do not arm deletion while the cursor is on the dedicated spawn button.
-		local m=UIS:GetMouseLocation(); local a=spawnButton.AbsolutePosition; local b=a+spawnButton.AbsoluteSize
-		local onButton=slot==0 and spawnButton.Visible and m.X>=a.X and m.X<=b.X and m.Y>=a.Y and m.Y<=b.Y
-		if onButton then hoverSince=os.clock() end
-		local armed=saved[slot]~=nil and not onButton and os.clock()-hoverSince>=HOLD_DELETE
-		if armed~=deleting then deleting=armed; previous=nil end
-		if previous~=slot then paint(slot) end
-		return slot,onButton
-	end
-	local wheelConnection=RunService.RenderStepped:Connect(function()
-		if open then updateSelection() end
-	end)
 	local function markSlot(i)
 		setOpen(false); save(i)
 	end
-	spawnButton.Activated:Connect(function() if open then markSlot(0) end end)
+	for slot,button in pairs(slotButtons) do
+		button.MouseEnter:Connect(function() if open then chosen=slot; paint(slot) end end)
+		button.Activated:Connect(function()
+			if not open then return end
+			chosen=slot; paint(slot)
+			if saved[slot] then tp(slot); setOpen(false) else markSlot(slot) end
+		end)
+		sectors[slot].trash.Activated:Connect(function()
+			if open and saved[slot] then clear(slot); paint(slot) end
+		end)
+	end
 	UIS.InputBegan:Connect(function(input,processed)
 		if not open or choosing or UIS:GetFocusedTextBox() then return end
 		if input.KeyCode==Enum.KeyCode.Escape then setOpen(false); return end
-		local slot,onButton=updateSelection()
-		if input.KeyCode==Enum.KeyCode.E and not processed then markSlot(slot); return end
-		if input.UserInputType==Enum.UserInputType.MouseButton1 then
-			if onButton then return end
-			if deleting and saved[slot] then
-				clear(slot); hoverSince=os.clock(); deleting=false; previous=nil
-			elseif saved[slot] then tp(slot); setOpen(false)
-			else markSlot(slot) end
+		if processed then return end
+		local keySlots={[Enum.KeyCode.One]=1,[Enum.KeyCode.Two]=2,[Enum.KeyCode.Three]=3,[Enum.KeyCode.Four]=4,[Enum.KeyCode.Zero]=0}
+		local slot=keySlots[input.KeyCode]
+		if slot then
+			chosen=slot; paint(slot)
+			if slot==0 then markSlot(0) elseif saved[slot] then tp(slot); setOpen(false) else markSlot(slot) end
+			return
 		end
+		if input.KeyCode==Enum.KeyCode.E and chosen then markSlot(chosen); return end
+		if input.KeyCode==Enum.KeyCode.X and chosen and chosen~=0 and saved[chosen] then clear(chosen); paint(chosen); return end
 	end)
 	-- Efeito de morte inspirado no GTA, inteiramente local.
 	local Lighting=game:GetService('Lighting')
@@ -25040,7 +25039,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		updateKey()
 		if bind:IsA('TextBox') then bind:ReleaseFocus() end
 	end
-	pointButton.Activated:Connect(function() setOpen(not open) end)
+	pointButton.Activated:Connect(function() setOpen(not open); if open then paint(chosen or 0) end end)
 	if bind and bind:IsA('TextBox') then
 		bind.ClearTextOnFocus=false
 		bind.TextEditable=true
@@ -25064,12 +25063,11 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			return
 		end
 		if processed or UIS:GetFocusedTextBox() then return end
-		if key and input.KeyCode==key and _G.HPX_Atalhos[key.Name]==owner then setOpen(true) end
+		if key and input.KeyCode==key and _G.HPX_Atalhos[key.Name]==owner then setOpen(not open); if open then paint(chosen or 0) end end
 	end)
-	UIS.InputEnded:Connect(function(input) if key and input.KeyCode==key then setOpen(false) end end)
 	UIS.WindowFocusReleased:Connect(function() setOpen(false) end)
 	script.Destroying:Connect(function()
-		setOpen(false); wheelConnection:Disconnect(); blur:Destroy()
+		setOpen(false); blur:Destroy()
 		if cameraConnection then cameraConnection:Disconnect() end
 		if key and _G.HPX_Atalhos[key.Name]==owner then _G.HPX_Atalhos[key.Name]=nil end
 		generation+=1
