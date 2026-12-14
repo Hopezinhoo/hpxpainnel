@@ -93,333 +93,555 @@ end
 rawset(_G, HPX_RUNTIME_KEY, HPX_RUNTIME)
 
 local Converted = {
-	["_ScreenGui"] = Instance.new("ScreenGui");
+	["_HPX"] = Instance.new("ScreenGui");
 	["_mainFrame"] = Instance.new("Frame");
-	["_MenuButtons"] = Instance.new("LocalScript");
-	["_FotoConfig"] = Instance.new("LocalScript");
-	["_H"] = Instance.new("LocalScript");
+	["_NavegarMenu"] = Instance.new("LocalScript");
+	["_FotoPerfil"] = Instance.new("LocalScript");
+	["_AlternarPainel"] = Instance.new("LocalScript");
 	["_configUS"] = Instance.new("Frame");
-	["_LocalScript"] = Instance.new("LocalScript");
+	["_NomeJogador"] = Instance.new("LocalScript");
 	["_ImageLabel"] = Instance.new("ImageLabel");
 	["_UICorner"] = Instance.new("UICorner");
 	["_UIStroke"] = Instance.new("UIStroke");
 	["_username"] = Instance.new("TextLabel");
 	["_UITextSizeConstraint"] = Instance.new("UITextSizeConstraint");
 	["_pingLabel"] = Instance.new("TextLabel");
-	["_LocalScript1"] = Instance.new("LocalScript");
+	["_MedirPing"] = Instance.new("LocalScript");
 	["_UITextSizeConstraint1"] = Instance.new("UITextSizeConstraint");
 	["_fpsLabel"] = Instance.new("TextLabel");
-	["_LocalScript2"] = Instance.new("LocalScript");
+	["_MedirFPS"] = Instance.new("LocalScript");
 	["_UITextSizeConstraint2"] = Instance.new("UITextSizeConstraint");
 	["_platformLabel"] = Instance.new("TextLabel");
-	["_LocalScript3"] = Instance.new("LocalScript");
+	["_DetectarPlataforma"] = Instance.new("LocalScript");
 	["_UITextSizeConstraint3"] = Instance.new("UITextSizeConstraint");
 	["_tecla H"] = Instance.new("TextLabel");
 	["_UITextSizeConstraint4"] = Instance.new("UITextSizeConstraint");
 	["_UICorner1"] = Instance.new("UICorner");
-	["_Nota"] = Instance.new("Frame");
+	["_Favoritos"] = Instance.new("Frame");
 	["_UIStroke1"] = Instance.new("UIStroke");
 	["_UICorner2"] = Instance.new("UICorner");
 	["_UIStroke2"] = Instance.new("UIStroke");
-	["_animações"] = Instance.new("Frame");
+	["_Titulo"] = Instance.new("TextLabel");
+	["_Limite"] = Instance.new("UITextSizeConstraint");
+	["_Contagem"] = Instance.new("TextLabel");
+	["_Limite1"] = Instance.new("UITextSizeConstraint");
+	["_Dica"] = Instance.new("TextLabel");
+	["_Limite2"] = Instance.new("UITextSizeConstraint");
+	["_Lista"] = Instance.new("Frame");
+	["_Grade"] = Instance.new("UIGridLayout");
+	["_Favorito1"] = Instance.new("TextButton");
+	["_Limite3"] = Instance.new("UITextSizeConstraint");
+	["_Cantos"] = Instance.new("UICorner");
+	["_Estrela"] = Instance.new("TextLabel");
+	["_Limite4"] = Instance.new("UITextSizeConstraint");
+	["_Titulo1"] = Instance.new("TextLabel");
+	["_Limite5"] = Instance.new("UITextSizeConstraint");
+	["_Tecla"] = Instance.new("TextBox");
 	["_UICorner3"] = Instance.new("UICorner");
+	["_UITextSizeConstraint5"] = Instance.new("UITextSizeConstraint");
+	["_Favorito2"] = Instance.new("TextButton");
+	["_Limite6"] = Instance.new("UITextSizeConstraint");
+	["_Cantos1"] = Instance.new("UICorner");
+	["_Estrela1"] = Instance.new("TextLabel");
+	["_Limite7"] = Instance.new("UITextSizeConstraint");
+	["_Titulo2"] = Instance.new("TextLabel");
+	["_Limite8"] = Instance.new("UITextSizeConstraint");
+	["_Tecla1"] = Instance.new("TextBox");
+	["_UICorner4"] = Instance.new("UICorner");
+	["_UITextSizeConstraint6"] = Instance.new("UITextSizeConstraint");
+	["_Favorito3"] = Instance.new("TextButton");
+	["_Limite9"] = Instance.new("UITextSizeConstraint");
+	["_Cantos2"] = Instance.new("UICorner");
+	["_Estrela2"] = Instance.new("TextLabel");
+	["_Limite10"] = Instance.new("UITextSizeConstraint");
+	["_Titulo3"] = Instance.new("TextLabel");
+	["_Limite11"] = Instance.new("UITextSizeConstraint");
+	["_Tecla2"] = Instance.new("TextBox");
+	["_UICorner5"] = Instance.new("UICorner");
+	["_UITextSizeConstraint7"] = Instance.new("UITextSizeConstraint");
+	["_Favorito4"] = Instance.new("TextButton");
+	["_Limite12"] = Instance.new("UITextSizeConstraint");
+	["_Cantos3"] = Instance.new("UICorner");
+	["_Estrela3"] = Instance.new("TextLabel");
+	["_Limite13"] = Instance.new("UITextSizeConstraint");
+	["_Titulo4"] = Instance.new("TextLabel");
+	["_Limite14"] = Instance.new("UITextSizeConstraint");
+	["_Tecla3"] = Instance.new("TextBox");
+	["_UICorner6"] = Instance.new("UICorner");
+	["_UITextSizeConstraint8"] = Instance.new("UITextSizeConstraint");
+	["_animações"] = Instance.new("Frame");
+	["_UICorner7"] = Instance.new("UICorner");
 	["_ScrollingFrame"] = Instance.new("ScrollingFrame");
 	["_UIPadding"] = Instance.new("UIPadding");
 	["_UIGridLayout"] = Instance.new("UIGridLayout");
-	["_voxUp"] = Instance.new("Frame");
-	["_UICorner4"] = Instance.new("UICorner");
+	["_Jogos"] = Instance.new("Frame");
+	["_UICorner8"] = Instance.new("UICorner");
 	["_UIPadding1"] = Instance.new("UIPadding");
 	["_RoVibes"] = Instance.new("ScrollingFrame");
-	["_UICorner5"] = Instance.new("UICorner");
-	["_GrimoryButton"] = Instance.new("TextButton");
-	["_LocalScript4"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint5"] = Instance.new("UITextSizeConstraint");
-	["_UICorner6"] = Instance.new("UICorner");
-	["_TextLabel"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint6"] = Instance.new("UITextSizeConstraint");
-	["_keybutton"] = Instance.new("TextBox");
-	["_UICorner7"] = Instance.new("UICorner");
-	["_UITextSizeConstraint7"] = Instance.new("UITextSizeConstraint");
+	["_UICorner9"] = Instance.new("UICorner");
+	["_CmdGrimorio"] = Instance.new("TextButton");
+	["_AcaoGrimorio"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint9"] = Instance.new("UITextSizeConstraint");
+	["_UICorner10"] = Instance.new("UICorner");
+	["_Titulo5"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint10"] = Instance.new("UITextSizeConstraint");
+	["_Atalho"] = Instance.new("TextBox");
+	["_UICorner11"] = Instance.new("UICorner");
+	["_UITextSizeConstraint11"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke3"] = Instance.new("UIStroke");
+	["_Favoritar"] = Instance.new("TextButton");
+	["_Limite15"] = Instance.new("UITextSizeConstraint");
+	["_Executar"] = Instance.new("BindableEvent");
 	["_UIGridLayout1"] = Instance.new("UIGridLayout");
 	["_UIPadding2"] = Instance.new("UIPadding");
-	["_LuckButton"] = Instance.new("TextButton");
-	["_LocalScript5"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint8"] = Instance.new("UITextSizeConstraint");
-	["_UICorner8"] = Instance.new("UICorner");
-	["_TextLabel1"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint9"] = Instance.new("UITextSizeConstraint");
-	["_keybutton1"] = Instance.new("TextBox");
-	["_UICorner9"] = Instance.new("UICorner");
-	["_UITextSizeConstraint10"] = Instance.new("UITextSizeConstraint");
-	["_chestButton"] = Instance.new("TextButton");
-	["_LocalScript6"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint11"] = Instance.new("UITextSizeConstraint");
-	["_UICorner10"] = Instance.new("UICorner");
-	["_TextLabel2"] = Instance.new("TextLabel");
+	["_CmdLuckyBlock"] = Instance.new("TextButton");
+	["_AcaoLuckyBlock"] = Instance.new("LocalScript");
 	["_UITextSizeConstraint12"] = Instance.new("UITextSizeConstraint");
-	["_keybutton2"] = Instance.new("TextBox");
-	["_UICorner11"] = Instance.new("UICorner");
-	["_UITextSizeConstraint13"] = Instance.new("UITextSizeConstraint");
-	["_PumpkinGunButton"] = Instance.new("TextButton");
-	["_LocalScript7"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint14"] = Instance.new("UITextSizeConstraint");
 	["_UICorner12"] = Instance.new("UICorner");
-	["_TextLabel3"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint15"] = Instance.new("UITextSizeConstraint");
-	["_keybutton3"] = Instance.new("TextBox");
+	["_Titulo6"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint13"] = Instance.new("UITextSizeConstraint");
+	["_Atalho1"] = Instance.new("TextBox");
 	["_UICorner13"] = Instance.new("UICorner");
-	["_UITextSizeConstraint16"] = Instance.new("UITextSizeConstraint");
-	["_UIListLayout"] = Instance.new("UIListLayout");
-	["_TextLabel4"] = Instance.new("TextLabel");
-	["_stalker"] = Instance.new("Frame");
-	["_LocalScript8"] = Instance.new("LocalScript");
-	["_SeachBox"] = Instance.new("TextBox");
-	["_seach"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint17"] = Instance.new("UITextSizeConstraint");
+	["_UITextSizeConstraint14"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke4"] = Instance.new("UIStroke");
+	["_Favoritar1"] = Instance.new("TextButton");
+	["_Limite16"] = Instance.new("UITextSizeConstraint");
+	["_Executar1"] = Instance.new("BindableEvent");
+	["_CmdBau"] = Instance.new("TextButton");
+	["_AcaoBau"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint15"] = Instance.new("UITextSizeConstraint");
 	["_UICorner14"] = Instance.new("UICorner");
+	["_Titulo7"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint16"] = Instance.new("UITextSizeConstraint");
+	["_Atalho2"] = Instance.new("TextBox");
 	["_UICorner15"] = Instance.new("UICorner");
-	["_Cmds"] = Instance.new("Frame");
-	["_verButton"] = Instance.new("TextButton");
-	["_LocalScript9"] = Instance.new("LocalScript");
-	["_UICorner16"] = Instance.new("UICorner");
+	["_UITextSizeConstraint17"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke5"] = Instance.new("UIStroke");
+	["_Favoritar2"] = Instance.new("TextButton");
+	["_Limite17"] = Instance.new("UITextSizeConstraint");
+	["_Executar2"] = Instance.new("BindableEvent");
+	["_CmdPumpkin"] = Instance.new("TextButton");
+	["_AcaoPumpkin"] = Instance.new("LocalScript");
 	["_UITextSizeConstraint18"] = Instance.new("UITextSizeConstraint");
-	["_syncButton"] = Instance.new("TextButton");
-	["_LocalScript10"] = Instance.new("LocalScript");
-	["_UICorner17"] = Instance.new("UICorner");
+	["_UICorner16"] = Instance.new("UICorner");
+	["_Titulo8"] = Instance.new("TextLabel");
 	["_UITextSizeConstraint19"] = Instance.new("UITextSizeConstraint");
-	["_TpButton"] = Instance.new("TextButton");
-	["_LocalScript11"] = Instance.new("LocalScript");
-	["_UICorner18"] = Instance.new("UICorner");
+	["_Atalho3"] = Instance.new("TextBox");
+	["_UICorner17"] = Instance.new("UICorner");
 	["_UITextSizeConstraint20"] = Instance.new("UITextSizeConstraint");
-	["_UIGridLayout2"] = Instance.new("UIGridLayout");
-	["_carinhoButton"] = Instance.new("TextButton");
-	["_LocalScript12"] = Instance.new("LocalScript");
-	["_UICorner19"] = Instance.new("UICorner");
+	["_UIStroke6"] = Instance.new("UIStroke");
+	["_Favoritar3"] = Instance.new("TextButton");
+	["_Limite18"] = Instance.new("UITextSizeConstraint");
+	["_Executar3"] = Instance.new("BindableEvent");
+	["_UIListLayout"] = Instance.new("UIListLayout");
+	["_Titulo9"] = Instance.new("TextLabel");
 	["_UITextSizeConstraint21"] = Instance.new("UITextSizeConstraint");
-	["_UIPadding3"] = Instance.new("UIPadding");
-	["_Lista"] = Instance.new("ScrollingFrame");
+	["_Jogadores"] = Instance.new("Frame");
+	["_ListaJogadores"] = Instance.new("LocalScript");
+	["_BuscarJogador"] = Instance.new("TextBox");
+	["_FiltrarJogadores"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint22"] = Instance.new("UITextSizeConstraint");
+	["_UICorner18"] = Instance.new("UICorner");
+	["_UICorner19"] = Instance.new("UICorner");
+	["_Lista1"] = Instance.new("ScrollingFrame");
 	["_Banner"] = Instance.new("TextButton");
 	["_UICorner20"] = Instance.new("UICorner");
-	["_UIPadding4"] = Instance.new("UIPadding");
-	["_UIGridLayout3"] = Instance.new("UIGridLayout");
+	["_UIPadding3"] = Instance.new("UIPadding");
+	["_UIGridLayout2"] = Instance.new("UIGridLayout");
+	["_Comandos"] = Instance.new("ScrollingFrame");
+	["_CmdVer"] = Instance.new("TextButton");
+	["_AcaoVer"] = Instance.new("LocalScript");
 	["_UICorner21"] = Instance.new("UICorner");
+	["_UITextSizeConstraint23"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke7"] = Instance.new("UIStroke");
+	["_Titulo10"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint24"] = Instance.new("UITextSizeConstraint");
+	["_Atalho4"] = Instance.new("TextBox");
+	["_UITextSizeConstraint25"] = Instance.new("UITextSizeConstraint");
+	["_UICorner22"] = Instance.new("UICorner");
+	["_Favoritar4"] = Instance.new("TextButton");
+	["_Limite19"] = Instance.new("UITextSizeConstraint");
+	["_Executar4"] = Instance.new("BindableEvent");
+	["_CmdSincronizar"] = Instance.new("TextButton");
+	["_AcaoSincronizar"] = Instance.new("LocalScript");
+	["_UICorner23"] = Instance.new("UICorner");
+	["_UITextSizeConstraint26"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke8"] = Instance.new("UIStroke");
+	["_Titulo11"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint27"] = Instance.new("UITextSizeConstraint");
+	["_Atalho5"] = Instance.new("TextBox");
+	["_UITextSizeConstraint28"] = Instance.new("UITextSizeConstraint");
+	["_UICorner24"] = Instance.new("UICorner");
+	["_Favoritar5"] = Instance.new("TextButton");
+	["_Limite20"] = Instance.new("UITextSizeConstraint");
+	["_Executar5"] = Instance.new("BindableEvent");
+	["_CmdTeleportar"] = Instance.new("TextButton");
+	["_AcaoTeleportar"] = Instance.new("LocalScript");
+	["_UICorner25"] = Instance.new("UICorner");
+	["_UITextSizeConstraint29"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke9"] = Instance.new("UIStroke");
+	["_Titulo12"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint30"] = Instance.new("UITextSizeConstraint");
+	["_Atalho6"] = Instance.new("TextBox");
+	["_UITextSizeConstraint31"] = Instance.new("UITextSizeConstraint");
+	["_UICorner26"] = Instance.new("UICorner");
+	["_Favoritar6"] = Instance.new("TextButton");
+	["_Limite21"] = Instance.new("UITextSizeConstraint");
+	["_Executar6"] = Instance.new("BindableEvent");
+	["_UIGridLayout3"] = Instance.new("UIGridLayout");
+	["_CmdCarinho"] = Instance.new("TextButton");
+	["_AcaoCarinho"] = Instance.new("LocalScript");
+	["_UICorner27"] = Instance.new("UICorner");
+	["_UITextSizeConstraint32"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke10"] = Instance.new("UIStroke");
+	["_Titulo13"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint33"] = Instance.new("UITextSizeConstraint");
+	["_Atalho7"] = Instance.new("TextBox");
+	["_UITextSizeConstraint34"] = Instance.new("UITextSizeConstraint");
+	["_UICorner28"] = Instance.new("UICorner");
+	["_Favoritar7"] = Instance.new("TextButton");
+	["_Limite22"] = Instance.new("UITextSizeConstraint");
+	["_Executar7"] = Instance.new("BindableEvent");
+	["_UIPadding4"] = Instance.new("UIPadding");
+	["_PlayerSelecionado"] = Instance.new("StringValue");
+	["_FlyAtivo"] = Instance.new("BoolValue");
+	["_UICorner29"] = Instance.new("UICorner");
 	["_UIAspectRatioConstraint"] = Instance.new("UIAspectRatioConstraint");
 	["_Versao"] = Instance.new("TextLabel");
 	["_ChatFrame"] = Instance.new("Frame");
-	["_LocalScript13"] = Instance.new("LocalScript");
-	["_UICorner22"] = Instance.new("UICorner");
+	["_PresencaChat"] = Instance.new("LocalScript");
+	["_UICorner30"] = Instance.new("UICorner");
 	["_UIPadding5"] = Instance.new("UIPadding");
 	["_Chat"] = Instance.new("ImageLabel");
-	["_LocalScript14"] = Instance.new("LocalScript");
-	["_UICorner23"] = Instance.new("UICorner");
+	["_ControlarChat"] = Instance.new("LocalScript");
+	["_UICorner31"] = Instance.new("UICorner");
 	["_escrita"] = Instance.new("TextBox");
-	["_UICorner24"] = Instance.new("UICorner");
+	["_UICorner32"] = Instance.new("UICorner");
 	["_UIPadding6"] = Instance.new("UIPadding");
-	["_UITextSizeConstraint22"] = Instance.new("UITextSizeConstraint");
+	["_UITextSizeConstraint35"] = Instance.new("UITextSizeConstraint");
 	["_Enviar"] = Instance.new("ImageButton");
-	["_UICorner25"] = Instance.new("UICorner");
+	["_UICorner33"] = Instance.new("UICorner");
 	["_ImageLabel1"] = Instance.new("ImageLabel");
 	["_UIAspectRatioConstraint1"] = Instance.new("UIAspectRatioConstraint");
 	["_UIListLayout1"] = Instance.new("UIListLayout");
 	["_hpx"] = Instance.new("TextLabel");
-	["_movi"] = Instance.new("Frame");
-	["_AtalhosManager"] = Instance.new("LocalScript");
-	["_UICorner26"] = Instance.new("UICorner");
-	["_ScrollingFrame1"] = Instance.new("ScrollingFrame");
+	["_Movimento"] = Instance.new("Frame");
+	["_ComandosHPX"] = Instance.new("LocalScript");
+	["_UICorner34"] = Instance.new("UICorner");
+	["_Acoes"] = Instance.new("ScrollingFrame");
 	["_UIGridLayout4"] = Instance.new("UIGridLayout");
 	["_UIPadding7"] = Instance.new("UIPadding");
-	["_reverseButton"] = Instance.new("TextButton");
-	["_LocalScript15"] = Instance.new("LocalScript");
-	["_UICorner27"] = Instance.new("UICorner");
-	["_tecla"] = Instance.new("TextBox");
-	["_UITextSizeConstraint23"] = Instance.new("UITextSizeConstraint");
-	["_UICorner28"] = Instance.new("UICorner");
-	["_UITextSizeConstraint24"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke3"] = Instance.new("UIStroke");
-	["_TextLabel5"] = Instance.new("TextLabel");
-	["_clicktpButton"] = Instance.new("TextButton");
-	["_LocalScript16"] = Instance.new("LocalScript");
-	["_UICorner29"] = Instance.new("UICorner");
-	["_keybutton4"] = Instance.new("TextBox");
-	["_UITextSizeConstraint25"] = Instance.new("UITextSizeConstraint");
-	["_UICorner30"] = Instance.new("UICorner");
-	["_UITextSizeConstraint26"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel6"] = Instance.new("TextLabel");
-	["_UIStroke4"] = Instance.new("UIStroke");
-	["_EspButton"] = Instance.new("TextButton");
-	["_LocalScript17"] = Instance.new("LocalScript");
-	["_UICorner31"] = Instance.new("UICorner");
-	["_keybutton5"] = Instance.new("TextBox");
-	["_UITextSizeConstraint27"] = Instance.new("UITextSizeConstraint");
-	["_UICorner32"] = Instance.new("UICorner");
-	["_UITextSizeConstraint28"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke5"] = Instance.new("UIStroke");
-	["_TextLabel7"] = Instance.new("TextLabel");
-	["_NoclipButton"] = Instance.new("TextButton");
-	["_LocalScript18"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint29"] = Instance.new("UITextSizeConstraint");
-	["_UICorner33"] = Instance.new("UICorner");
-	["_TextLabel8"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint30"] = Instance.new("UITextSizeConstraint");
-	["_keybutton6"] = Instance.new("TextBox");
-	["_UICorner34"] = Instance.new("UICorner");
-	["_UITextSizeConstraint31"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke6"] = Instance.new("UIStroke");
+	["_CmdReverso"] = Instance.new("TextButton");
+	["_AcaoReverso"] = Instance.new("LocalScript");
 	["_UICorner35"] = Instance.new("UICorner");
-	["_FantasmaVerButton"] = Instance.new("TextButton");
-	["_LocalScript19"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint32"] = Instance.new("UITextSizeConstraint");
-	["_UICorner36"] = Instance.new("UICorner");
-	["_TextLabel9"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint33"] = Instance.new("UITextSizeConstraint");
-	["_keybutton7"] = Instance.new("TextBox");
-	["_UICorner37"] = Instance.new("UICorner");
-	["_UITextSizeConstraint34"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke7"] = Instance.new("UIStroke");
-	["_VoarButton"] = Instance.new("TextButton");
-	["_Fly"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint35"] = Instance.new("UITextSizeConstraint");
-	["_UICorner38"] = Instance.new("UICorner");
-	["_TextLabel10"] = Instance.new("TextLabel");
+	["_Atalho8"] = Instance.new("TextBox");
 	["_UITextSizeConstraint36"] = Instance.new("UITextSizeConstraint");
-	["_keybutton8"] = Instance.new("TextBox");
-	["_UICorner39"] = Instance.new("UICorner");
+	["_UICorner36"] = Instance.new("UICorner");
 	["_UITextSizeConstraint37"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke8"] = Instance.new("UIStroke");
-	["_EmotesButton"] = Instance.new("TextButton");
-	["_emotes"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint38"] = Instance.new("UITextSizeConstraint");
-	["_UICorner40"] = Instance.new("UICorner");
-	["_TextLabel11"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint39"] = Instance.new("UITextSizeConstraint");
-	["_keybutton9"] = Instance.new("TextBox");
-	["_UICorner41"] = Instance.new("UICorner");
-	["_UITextSizeConstraint40"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke9"] = Instance.new("UIStroke");
-	["_waterButton"] = Instance.new("TextButton");
-	["_cliente"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint41"] = Instance.new("UITextSizeConstraint");
-	["_UICorner42"] = Instance.new("UICorner");
-	["_TextLabel12"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint42"] = Instance.new("UITextSizeConstraint");
-	["_keybutton10"] = Instance.new("TextBox");
-	["_UICorner43"] = Instance.new("UICorner");
-	["_UITextSizeConstraint43"] = Instance.new("UITextSizeConstraint");
-	["_UIStroke10"] = Instance.new("UIStroke");
-	["_CamlivreButton"] = Instance.new("TextButton");
-	["_emotes1"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint44"] = Instance.new("UITextSizeConstraint");
-	["_UICorner44"] = Instance.new("UICorner");
-	["_TextLabel13"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint45"] = Instance.new("UITextSizeConstraint");
-	["_keybutton11"] = Instance.new("TextBox");
-	["_UICorner45"] = Instance.new("UICorner");
-	["_UITextSizeConstraint46"] = Instance.new("UITextSizeConstraint");
 	["_UIStroke11"] = Instance.new("UIStroke");
-	["_pointButton"] = Instance.new("TextButton");
-	["_emotes2"] = Instance.new("LocalScript");
-	["_UITextSizeConstraint47"] = Instance.new("UITextSizeConstraint");
-	["_UICorner46"] = Instance.new("UICorner");
-	["_TextLabel14"] = Instance.new("TextLabel");
-	["_UITextSizeConstraint48"] = Instance.new("UITextSizeConstraint");
-	["_keybutton12"] = Instance.new("TextBox");
-	["_UICorner47"] = Instance.new("UICorner");
-	["_UITextSizeConstraint49"] = Instance.new("UITextSizeConstraint");
+	["_Titulo14"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint38"] = Instance.new("UITextSizeConstraint");
+	["_Favoritar8"] = Instance.new("TextButton");
+	["_Limite23"] = Instance.new("UITextSizeConstraint");
+	["_Executar8"] = Instance.new("BindableEvent");
+	["_CmdCliqueTP"] = Instance.new("TextButton");
+	["_AcaoCliqueTP"] = Instance.new("LocalScript");
+	["_UICorner37"] = Instance.new("UICorner");
+	["_Atalho9"] = Instance.new("TextBox");
+	["_UITextSizeConstraint39"] = Instance.new("UITextSizeConstraint");
+	["_UICorner38"] = Instance.new("UICorner");
+	["_UITextSizeConstraint40"] = Instance.new("UITextSizeConstraint");
+	["_Titulo15"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint41"] = Instance.new("UITextSizeConstraint");
 	["_UIStroke12"] = Instance.new("UIStroke");
-	["_UIListLayout2"] = Instance.new("UIListLayout");
-	["_ScrollingFrame2"] = Instance.new("ScrollingFrame");
-	["_UIPadding8"] = Instance.new("UIPadding");
-	["_RunButton"] = Instance.new("TextButton");
-	["_LocalScript20"] = Instance.new("LocalScript");
+	["_Favoritar9"] = Instance.new("TextButton");
+	["_Limite24"] = Instance.new("UITextSizeConstraint");
+	["_Executar9"] = Instance.new("BindableEvent");
+	["_CmdEspiao"] = Instance.new("TextButton");
+	["_AcaoEspiao"] = Instance.new("LocalScript");
+	["_UICorner39"] = Instance.new("UICorner");
+	["_Atalho10"] = Instance.new("TextBox");
+	["_UITextSizeConstraint42"] = Instance.new("UITextSizeConstraint");
+	["_UICorner40"] = Instance.new("UICorner");
+	["_UITextSizeConstraint43"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke13"] = Instance.new("UIStroke");
+	["_Titulo16"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint44"] = Instance.new("UITextSizeConstraint");
+	["_Favoritar10"] = Instance.new("TextButton");
+	["_Limite25"] = Instance.new("UITextSizeConstraint");
+	["_Executar10"] = Instance.new("BindableEvent");
+	["_CmdNoclip"] = Instance.new("TextButton");
+	["_AcaoNoclip"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint45"] = Instance.new("UITextSizeConstraint");
+	["_UICorner41"] = Instance.new("UICorner");
+	["_Titulo17"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint46"] = Instance.new("UITextSizeConstraint");
+	["_Atalho11"] = Instance.new("TextBox");
+	["_UICorner42"] = Instance.new("UICorner");
+	["_UITextSizeConstraint47"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke14"] = Instance.new("UIStroke");
+	["_Favoritar11"] = Instance.new("TextButton");
+	["_Limite26"] = Instance.new("UITextSizeConstraint");
+	["_Executar11"] = Instance.new("BindableEvent");
+	["_UICorner43"] = Instance.new("UICorner");
+	["_CmdFantasma"] = Instance.new("TextButton");
+	["_AcaoFantasma"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint48"] = Instance.new("UITextSizeConstraint");
+	["_UICorner44"] = Instance.new("UICorner");
+	["_Titulo18"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint49"] = Instance.new("UITextSizeConstraint");
+	["_Atalho12"] = Instance.new("TextBox");
+	["_UICorner45"] = Instance.new("UICorner");
 	["_UITextSizeConstraint50"] = Instance.new("UITextSizeConstraint");
-	["_UICorner48"] = Instance.new("UICorner");
-	["_GirarButton"] = Instance.new("TextButton");
-	["_LocalScript21"] = Instance.new("LocalScript");
+	["_UIStroke15"] = Instance.new("UIStroke");
+	["_Favoritar12"] = Instance.new("TextButton");
+	["_Limite27"] = Instance.new("UITextSizeConstraint");
+	["_Executar12"] = Instance.new("BindableEvent");
+	["_CmdVoar"] = Instance.new("TextButton");
+	["_AcaoVoar"] = Instance.new("LocalScript");
 	["_UITextSizeConstraint51"] = Instance.new("UITextSizeConstraint");
+	["_UICorner46"] = Instance.new("UICorner");
+	["_Titulo19"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint52"] = Instance.new("UITextSizeConstraint");
+	["_Atalho13"] = Instance.new("TextBox");
+	["_UICorner47"] = Instance.new("UICorner");
+	["_UITextSizeConstraint53"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke16"] = Instance.new("UIStroke");
+	["_Favoritar13"] = Instance.new("TextButton");
+	["_Limite28"] = Instance.new("UITextSizeConstraint");
+	["_Executar13"] = Instance.new("BindableEvent");
+	["_CmdEmotes"] = Instance.new("TextButton");
+	["_AcaoEmotes"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint54"] = Instance.new("UITextSizeConstraint");
+	["_UICorner48"] = Instance.new("UICorner");
+	["_Titulo20"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint55"] = Instance.new("UITextSizeConstraint");
+	["_Atalho14"] = Instance.new("TextBox");
 	["_UICorner49"] = Instance.new("UICorner");
+	["_UITextSizeConstraint56"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke17"] = Instance.new("UIStroke");
+	["_Favoritar14"] = Instance.new("TextButton");
+	["_Limite29"] = Instance.new("UITextSizeConstraint");
+	["_Executar14"] = Instance.new("BindableEvent");
+	["_CmdAndarAgua"] = Instance.new("TextButton");
+	["_AcaoAndarAgua"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint57"] = Instance.new("UITextSizeConstraint");
 	["_UICorner50"] = Instance.new("UICorner");
+	["_Titulo21"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint58"] = Instance.new("UITextSizeConstraint");
+	["_Atalho15"] = Instance.new("TextBox");
+	["_UICorner51"] = Instance.new("UICorner");
+	["_UITextSizeConstraint59"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke18"] = Instance.new("UIStroke");
+	["_Favoritar15"] = Instance.new("TextButton");
+	["_Limite30"] = Instance.new("UITextSizeConstraint");
+	["_Executar15"] = Instance.new("BindableEvent");
+	["_CmdCameraLivre"] = Instance.new("TextButton");
+	["_AcaoCameraLivre"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint60"] = Instance.new("UITextSizeConstraint");
+	["_UICorner52"] = Instance.new("UICorner");
+	["_Titulo22"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint61"] = Instance.new("UITextSizeConstraint");
+	["_Atalho16"] = Instance.new("TextBox");
+	["_UICorner53"] = Instance.new("UICorner");
+	["_UITextSizeConstraint62"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke19"] = Instance.new("UIStroke");
+	["_Favoritar16"] = Instance.new("TextButton");
+	["_Limite31"] = Instance.new("UITextSizeConstraint");
+	["_Executar16"] = Instance.new("BindableEvent");
+	["_CmdMarcar"] = Instance.new("TextButton");
+	["_AcaoMarcar"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint63"] = Instance.new("UITextSizeConstraint");
+	["_UICorner54"] = Instance.new("UICorner");
+	["_Titulo23"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint64"] = Instance.new("UITextSizeConstraint");
+	["_Atalho17"] = Instance.new("TextBox");
+	["_UICorner55"] = Instance.new("UICorner");
+	["_UITextSizeConstraint65"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke20"] = Instance.new("UIStroke");
+	["_Favoritar17"] = Instance.new("TextButton");
+	["_Limite32"] = Instance.new("UITextSizeConstraint");
+	["_Executar17"] = Instance.new("BindableEvent");
+	["_UIListLayout2"] = Instance.new("UIListLayout");
+	["_Ajustes"] = Instance.new("ScrollingFrame");
+	["_UIPadding8"] = Instance.new("UIPadding");
+	["_CmdCorrer"] = Instance.new("TextButton");
+	["_AcaoCorrer"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint66"] = Instance.new("UITextSizeConstraint");
+	["_UICorner56"] = Instance.new("UICorner");
+	["_UIStroke21"] = Instance.new("UIStroke");
+	["_Titulo24"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint67"] = Instance.new("UITextSizeConstraint");
+	["_Atalho18"] = Instance.new("TextBox");
+	["_UITextSizeConstraint68"] = Instance.new("UITextSizeConstraint");
+	["_UICorner57"] = Instance.new("UICorner");
+	["_Favoritar18"] = Instance.new("TextButton");
+	["_Limite33"] = Instance.new("UITextSizeConstraint");
+	["_Executar18"] = Instance.new("BindableEvent");
+	["_CmdGirar"] = Instance.new("TextButton");
+	["_AcaoGirar"] = Instance.new("LocalScript");
+	["_UITextSizeConstraint69"] = Instance.new("UITextSizeConstraint");
+	["_UICorner58"] = Instance.new("UICorner");
+	["_UIStroke22"] = Instance.new("UIStroke");
+	["_Titulo25"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint70"] = Instance.new("UITextSizeConstraint");
+	["_Atalho19"] = Instance.new("TextBox");
+	["_UITextSizeConstraint71"] = Instance.new("UITextSizeConstraint");
+	["_UICorner59"] = Instance.new("UICorner");
+	["_Favoritar19"] = Instance.new("TextButton");
+	["_Limite34"] = Instance.new("UITextSizeConstraint");
+	["_Executar19"] = Instance.new("BindableEvent");
+	["_UICorner60"] = Instance.new("UICorner");
 	["_UIGridLayout5"] = Instance.new("UIGridLayout");
 	["_UIPadding9"] = Instance.new("UIPadding");
 	["_menu"] = Instance.new("ScrollingFrame");
-	["_voxupButton"] = Instance.new("TextButton");
-	["_UICorner51"] = Instance.new("UICorner");
-	["_UITextSizeConstraint52"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel15"] = Instance.new("TextLabel");
-	["_UIStroke13"] = Instance.new("UIStroke");
-	["_stalkerButton"] = Instance.new("TextButton");
-	["_UICorner52"] = Instance.new("UICorner");
-	["_UITextSizeConstraint53"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel16"] = Instance.new("TextLabel");
-	["_UIStroke14"] = Instance.new("UIStroke");
+	["_MenuJogos"] = Instance.new("TextButton");
+	["_UICorner61"] = Instance.new("UICorner");
+	["_UITextSizeConstraint72"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel"] = Instance.new("TextLabel");
+	["_UIStroke23"] = Instance.new("UIStroke");
+	["_MenuJogadores"] = Instance.new("TextButton");
+	["_UICorner62"] = Instance.new("UICorner");
+	["_UITextSizeConstraint73"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel1"] = Instance.new("TextLabel");
+	["_UIStroke24"] = Instance.new("UIStroke");
 	["_animaButton"] = Instance.new("TextButton");
-	["_UICorner53"] = Instance.new("UICorner");
-	["_UITextSizeConstraint54"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel17"] = Instance.new("TextLabel");
-	["_UIStroke15"] = Instance.new("UIStroke");
-	["_MoviButton"] = Instance.new("TextButton");
-	["_UICorner54"] = Instance.new("UICorner");
-	["_UITextSizeConstraint55"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel18"] = Instance.new("TextLabel");
-	["_UIStroke16"] = Instance.new("UIStroke");
+	["_UICorner63"] = Instance.new("UICorner");
+	["_UITextSizeConstraint74"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel2"] = Instance.new("TextLabel");
+	["_UIStroke25"] = Instance.new("UIStroke");
+	["_MenuMovimento"] = Instance.new("TextButton");
+	["_UICorner64"] = Instance.new("UICorner");
+	["_UITextSizeConstraint75"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel3"] = Instance.new("TextLabel");
+	["_UIStroke26"] = Instance.new("UIStroke");
 	["_ConfigButton"] = Instance.new("TextButton");
-	["_UICorner55"] = Instance.new("UICorner");
-	["_UITextSizeConstraint56"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel19"] = Instance.new("TextLabel");
-	["_UIStroke17"] = Instance.new("UIStroke");
+	["_UICorner65"] = Instance.new("UICorner");
+	["_UITextSizeConstraint76"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel4"] = Instance.new("TextLabel");
+	["_UIStroke27"] = Instance.new("UIStroke");
 	["_ChatButton"] = Instance.new("TextButton");
-	["_UICorner56"] = Instance.new("UICorner");
-	["_UITextSizeConstraint57"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel20"] = Instance.new("TextLabel");
-	["_UIStroke18"] = Instance.new("UIStroke");
+	["_UICorner66"] = Instance.new("UICorner");
+	["_UITextSizeConstraint77"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel5"] = Instance.new("TextLabel");
+	["_UIStroke28"] = Instance.new("UIStroke");
 	["_UIPadding10"] = Instance.new("UIPadding");
 	["_UIListLayout3"] = Instance.new("UIListLayout");
-	["_UICorner57"] = Instance.new("UICorner");
+	["_UICorner67"] = Instance.new("UICorner");
 	["_feedbackButton"] = Instance.new("TextButton");
-	["_UICorner58"] = Instance.new("UICorner");
-	["_UITextSizeConstraint58"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel21"] = Instance.new("TextLabel");
-	["_UIStroke19"] = Instance.new("UIStroke");
+	["_UICorner68"] = Instance.new("UICorner");
+	["_UITextSizeConstraint78"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel6"] = Instance.new("TextLabel");
+	["_UIStroke29"] = Instance.new("UIStroke");
 	["_temasButton"] = Instance.new("TextButton");
-	["_UICorner59"] = Instance.new("UICorner");
-	["_UITextSizeConstraint59"] = Instance.new("UITextSizeConstraint");
-	["_TextLabel22"] = Instance.new("TextLabel");
-	["_UIStroke20"] = Instance.new("UIStroke");
+	["_UICorner69"] = Instance.new("UICorner");
+	["_UITextSizeConstraint79"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel7"] = Instance.new("TextLabel");
+	["_UIStroke30"] = Instance.new("UIStroke");
 	["_UIGradient"] = Instance.new("UIGradient");
+	["_danceButton"] = Instance.new("TextButton");
+	["_UICorner70"] = Instance.new("UICorner");
+	["_UITextSizeConstraint80"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel8"] = Instance.new("TextLabel");
+	["_UIStroke31"] = Instance.new("UIStroke");
 	["_feedbackFrame"] = Instance.new("Frame");
-	["_LocalScript22"] = Instance.new("LocalScript");
+	["_EnviarFeedback"] = Instance.new("LocalScript");
 	["_UIAspectRatioConstraint2"] = Instance.new("UIAspectRatioConstraint");
-	["_TextLabel23"] = Instance.new("TextLabel");
-	["_UIStroke21"] = Instance.new("UIStroke");
-	["_TextLabel24"] = Instance.new("TextLabel");
+	["_TextLabel9"] = Instance.new("TextLabel");
+	["_UIStroke32"] = Instance.new("UIStroke");
+	["_UITextSizeConstraint81"] = Instance.new("UITextSizeConstraint");
+	["_TextLabel10"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint82"] = Instance.new("UITextSizeConstraint");
 	["_escrita1"] = Instance.new("TextBox");
 	["_UIPadding11"] = Instance.new("UIPadding");
-	["_UITextSizeConstraint60"] = Instance.new("UITextSizeConstraint");
-	["_UICorner60"] = Instance.new("UICorner");
-	["_UIStroke22"] = Instance.new("UIStroke");
-	["_UIStroke23"] = Instance.new("UIStroke");
+	["_UITextSizeConstraint83"] = Instance.new("UITextSizeConstraint");
+	["_UICorner71"] = Instance.new("UICorner");
+	["_UIStroke33"] = Instance.new("UIStroke");
+	["_UIStroke34"] = Instance.new("UIStroke");
 	["_EnviarFeed"] = Instance.new("TextButton");
-	["_UICorner61"] = Instance.new("UICorner");
+	["_UICorner72"] = Instance.new("UICorner");
+	["_UITextSizeConstraint84"] = Instance.new("UITextSizeConstraint");
 	["_UIPadding12"] = Instance.new("UIPadding");
+	["_UIPadding13"] = Instance.new("UIPadding");
 	["_UIListLayout4"] = Instance.new("UIListLayout");
 	["_UIGradient1"] = Instance.new("UIGradient");
-	["_UICorner62"] = Instance.new("UICorner");
+	["_UICorner73"] = Instance.new("UICorner");
 	["_Temas"] = Instance.new("Frame");
-	["_UICorner63"] = Instance.new("UICorner");
+	["_UICorner74"] = Instance.new("UICorner");
 	["_framestema"] = Instance.new("Frame");
-	["_LocalScript23"] = Instance.new("LocalScript");
-	["_UICorner64"] = Instance.new("UICorner");
+	["_AplicarTemas"] = Instance.new("LocalScript");
+	["_UICorner75"] = Instance.new("UICorner");
 	["_UIAspectRatioConstraint3"] = Instance.new("UIAspectRatioConstraint");
-	["_UIPadding13"] = Instance.new("UIPadding");
+	["_UIPadding14"] = Instance.new("UIPadding");
+	["_AbrirSecao"] = Instance.new("BindableEvent");
+	["_Dance"] = Instance.new("Frame");
+	["_DancasHPX"] = Instance.new("LocalScript");
+	["_UICorner76"] = Instance.new("UICorner");
+	["_ScrollingFrame1"] = Instance.new("ScrollingFrame");
+	["_UIPadding15"] = Instance.new("UIPadding");
+	["_UIGridLayout6"] = Instance.new("UIGridLayout");
+	["_Snowman"] = Instance.new("TextButton");
+	["_UITextSizeConstraint85"] = Instance.new("UITextSizeConstraint");
+	["_UICorner77"] = Instance.new("UICorner");
+	["_Titulo26"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint86"] = Instance.new("UITextSizeConstraint");
+	["_Atalho20"] = Instance.new("TextBox");
+	["_UICorner78"] = Instance.new("UICorner");
+	["_UITextSizeConstraint87"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke35"] = Instance.new("UIStroke");
+	["_Favoritar20"] = Instance.new("TextButton");
+	["_Limite35"] = Instance.new("UITextSizeConstraint");
+	["_Executar20"] = Instance.new("BindableEvent");
+	["_Joryde"] = Instance.new("TextButton");
+	["_UITextSizeConstraint88"] = Instance.new("UITextSizeConstraint");
+	["_UICorner79"] = Instance.new("UICorner");
+	["_Titulo27"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint89"] = Instance.new("UITextSizeConstraint");
+	["_Atalho21"] = Instance.new("TextBox");
+	["_UICorner80"] = Instance.new("UICorner");
+	["_UITextSizeConstraint90"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke36"] = Instance.new("UIStroke");
+	["_Favoritar21"] = Instance.new("TextButton");
+	["_Limite36"] = Instance.new("UITextSizeConstraint");
+	["_Executar21"] = Instance.new("BindableEvent");
+	["_Disco Dance"] = Instance.new("TextButton");
+	["_UITextSizeConstraint91"] = Instance.new("UITextSizeConstraint");
+	["_UICorner81"] = Instance.new("UICorner");
+	["_Titulo28"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint92"] = Instance.new("UITextSizeConstraint");
+	["_Atalho22"] = Instance.new("TextBox");
+	["_UICorner82"] = Instance.new("UICorner");
+	["_UITextSizeConstraint93"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke37"] = Instance.new("UIStroke");
+	["_Favoritar22"] = Instance.new("TextButton");
+	["_Limite37"] = Instance.new("UITextSizeConstraint");
+	["_Executar22"] = Instance.new("BindableEvent");
+	["_Some Dance"] = Instance.new("TextButton");
+	["_UITextSizeConstraint94"] = Instance.new("UITextSizeConstraint");
+	["_UICorner83"] = Instance.new("UICorner");
+	["_Titulo29"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint95"] = Instance.new("UITextSizeConstraint");
+	["_Atalho23"] = Instance.new("TextBox");
+	["_UICorner84"] = Instance.new("UICorner");
+	["_UITextSizeConstraint96"] = Instance.new("UITextSizeConstraint");
+	["_UIStroke38"] = Instance.new("UIStroke");
+	["_Favoritar23"] = Instance.new("TextButton");
+	["_Limite38"] = Instance.new("UITextSizeConstraint");
+	["_Executar23"] = Instance.new("BindableEvent");
+	["_Titulo30"] = Instance.new("TextLabel");
+	["_UITextSizeConstraint97"] = Instance.new("UITextSizeConstraint");
+	["_UIPadding16"] = Instance.new("UIPadding");
+	["_UIListLayout5"] = Instance.new("UIListLayout");
 }
 
 -- Properties:
 
-Converted["_ScreenGui"].ResetOnSpawn = false
-Converted["_ScreenGui"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
-Converted["_ScreenGui"].Name = "HPXPanel"
-Converted["_ScreenGui"]:SetAttribute("HPXRuntime", true)
-HPX_RUNTIME.gui = Converted["_ScreenGui"]
-Converted["_ScreenGui"].Parent = game:GetService("CoreGui")
+Converted["_HPX"].ResetOnSpawn = false
+Converted["_HPX"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Converted["_HPX"]:SetAttribute("HPXRuntime", true)
+HPX_RUNTIME.gui = Converted["_HPX"]
+Converted["_HPX"].Name = "HPX"
+Converted["_HPX"].Parent = game:GetService("CoreGui")
 
 Converted["_mainFrame"].AnchorPoint = Vector2.new(0.5, 0.5)
 Converted["_mainFrame"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
@@ -428,7 +650,7 @@ Converted["_mainFrame"].BorderSizePixel = 0
 Converted["_mainFrame"].Position = UDim2.new(0.5, 0, 0.5, 0)
 Converted["_mainFrame"].Size = UDim2.new(0.59353739, 0, 0.64943254, 0)
 Converted["_mainFrame"].Name = "mainFrame"
-Converted["_mainFrame"].Parent = Converted["_ScreenGui"]
+Converted["_mainFrame"].Parent = Converted["_HPX"]
 
 Converted["_configUS"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
 Converted["_configUS"].BackgroundTransparency = 0.800000011920929
@@ -565,38 +787,482 @@ Converted["_UICorner1"].TopLeftRadius = UDim.new(0.0199999996, 0)
 Converted["_UICorner1"].TopRightRadius = UDim.new(0.0199999996, 0)
 Converted["_UICorner1"].Parent = Converted["_configUS"]
 
-Converted["_Nota"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_Nota"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_Nota"].BorderSizePixel = 0
-Converted["_Nota"].Position = UDim2.new(0.0341243856, 0, 0.46859014, 0)
-Converted["_Nota"].Size = UDim2.new(0.946951687, 0, 0.504821122, 0)
-Converted["_Nota"].Name = "Nota"
-Converted["_Nota"].Parent = Converted["_configUS"]
+Converted["_Favoritos"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Favoritos"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Favoritos"].BorderSizePixel = 0
+Converted["_Favoritos"].ClipsDescendants = true
+Converted["_Favoritos"].Position = UDim2.new(0.0341243856, 0, 0.46859014, 0)
+Converted["_Favoritos"].Size = UDim2.new(0.946951687, 0, 0.504821122, 0)
+Converted["_Favoritos"].Name = "Favoritos"
+Converted["_Favoritos"].Parent = Converted["_configUS"]
 
-Converted["_UIStroke1"].Parent = Converted["_Nota"]
+Converted["_UIStroke1"].Parent = Converted["_Favoritos"]
 
-Converted["_UICorner2"].Parent = Converted["_Nota"]
+Converted["_UICorner2"].Parent = Converted["_Favoritos"]
 
 Converted["_UIStroke2"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 Converted["_UIStroke2"].Color = Color3.fromRGB(255, 255, 255)
 Converted["_UIStroke2"].Thickness = 1.2000000476837158
-Converted["_UIStroke2"].Parent = Converted["_Nota"]
+Converted["_UIStroke2"].Parent = Converted["_Favoritos"]
+
+Converted["_Titulo"].Font = Enum.Font.GothamBold
+Converted["_Titulo"].Text = "Favoritos"
+Converted["_Titulo"].TextColor3 = Color3.fromRGB(250.00000029802322, 250.00000029802322, 252.00000017881393)
+Converted["_Titulo"].TextScaled = true
+Converted["_Titulo"].TextWrapped = true
+Converted["_Titulo"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo"].BackgroundTransparency = 1
+Converted["_Titulo"].BorderSizePixel = 0
+Converted["_Titulo"].Position = UDim2.new(0.0399999991, 0, 0.0450000018, 0)
+Converted["_Titulo"].Size = UDim2.new(0.629999995, 0, 0.159999996, 0)
+Converted["_Titulo"].ZIndex = 2
+Converted["_Titulo"].AutoLocalize = false
+Converted["_Titulo"].Name = "Titulo"
+Converted["_Titulo"].Parent = Converted["_Favoritos"]
+
+Converted["_Limite"].MaxTextSize = 22
+Converted["_Limite"].Name = "Limite"
+Converted["_Limite"].Parent = Converted["_Titulo"]
+
+Converted["_Contagem"].Font = Enum.Font.GothamBold
+Converted["_Contagem"].Text = "0 / 4"
+Converted["_Contagem"].TextColor3 = Color3.fromRGB(255, 205.00000298023224, 80.00000283122063)
+Converted["_Contagem"].TextScaled = true
+Converted["_Contagem"].TextWrapped = true
+Converted["_Contagem"].TextXAlignment = Enum.TextXAlignment.Right
+Converted["_Contagem"].BackgroundTransparency = 1
+Converted["_Contagem"].BorderSizePixel = 0
+Converted["_Contagem"].Position = UDim2.new(0.76700002, 0, 0.0549999997, 0)
+Converted["_Contagem"].Size = UDim2.new(0.189999998, 0, 0.140000001, 0)
+Converted["_Contagem"].ZIndex = 2
+Converted["_Contagem"].AutoLocalize = false
+Converted["_Contagem"].Name = "Contagem"
+Converted["_Contagem"].Parent = Converted["_Favoritos"]
+
+Converted["_Limite1"].MaxTextSize = 16
+Converted["_Limite1"].Name = "Limite"
+Converted["_Limite1"].Parent = Converted["_Contagem"]
+
+Converted["_Dica"].Font = Enum.Font.GothamMedium
+Converted["_Dica"].Text = "Marque a estrela ao lado de um comando."
+Converted["_Dica"].TextColor3 = Color3.fromRGB(183.00000429153442, 184.00000423192978, 195.0000035762787)
+Converted["_Dica"].TextScaled = true
+Converted["_Dica"].TextWrapped = true
+Converted["_Dica"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Dica"].BackgroundTransparency = 1
+Converted["_Dica"].BorderSizePixel = 0
+Converted["_Dica"].Position = UDim2.new(0.0399999991, 0, 0.217999995, 0)
+Converted["_Dica"].Size = UDim2.new(0.920000017, 0, 0.104999997, 0)
+Converted["_Dica"].ZIndex = 2
+Converted["_Dica"].AutoLocalize = false
+Converted["_Dica"].Name = "Dica"
+Converted["_Dica"].Parent = Converted["_Favoritos"]
+
+Converted["_Limite2"].MaxTextSize = 14
+Converted["_Limite2"].Name = "Limite"
+Converted["_Limite2"].Parent = Converted["_Dica"]
+
+Converted["_Lista"].BackgroundTransparency = 1
+Converted["_Lista"].Position = UDim2.new(0.0379999988, 0, 0.370000005, 0)
+Converted["_Lista"].Size = UDim2.new(0.924000025, 0, 0.569999993, 0)
+Converted["_Lista"].Name = "Lista"
+Converted["_Lista"].Parent = Converted["_Favoritos"]
+
+Converted["_Grade"].CellPadding = UDim2.new(0.0320000015, 0, 0.0960000008, 0)
+Converted["_Grade"].CellSize = UDim2.new(0.483999997, 0, 0.451999992, 0)
+Converted["_Grade"].FillDirectionMaxCells = 2
+Converted["_Grade"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_Grade"].Name = "Grade"
+Converted["_Grade"].Parent = Converted["_Lista"]
+
+Converted["_Favorito1"].Font = Enum.Font.GothamBold
+Converted["_Favorito1"].Text = ""
+Converted["_Favorito1"].TextColor3 = Color3.fromRGB(250.00000029802322, 250.00000029802322, 252.00000017881393)
+Converted["_Favorito1"].TextScaled = true
+Converted["_Favorito1"].TextWrapped = true
+Converted["_Favorito1"].BackgroundColor3 = Color3.fromRGB(23.000000528991222, 23.000000528991222, 27.000000290572643)
+Converted["_Favorito1"].BorderSizePixel = 0
+Converted["_Favorito1"].LayoutOrder = 1
+Converted["_Favorito1"].Size = UDim2.new(1, 0, 1, 0)
+Converted["_Favorito1"].ZIndex = 2
+Converted["_Favorito1"].AutoLocalize = false
+Converted["_Favorito1"].Name = "Favorito1"
+Converted["_Favorito1"].Parent = Converted["_Lista"]
+
+Converted["_Limite3"].MaxTextSize = 16
+Converted["_Limite3"].Name = "Limite"
+Converted["_Limite3"].Parent = Converted["_Favorito1"]
+
+Converted["_Cantos"].BottomLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos"].BottomRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos"].CornerRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos"].TopLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos"].TopRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos"].Name = "Cantos"
+Converted["_Cantos"].Parent = Converted["_Favorito1"]
+
+Converted["_Estrela"].Font = Enum.Font.SourceSansBold
+Converted["_Estrela"].Text = "?"
+Converted["_Estrela"].TextColor3 = Color3.fromRGB(127.00000002980232, 128.0000075697899, 137.00000703334808)
+Converted["_Estrela"].TextScaled = true
+Converted["_Estrela"].TextWrapped = true
+Converted["_Estrela"].BackgroundTransparency = 1
+Converted["_Estrela"].BorderSizePixel = 0
+Converted["_Estrela"].Position = UDim2.new(0.0199999996, 0, 0.0799999982, 0)
+Converted["_Estrela"].Size = UDim2.new(0.180000007, 0, 0.839999974, 0)
+Converted["_Estrela"].ZIndex = 3
+Converted["_Estrela"].AutoLocalize = false
+Converted["_Estrela"].Name = "Estrela"
+Converted["_Estrela"].Parent = Converted["_Favorito1"]
+
+Converted["_Limite4"].MaxTextSize = 22
+Converted["_Limite4"].Name = "Limite"
+Converted["_Limite4"].Parent = Converted["_Estrela"]
+
+Converted["_Titulo1"].Font = Enum.Font.GothamBold
+Converted["_Titulo1"].Text = "Livre"
+Converted["_Titulo1"].TextColor3 = Color3.fromRGB(150.0000062584877, 150.0000062584877, 160.00000566244125)
+Converted["_Titulo1"].TextScaled = true
+Converted["_Titulo1"].TextWrapped = true
+Converted["_Titulo1"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo1"].BackgroundTransparency = 1
+Converted["_Titulo1"].BorderSizePixel = 0
+Converted["_Titulo1"].Position = UDim2.new(0.215000004, 0, 0.140000001, 0)
+Converted["_Titulo1"].Size = UDim2.new(0.535000026, 0, 0.720000029, 0)
+Converted["_Titulo1"].ZIndex = 3
+Converted["_Titulo1"].AutoLocalize = false
+Converted["_Titulo1"].Name = "Titulo"
+Converted["_Titulo1"].Parent = Converted["_Favorito1"]
+
+Converted["_Limite5"].MaxTextSize = 16
+Converted["_Limite5"].Name = "Limite"
+Converted["_Limite5"].Parent = Converted["_Titulo1"]
+
+Converted["_Tecla"].Font = Enum.Font.FredokaOne
+Converted["_Tecla"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Tecla"].PlaceholderText = "—"
+Converted["_Tecla"].Text = ""
+Converted["_Tecla"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Tecla"].TextScaled = true
+Converted["_Tecla"].TextSize = 15
+Converted["_Tecla"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Tecla"].TextWrapped = true
+Converted["_Tecla"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Tecla"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Tecla"].BorderSizePixel = 0
+Converted["_Tecla"].Position = UDim2.new(0.763999999, 0, 0.170000002, 0)
+Converted["_Tecla"].Size = UDim2.new(0.209999993, 0, 0.660000026, 0)
+Converted["_Tecla"].Visible = false
+Converted["_Tecla"].ZIndex = 4
+Converted["_Tecla"].AutoLocalize = false
+Converted["_Tecla"].Name = "Tecla"
+Converted["_Tecla"].Parent = Converted["_Favorito1"]
+
+Converted["_UICorner3"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner3"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner3"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner3"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner3"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner3"].Parent = Converted["_Tecla"]
+
+Converted["_UITextSizeConstraint5"].MaxTextSize = 16
+Converted["_UITextSizeConstraint5"].Parent = Converted["_Tecla"]
+
+Converted["_Favorito2"].Font = Enum.Font.GothamBold
+Converted["_Favorito2"].Text = ""
+Converted["_Favorito2"].TextColor3 = Color3.fromRGB(250.00000029802322, 250.00000029802322, 252.00000017881393)
+Converted["_Favorito2"].TextScaled = true
+Converted["_Favorito2"].TextWrapped = true
+Converted["_Favorito2"].BackgroundColor3 = Color3.fromRGB(23.000000528991222, 23.000000528991222, 27.000000290572643)
+Converted["_Favorito2"].BorderSizePixel = 0
+Converted["_Favorito2"].LayoutOrder = 2
+Converted["_Favorito2"].Size = UDim2.new(1, 0, 1, 0)
+Converted["_Favorito2"].ZIndex = 2
+Converted["_Favorito2"].AutoLocalize = false
+Converted["_Favorito2"].Name = "Favorito2"
+Converted["_Favorito2"].Parent = Converted["_Lista"]
+
+Converted["_Limite6"].MaxTextSize = 16
+Converted["_Limite6"].Name = "Limite"
+Converted["_Limite6"].Parent = Converted["_Favorito2"]
+
+Converted["_Cantos1"].BottomLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos1"].BottomRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos1"].CornerRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos1"].TopLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos1"].TopRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos1"].Name = "Cantos"
+Converted["_Cantos1"].Parent = Converted["_Favorito2"]
+
+Converted["_Estrela1"].Font = Enum.Font.SourceSansBold
+Converted["_Estrela1"].Text = "?"
+Converted["_Estrela1"].TextColor3 = Color3.fromRGB(127.00000002980232, 128.0000075697899, 137.00000703334808)
+Converted["_Estrela1"].TextScaled = true
+Converted["_Estrela1"].TextWrapped = true
+Converted["_Estrela1"].BackgroundTransparency = 1
+Converted["_Estrela1"].BorderSizePixel = 0
+Converted["_Estrela1"].Position = UDim2.new(0.0199999996, 0, 0.0799999982, 0)
+Converted["_Estrela1"].Size = UDim2.new(0.180000007, 0, 0.839999974, 0)
+Converted["_Estrela1"].ZIndex = 3
+Converted["_Estrela1"].AutoLocalize = false
+Converted["_Estrela1"].Name = "Estrela"
+Converted["_Estrela1"].Parent = Converted["_Favorito2"]
+
+Converted["_Limite7"].MaxTextSize = 22
+Converted["_Limite7"].Name = "Limite"
+Converted["_Limite7"].Parent = Converted["_Estrela1"]
+
+Converted["_Titulo2"].Font = Enum.Font.GothamBold
+Converted["_Titulo2"].Text = "Livre"
+Converted["_Titulo2"].TextColor3 = Color3.fromRGB(150.0000062584877, 150.0000062584877, 160.00000566244125)
+Converted["_Titulo2"].TextScaled = true
+Converted["_Titulo2"].TextWrapped = true
+Converted["_Titulo2"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo2"].BackgroundTransparency = 1
+Converted["_Titulo2"].BorderSizePixel = 0
+Converted["_Titulo2"].Position = UDim2.new(0.215000004, 0, 0.140000001, 0)
+Converted["_Titulo2"].Size = UDim2.new(0.535000026, 0, 0.720000029, 0)
+Converted["_Titulo2"].ZIndex = 3
+Converted["_Titulo2"].AutoLocalize = false
+Converted["_Titulo2"].Name = "Titulo"
+Converted["_Titulo2"].Parent = Converted["_Favorito2"]
+
+Converted["_Limite8"].MaxTextSize = 16
+Converted["_Limite8"].Name = "Limite"
+Converted["_Limite8"].Parent = Converted["_Titulo2"]
+
+Converted["_Tecla1"].Font = Enum.Font.FredokaOne
+Converted["_Tecla1"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Tecla1"].PlaceholderText = "—"
+Converted["_Tecla1"].Text = ""
+Converted["_Tecla1"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Tecla1"].TextScaled = true
+Converted["_Tecla1"].TextSize = 15
+Converted["_Tecla1"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Tecla1"].TextWrapped = true
+Converted["_Tecla1"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Tecla1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Tecla1"].BorderSizePixel = 0
+Converted["_Tecla1"].Position = UDim2.new(0.763999999, 0, 0.170000002, 0)
+Converted["_Tecla1"].Size = UDim2.new(0.209999993, 0, 0.660000026, 0)
+Converted["_Tecla1"].Visible = false
+Converted["_Tecla1"].ZIndex = 4
+Converted["_Tecla1"].AutoLocalize = false
+Converted["_Tecla1"].Name = "Tecla"
+Converted["_Tecla1"].Parent = Converted["_Favorito2"]
+
+Converted["_UICorner4"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner4"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner4"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner4"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner4"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner4"].Parent = Converted["_Tecla1"]
+
+Converted["_UITextSizeConstraint6"].MaxTextSize = 16
+Converted["_UITextSizeConstraint6"].Parent = Converted["_Tecla1"]
+
+Converted["_Favorito3"].Font = Enum.Font.GothamBold
+Converted["_Favorito3"].Text = ""
+Converted["_Favorito3"].TextColor3 = Color3.fromRGB(250.00000029802322, 250.00000029802322, 252.00000017881393)
+Converted["_Favorito3"].TextScaled = true
+Converted["_Favorito3"].TextWrapped = true
+Converted["_Favorito3"].BackgroundColor3 = Color3.fromRGB(23.000000528991222, 23.000000528991222, 27.000000290572643)
+Converted["_Favorito3"].BorderSizePixel = 0
+Converted["_Favorito3"].LayoutOrder = 3
+Converted["_Favorito3"].Size = UDim2.new(1, 0, 1, 0)
+Converted["_Favorito3"].ZIndex = 2
+Converted["_Favorito3"].AutoLocalize = false
+Converted["_Favorito3"].Name = "Favorito3"
+Converted["_Favorito3"].Parent = Converted["_Lista"]
+
+Converted["_Limite9"].MaxTextSize = 16
+Converted["_Limite9"].Name = "Limite"
+Converted["_Limite9"].Parent = Converted["_Favorito3"]
+
+Converted["_Cantos2"].BottomLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos2"].BottomRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos2"].CornerRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos2"].TopLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos2"].TopRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos2"].Name = "Cantos"
+Converted["_Cantos2"].Parent = Converted["_Favorito3"]
+
+Converted["_Estrela2"].Font = Enum.Font.SourceSansBold
+Converted["_Estrela2"].Text = "?"
+Converted["_Estrela2"].TextColor3 = Color3.fromRGB(127.00000002980232, 128.0000075697899, 137.00000703334808)
+Converted["_Estrela2"].TextScaled = true
+Converted["_Estrela2"].TextWrapped = true
+Converted["_Estrela2"].BackgroundTransparency = 1
+Converted["_Estrela2"].BorderSizePixel = 0
+Converted["_Estrela2"].Position = UDim2.new(0.0199999996, 0, 0.0799999982, 0)
+Converted["_Estrela2"].Size = UDim2.new(0.180000007, 0, 0.839999974, 0)
+Converted["_Estrela2"].ZIndex = 3
+Converted["_Estrela2"].AutoLocalize = false
+Converted["_Estrela2"].Name = "Estrela"
+Converted["_Estrela2"].Parent = Converted["_Favorito3"]
+
+Converted["_Limite10"].MaxTextSize = 22
+Converted["_Limite10"].Name = "Limite"
+Converted["_Limite10"].Parent = Converted["_Estrela2"]
+
+Converted["_Titulo3"].Font = Enum.Font.GothamBold
+Converted["_Titulo3"].Text = "Livre"
+Converted["_Titulo3"].TextColor3 = Color3.fromRGB(150.0000062584877, 150.0000062584877, 160.00000566244125)
+Converted["_Titulo3"].TextScaled = true
+Converted["_Titulo3"].TextWrapped = true
+Converted["_Titulo3"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo3"].BackgroundTransparency = 1
+Converted["_Titulo3"].BorderSizePixel = 0
+Converted["_Titulo3"].Position = UDim2.new(0.215000004, 0, 0.140000001, 0)
+Converted["_Titulo3"].Size = UDim2.new(0.535000026, 0, 0.720000029, 0)
+Converted["_Titulo3"].ZIndex = 3
+Converted["_Titulo3"].AutoLocalize = false
+Converted["_Titulo3"].Name = "Titulo"
+Converted["_Titulo3"].Parent = Converted["_Favorito3"]
+
+Converted["_Limite11"].MaxTextSize = 16
+Converted["_Limite11"].Name = "Limite"
+Converted["_Limite11"].Parent = Converted["_Titulo3"]
+
+Converted["_Tecla2"].Font = Enum.Font.FredokaOne
+Converted["_Tecla2"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Tecla2"].PlaceholderText = "—"
+Converted["_Tecla2"].Text = ""
+Converted["_Tecla2"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Tecla2"].TextScaled = true
+Converted["_Tecla2"].TextSize = 15
+Converted["_Tecla2"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Tecla2"].TextWrapped = true
+Converted["_Tecla2"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Tecla2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Tecla2"].BorderSizePixel = 0
+Converted["_Tecla2"].Position = UDim2.new(0.763999999, 0, 0.170000002, 0)
+Converted["_Tecla2"].Size = UDim2.new(0.209999993, 0, 0.660000026, 0)
+Converted["_Tecla2"].Visible = false
+Converted["_Tecla2"].ZIndex = 4
+Converted["_Tecla2"].AutoLocalize = false
+Converted["_Tecla2"].Name = "Tecla"
+Converted["_Tecla2"].Parent = Converted["_Favorito3"]
+
+Converted["_UICorner5"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner5"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner5"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner5"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner5"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner5"].Parent = Converted["_Tecla2"]
+
+Converted["_UITextSizeConstraint7"].MaxTextSize = 16
+Converted["_UITextSizeConstraint7"].Parent = Converted["_Tecla2"]
+
+Converted["_Favorito4"].Font = Enum.Font.GothamBold
+Converted["_Favorito4"].Text = ""
+Converted["_Favorito4"].TextColor3 = Color3.fromRGB(250.00000029802322, 250.00000029802322, 252.00000017881393)
+Converted["_Favorito4"].TextScaled = true
+Converted["_Favorito4"].TextWrapped = true
+Converted["_Favorito4"].BackgroundColor3 = Color3.fromRGB(23.000000528991222, 23.000000528991222, 27.000000290572643)
+Converted["_Favorito4"].BorderSizePixel = 0
+Converted["_Favorito4"].LayoutOrder = 4
+Converted["_Favorito4"].Size = UDim2.new(1, 0, 1, 0)
+Converted["_Favorito4"].ZIndex = 2
+Converted["_Favorito4"].AutoLocalize = false
+Converted["_Favorito4"].Name = "Favorito4"
+Converted["_Favorito4"].Parent = Converted["_Lista"]
+
+Converted["_Limite12"].MaxTextSize = 16
+Converted["_Limite12"].Name = "Limite"
+Converted["_Limite12"].Parent = Converted["_Favorito4"]
+
+Converted["_Cantos3"].BottomLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos3"].BottomRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos3"].CornerRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos3"].TopLeftRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos3"].TopRightRadius = UDim.new(0.189999998, 0)
+Converted["_Cantos3"].Name = "Cantos"
+Converted["_Cantos3"].Parent = Converted["_Favorito4"]
+
+Converted["_Estrela3"].Font = Enum.Font.SourceSansBold
+Converted["_Estrela3"].Text = "?"
+Converted["_Estrela3"].TextColor3 = Color3.fromRGB(127.00000002980232, 128.0000075697899, 137.00000703334808)
+Converted["_Estrela3"].TextScaled = true
+Converted["_Estrela3"].TextWrapped = true
+Converted["_Estrela3"].BackgroundTransparency = 1
+Converted["_Estrela3"].BorderSizePixel = 0
+Converted["_Estrela3"].Position = UDim2.new(0.0199999996, 0, 0.0799999982, 0)
+Converted["_Estrela3"].Size = UDim2.new(0.180000007, 0, 0.839999974, 0)
+Converted["_Estrela3"].ZIndex = 3
+Converted["_Estrela3"].AutoLocalize = false
+Converted["_Estrela3"].Name = "Estrela"
+Converted["_Estrela3"].Parent = Converted["_Favorito4"]
+
+Converted["_Limite13"].MaxTextSize = 22
+Converted["_Limite13"].Name = "Limite"
+Converted["_Limite13"].Parent = Converted["_Estrela3"]
+
+Converted["_Titulo4"].Font = Enum.Font.GothamBold
+Converted["_Titulo4"].Text = "Livre"
+Converted["_Titulo4"].TextColor3 = Color3.fromRGB(150.0000062584877, 150.0000062584877, 160.00000566244125)
+Converted["_Titulo4"].TextScaled = true
+Converted["_Titulo4"].TextWrapped = true
+Converted["_Titulo4"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo4"].BackgroundTransparency = 1
+Converted["_Titulo4"].BorderSizePixel = 0
+Converted["_Titulo4"].Position = UDim2.new(0.215000004, 0, 0.140000001, 0)
+Converted["_Titulo4"].Size = UDim2.new(0.535000026, 0, 0.720000029, 0)
+Converted["_Titulo4"].ZIndex = 3
+Converted["_Titulo4"].AutoLocalize = false
+Converted["_Titulo4"].Name = "Titulo"
+Converted["_Titulo4"].Parent = Converted["_Favorito4"]
+
+Converted["_Limite14"].MaxTextSize = 16
+Converted["_Limite14"].Name = "Limite"
+Converted["_Limite14"].Parent = Converted["_Titulo4"]
+
+Converted["_Tecla3"].Font = Enum.Font.FredokaOne
+Converted["_Tecla3"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Tecla3"].PlaceholderText = "—"
+Converted["_Tecla3"].Text = ""
+Converted["_Tecla3"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Tecla3"].TextScaled = true
+Converted["_Tecla3"].TextSize = 15
+Converted["_Tecla3"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Tecla3"].TextWrapped = true
+Converted["_Tecla3"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Tecla3"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Tecla3"].BorderSizePixel = 0
+Converted["_Tecla3"].Position = UDim2.new(0.763999999, 0, 0.170000002, 0)
+Converted["_Tecla3"].Size = UDim2.new(0.209999993, 0, 0.660000026, 0)
+Converted["_Tecla3"].Visible = false
+Converted["_Tecla3"].ZIndex = 4
+Converted["_Tecla3"].AutoLocalize = false
+Converted["_Tecla3"].Name = "Tecla"
+Converted["_Tecla3"].Parent = Converted["_Favorito4"]
+
+Converted["_UICorner6"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner6"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner6"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner6"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner6"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner6"].Parent = Converted["_Tecla3"]
+
+Converted["_UITextSizeConstraint8"].MaxTextSize = 16
+Converted["_UITextSizeConstraint8"].Parent = Converted["_Tecla3"]
 
 Converted["_animações"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
-Converted["_animações"].BackgroundTransparency = 1
+Converted["_animações"].BackgroundTransparency = 0.5
 Converted["_animações"].BorderColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_animações"].BorderSizePixel = 0
 Converted["_animações"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
 Converted["_animações"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
+Converted["_animações"].Visible = false
 Converted["_animações"].Name = "animações"
 Converted["_animações"].Parent = Converted["_mainFrame"]
 
-Converted["_UICorner3"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner3"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner3"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner3"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner3"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner3"].Parent = Converted["_animações"]
+Converted["_UICorner7"].BottomLeftRadius = UDim.new(0, 9)
+Converted["_UICorner7"].BottomRightRadius = UDim.new(0, 9)
+Converted["_UICorner7"].CornerRadius = UDim.new(0, 9)
+Converted["_UICorner7"].TopLeftRadius = UDim.new(0, 9)
+Converted["_UICorner7"].TopRightRadius = UDim.new(0, 9)
+Converted["_UICorner7"].Parent = Converted["_animações"]
 
 Converted["_ScrollingFrame"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_ScrollingFrame"].ScrollBarThickness = 0
@@ -620,542 +1286,542 @@ Converted["_UIGridLayout"].CellSize = UDim2.new(0.49000001, 0, 0.0500000007, 0)
 Converted["_UIGridLayout"].SortOrder = Enum.SortOrder.LayoutOrder
 Converted["_UIGridLayout"].Parent = Converted["_ScrollingFrame"]
 
-Converted["_voxUp"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
-Converted["_voxUp"].BackgroundTransparency = 0.800000011920929
-Converted["_voxUp"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_voxUp"].BorderSizePixel = 0
-Converted["_voxUp"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
-Converted["_voxUp"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
-Converted["_voxUp"].Name = "voxUp"
-Converted["_voxUp"].Parent = Converted["_mainFrame"]
+Converted["_Jogos"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
+Converted["_Jogos"].BackgroundTransparency = 0.800000011920929
+Converted["_Jogos"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Jogos"].BorderSizePixel = 0
+Converted["_Jogos"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
+Converted["_Jogos"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
+Converted["_Jogos"].Visible = false
+Converted["_Jogos"].Name = "Jogos"
+Converted["_Jogos"].Parent = Converted["_mainFrame"]
 
-Converted["_UICorner4"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner4"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner4"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner4"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner4"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner4"].Parent = Converted["_voxUp"]
+Converted["_UICorner8"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner8"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner8"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner8"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner8"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner8"].Parent = Converted["_Jogos"]
 
-Converted["_UIPadding1"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding1"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding1"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding1"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding1"].Parent = Converted["_voxUp"]
+Converted["_UIPadding1"].PaddingBottom = UDim.new(0.0219999999, 0)
+Converted["_UIPadding1"].PaddingLeft = UDim.new(0.0219999999, 0)
+Converted["_UIPadding1"].PaddingRight = UDim.new(0.0219999999, 0)
+Converted["_UIPadding1"].PaddingTop = UDim.new(0.0219999999, 0)
+Converted["_UIPadding1"].Parent = Converted["_Jogos"]
 
-Converted["_RoVibes"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_RoVibes"].ScrollBarThickness = 0
+Converted["_RoVibes"].AutomaticCanvasSize = Enum.AutomaticSize.Y
+Converted["_RoVibes"].CanvasSize = UDim2.new(0, 0, 0, 0)
+Converted["_RoVibes"].ScrollBarImageColor3 = Color3.fromRGB(161.0000056028366, 167.00000524520874, 187.00000405311584)
+Converted["_RoVibes"].ScrollBarImageTransparency = 0.15000000596046448
+Converted["_RoVibes"].ScrollBarThickness = 5
+Converted["_RoVibes"].ScrollingDirection = Enum.ScrollingDirection.Y
+Converted["_RoVibes"].VerticalScrollBarInset = Enum.ScrollBarInset.Always
 Converted["_RoVibes"].Active = true
 Converted["_RoVibes"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_RoVibes"].BackgroundTransparency = 1
 Converted["_RoVibes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_RoVibes"].BorderSizePixel = 0
 Converted["_RoVibes"].LayoutOrder = 2
-Converted["_RoVibes"].Position = UDim2.new(-9.01018851e-08, 0, 0.141406849, 0)
-Converted["_RoVibes"].Size = UDim2.new(1.00000024, 0, 0.858196378, 0)
+Converted["_RoVibes"].Position = UDim2.new(0, 0, 0.112000003, 0)
+Converted["_RoVibes"].Size = UDim2.new(1, 0, 0.310000002, 0)
 Converted["_RoVibes"].Name = "RoVibes"
-Converted["_RoVibes"].Parent = Converted["_voxUp"]
-
-Converted["_UICorner5"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner5"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner5"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner5"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner5"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner5"].Parent = Converted["_RoVibes"]
-
-Converted["_GrimoryButton"].Font = Enum.Font.FredokaOne
-Converted["_GrimoryButton"].Text = ""
-Converted["_GrimoryButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_GrimoryButton"].TextScaled = true
-Converted["_GrimoryButton"].TextSize = 14
-Converted["_GrimoryButton"].TextWrapped = true
-Converted["_GrimoryButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_GrimoryButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_GrimoryButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_GrimoryButton"].BorderSizePixel = 0
-Converted["_GrimoryButton"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
-Converted["_GrimoryButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_GrimoryButton"].Name = "GrimoryButton"
-Converted["_GrimoryButton"].Parent = Converted["_RoVibes"]
-
-Converted["_UITextSizeConstraint5"].MaxTextSize = 20
-Converted["_UITextSizeConstraint5"].Parent = Converted["_GrimoryButton"]
-
-Converted["_UICorner6"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner6"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner6"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner6"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner6"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner6"].Parent = Converted["_GrimoryButton"]
-
-Converted["_TextLabel"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel"].Text = "Grimorio"
-Converted["_TextLabel"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel"].TextScaled = true
-Converted["_TextLabel"].TextSize = 14
-Converted["_TextLabel"].TextWrapped = true
-Converted["_TextLabel"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel"].BackgroundTransparency = 1
-Converted["_TextLabel"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel"].BorderSizePixel = 0
-Converted["_TextLabel"].Position = UDim2.new(0.280895472, 0, 0.49999997, 0)
-Converted["_TextLabel"].Size = UDim2.new(0.482790887, 0, 0.99999994, 0)
-Converted["_TextLabel"].Parent = Converted["_GrimoryButton"]
-
-Converted["_UITextSizeConstraint6"].MaxTextSize = 30
-Converted["_UITextSizeConstraint6"].Parent = Converted["_TextLabel"]
-
-Converted["_keybutton"].Font = Enum.Font.FredokaOne
-Converted["_keybutton"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton"].PlaceholderText = "-"
-Converted["_keybutton"].Text = ""
-Converted["_keybutton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton"].TextScaled = true
-Converted["_keybutton"].TextSize = 15
-Converted["_keybutton"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton"].TextWrapped = true
-Converted["_keybutton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton"].BorderSizePixel = 0
-Converted["_keybutton"].Position = UDim2.new(0.850000024, 0, 0.5, 0)
-Converted["_keybutton"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton"].Name = "keybutton"
-Converted["_keybutton"].Parent = Converted["_GrimoryButton"]
-
-Converted["_UICorner7"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner7"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner7"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner7"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner7"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner7"].Parent = Converted["_keybutton"]
-
-Converted["_UITextSizeConstraint7"].MaxTextSize = 15
-Converted["_UITextSizeConstraint7"].Parent = Converted["_keybutton"]
-
-Converted["_UIGridLayout1"].CellPadding = UDim2.new(0.0199999996, 0, 0.0199999996, 0)
-Converted["_UIGridLayout1"].CellSize = UDim2.new(0.49000001, 0, 0.0599999987, 0)
-Converted["_UIGridLayout1"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIGridLayout1"].Parent = Converted["_RoVibes"]
-
-Converted["_UIPadding2"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding2"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding2"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding2"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding2"].Parent = Converted["_RoVibes"]
-
-Converted["_LuckButton"].Font = Enum.Font.FredokaOne
-Converted["_LuckButton"].Text = ""
-Converted["_LuckButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_LuckButton"].TextScaled = true
-Converted["_LuckButton"].TextSize = 14
-Converted["_LuckButton"].TextWrapped = true
-Converted["_LuckButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_LuckButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_LuckButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_LuckButton"].BorderSizePixel = 0
-Converted["_LuckButton"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
-Converted["_LuckButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_LuckButton"].Name = "LuckButton"
-Converted["_LuckButton"].Parent = Converted["_RoVibes"]
-
-Converted["_UITextSizeConstraint8"].MaxTextSize = 20
-Converted["_UITextSizeConstraint8"].Parent = Converted["_LuckButton"]
-
-Converted["_UICorner8"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner8"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner8"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner8"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner8"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner8"].Parent = Converted["_LuckButton"]
-
-Converted["_TextLabel1"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel1"].Text = "Luck block"
-Converted["_TextLabel1"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel1"].TextScaled = true
-Converted["_TextLabel1"].TextSize = 14
-Converted["_TextLabel1"].TextWrapped = true
-Converted["_TextLabel1"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel1"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel1"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel1"].BackgroundTransparency = 1
-Converted["_TextLabel1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel1"].BorderSizePixel = 0
-Converted["_TextLabel1"].Position = UDim2.new(0.317252457, 0, 0.499999911, 0)
-Converted["_TextLabel1"].Size = UDim2.new(0.555504918, 0, 0.999999821, 0)
-Converted["_TextLabel1"].Parent = Converted["_LuckButton"]
-
-Converted["_UITextSizeConstraint9"].MaxTextSize = 30
-Converted["_UITextSizeConstraint9"].Parent = Converted["_TextLabel1"]
-
-Converted["_keybutton1"].Font = Enum.Font.FredokaOne
-Converted["_keybutton1"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton1"].PlaceholderText = "-"
-Converted["_keybutton1"].Text = ""
-Converted["_keybutton1"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton1"].TextScaled = true
-Converted["_keybutton1"].TextSize = 15
-Converted["_keybutton1"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton1"].TextWrapped = true
-Converted["_keybutton1"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton1"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton1"].BorderSizePixel = 0
-Converted["_keybutton1"].Position = UDim2.new(0.850000024, 0, 0.5, 0)
-Converted["_keybutton1"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton1"].Name = "keybutton"
-Converted["_keybutton1"].Parent = Converted["_LuckButton"]
+Converted["_RoVibes"].Parent = Converted["_Jogos"]
 
 Converted["_UICorner9"].BottomLeftRadius = UDim.new(0, 9)
 Converted["_UICorner9"].BottomRightRadius = UDim.new(0, 9)
 Converted["_UICorner9"].CornerRadius = UDim.new(0, 9)
 Converted["_UICorner9"].TopLeftRadius = UDim.new(0, 9)
 Converted["_UICorner9"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner9"].Parent = Converted["_keybutton1"]
+Converted["_UICorner9"].Parent = Converted["_RoVibes"]
 
-Converted["_UITextSizeConstraint10"].MaxTextSize = 15
-Converted["_UITextSizeConstraint10"].Parent = Converted["_keybutton1"]
+Converted["_CmdGrimorio"].Font = Enum.Font.FredokaOne
+Converted["_CmdGrimorio"].Text = ""
+Converted["_CmdGrimorio"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdGrimorio"].TextScaled = true
+Converted["_CmdGrimorio"].TextSize = 14
+Converted["_CmdGrimorio"].TextWrapped = true
+Converted["_CmdGrimorio"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdGrimorio"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdGrimorio"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdGrimorio"].BorderSizePixel = 0
+Converted["_CmdGrimorio"].LayoutOrder = 17
+Converted["_CmdGrimorio"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
+Converted["_CmdGrimorio"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdGrimorio"].Name = "CmdGrimorio"
+Converted["_CmdGrimorio"].Parent = Converted["_RoVibes"]
 
-Converted["_chestButton"].Font = Enum.Font.FredokaOne
-Converted["_chestButton"].Text = ""
-Converted["_chestButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_chestButton"].TextScaled = true
-Converted["_chestButton"].TextSize = 14
-Converted["_chestButton"].TextWrapped = true
-Converted["_chestButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_chestButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_chestButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_chestButton"].BorderSizePixel = 0
-Converted["_chestButton"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
-Converted["_chestButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_chestButton"].Name = "chestButton"
-Converted["_chestButton"].Parent = Converted["_RoVibes"]
+Converted["_UITextSizeConstraint9"].MaxTextSize = 20
+Converted["_UITextSizeConstraint9"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_UITextSizeConstraint11"].MaxTextSize = 20
-Converted["_UITextSizeConstraint11"].Parent = Converted["_chestButton"]
+Converted["_UICorner10"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner10"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner10"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner10"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner10"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner10"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_UICorner10"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner10"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner10"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner10"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner10"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner10"].Parent = Converted["_chestButton"]
+Converted["_Titulo5"].Font = Enum.Font.FredokaOne
+Converted["_Titulo5"].Text = "Grimório"
+Converted["_Titulo5"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo5"].TextScaled = true
+Converted["_Titulo5"].TextSize = 14
+Converted["_Titulo5"].TextWrapped = true
+Converted["_Titulo5"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo5"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo5"].BackgroundTransparency = 1
+Converted["_Titulo5"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo5"].BorderSizePixel = 0
+Converted["_Titulo5"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo5"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo5"].AutoLocalize = false
+Converted["_Titulo5"].Name = "Titulo"
+Converted["_Titulo5"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_TextLabel2"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel2"].Text = "Bau"
-Converted["_TextLabel2"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel2"].TextScaled = true
-Converted["_TextLabel2"].TextSize = 14
-Converted["_TextLabel2"].TextWrapped = true
-Converted["_TextLabel2"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel2"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel2"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel2"].BackgroundTransparency = 1
-Converted["_TextLabel2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel2"].BorderSizePixel = 0
-Converted["_TextLabel2"].Position = UDim2.new(0.317252457, 0, 0.499999911, 0)
-Converted["_TextLabel2"].Size = UDim2.new(0.555504918, 0, 0.999999821, 0)
-Converted["_TextLabel2"].Parent = Converted["_chestButton"]
+Converted["_UITextSizeConstraint10"].MaxTextSize = 17
+Converted["_UITextSizeConstraint10"].Parent = Converted["_Titulo5"]
 
-Converted["_UITextSizeConstraint12"].MaxTextSize = 30
-Converted["_UITextSizeConstraint12"].Parent = Converted["_TextLabel2"]
+Converted["_Atalho"].Font = Enum.Font.FredokaOne
+Converted["_Atalho"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho"].PlaceholderText = "—"
+Converted["_Atalho"].Text = ""
+Converted["_Atalho"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho"].TextScaled = true
+Converted["_Atalho"].TextSize = 15
+Converted["_Atalho"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho"].TextWrapped = true
+Converted["_Atalho"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho"].BorderSizePixel = 0
+Converted["_Atalho"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho"].ZIndex = 3
+Converted["_Atalho"].AutoLocalize = false
+Converted["_Atalho"].Name = "Atalho"
+Converted["_Atalho"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_keybutton2"].Font = Enum.Font.FredokaOne
-Converted["_keybutton2"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton2"].PlaceholderText = "-"
-Converted["_keybutton2"].Text = ""
-Converted["_keybutton2"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton2"].TextScaled = true
-Converted["_keybutton2"].TextSize = 15
-Converted["_keybutton2"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton2"].TextWrapped = true
-Converted["_keybutton2"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton2"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton2"].BorderSizePixel = 0
-Converted["_keybutton2"].Position = UDim2.new(0.850000024, 0, 0.5, 0)
-Converted["_keybutton2"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton2"].Name = "keybutton"
-Converted["_keybutton2"].Parent = Converted["_chestButton"]
+Converted["_UICorner11"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner11"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner11"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner11"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner11"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner11"].Parent = Converted["_Atalho"]
 
-Converted["_UICorner11"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner11"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner11"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner11"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner11"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner11"].Parent = Converted["_keybutton2"]
+Converted["_UITextSizeConstraint11"].MaxTextSize = 16
+Converted["_UITextSizeConstraint11"].Parent = Converted["_Atalho"]
 
-Converted["_UITextSizeConstraint13"].MaxTextSize = 15
-Converted["_UITextSizeConstraint13"].Parent = Converted["_keybutton2"]
+Converted["_UIStroke3"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke3"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke3"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_PumpkinGunButton"].Font = Enum.Font.FredokaOne
-Converted["_PumpkinGunButton"].Text = ""
-Converted["_PumpkinGunButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_PumpkinGunButton"].TextScaled = true
-Converted["_PumpkinGunButton"].TextSize = 14
-Converted["_PumpkinGunButton"].TextWrapped = true
-Converted["_PumpkinGunButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_PumpkinGunButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_PumpkinGunButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_PumpkinGunButton"].BorderSizePixel = 0
-Converted["_PumpkinGunButton"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
-Converted["_PumpkinGunButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_PumpkinGunButton"].Name = "PumpkinGunButton"
-Converted["_PumpkinGunButton"].Parent = Converted["_RoVibes"]
+Converted["_Favoritar"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar"].Text = "?"
+Converted["_Favoritar"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar"].TextScaled = true
+Converted["_Favoritar"].TextWrapped = true
+Converted["_Favoritar"].BackgroundTransparency = 1
+Converted["_Favoritar"].BorderSizePixel = 0
+Converted["_Favoritar"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar"].ZIndex = 4
+Converted["_Favoritar"].AutoLocalize = false
+Converted["_Favoritar"].Name = "Favoritar"
+Converted["_Favoritar"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_UITextSizeConstraint14"].MaxTextSize = 20
-Converted["_UITextSizeConstraint14"].Parent = Converted["_PumpkinGunButton"]
+Converted["_Limite15"].MaxTextSize = 24
+Converted["_Limite15"].Name = "Limite"
+Converted["_Limite15"].Parent = Converted["_Favoritar"]
 
-Converted["_UICorner12"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner12"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner12"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner12"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner12"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner12"].Parent = Converted["_PumpkinGunButton"]
+Converted["_Executar"].Name = "Executar"
+Converted["_Executar"].Parent = Converted["_CmdGrimorio"]
 
-Converted["_TextLabel3"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel3"].Text = "PumpkinGun"
-Converted["_TextLabel3"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel3"].TextScaled = true
-Converted["_TextLabel3"].TextSize = 14
-Converted["_TextLabel3"].TextWrapped = true
-Converted["_TextLabel3"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel3"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel3"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel3"].BackgroundTransparency = 1
-Converted["_TextLabel3"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel3"].BorderSizePixel = 0
-Converted["_TextLabel3"].Position = UDim2.new(0.317252457, 0, 0.499999911, 0)
-Converted["_TextLabel3"].Size = UDim2.new(0.555504918, 0, 0.999999821, 0)
-Converted["_TextLabel3"].Parent = Converted["_PumpkinGunButton"]
+Converted["_UIGridLayout1"].CellPadding = UDim2.new(0.0219999999, 0, 0.0700000003, 0)
+Converted["_UIGridLayout1"].CellSize = UDim2.new(0.486000001, 0, 0.460000008, 0)
+Converted["_UIGridLayout1"].FillDirectionMaxCells = 2
+Converted["_UIGridLayout1"].HorizontalAlignment = Enum.HorizontalAlignment.Center
+Converted["_UIGridLayout1"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIGridLayout1"].Parent = Converted["_RoVibes"]
 
-Converted["_UITextSizeConstraint15"].MaxTextSize = 30
-Converted["_UITextSizeConstraint15"].Parent = Converted["_TextLabel3"]
+Converted["_UIPadding2"].Parent = Converted["_RoVibes"]
 
-Converted["_keybutton3"].Font = Enum.Font.FredokaOne
-Converted["_keybutton3"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton3"].PlaceholderText = "-"
-Converted["_keybutton3"].Text = ""
-Converted["_keybutton3"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton3"].TextScaled = true
-Converted["_keybutton3"].TextSize = 15
-Converted["_keybutton3"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton3"].TextWrapped = true
-Converted["_keybutton3"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton3"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton3"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton3"].BorderSizePixel = 0
-Converted["_keybutton3"].Position = UDim2.new(0.850000024, 0, 0.5, 0)
-Converted["_keybutton3"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton3"].Name = "keybutton"
-Converted["_keybutton3"].Parent = Converted["_PumpkinGunButton"]
+Converted["_CmdLuckyBlock"].Font = Enum.Font.FredokaOne
+Converted["_CmdLuckyBlock"].Text = ""
+Converted["_CmdLuckyBlock"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdLuckyBlock"].TextScaled = true
+Converted["_CmdLuckyBlock"].TextSize = 14
+Converted["_CmdLuckyBlock"].TextWrapped = true
+Converted["_CmdLuckyBlock"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdLuckyBlock"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdLuckyBlock"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdLuckyBlock"].BorderSizePixel = 0
+Converted["_CmdLuckyBlock"].LayoutOrder = 18
+Converted["_CmdLuckyBlock"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
+Converted["_CmdLuckyBlock"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdLuckyBlock"].Name = "CmdLuckyBlock"
+Converted["_CmdLuckyBlock"].Parent = Converted["_RoVibes"]
 
-Converted["_UICorner13"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner13"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner13"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner13"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner13"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner13"].Parent = Converted["_keybutton3"]
+Converted["_UITextSizeConstraint12"].MaxTextSize = 20
+Converted["_UITextSizeConstraint12"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_UITextSizeConstraint16"].MaxTextSize = 15
-Converted["_UITextSizeConstraint16"].Parent = Converted["_keybutton3"]
+Converted["_UICorner12"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner12"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner12"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner12"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner12"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner12"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_UIListLayout"].Padding = UDim.new(0.00999999978, 0)
-Converted["_UIListLayout"].HorizontalAlignment = Enum.HorizontalAlignment.Center
-Converted["_UIListLayout"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIListLayout"].Parent = Converted["_voxUp"]
+Converted["_Titulo6"].Font = Enum.Font.FredokaOne
+Converted["_Titulo6"].Text = "Lucky Block"
+Converted["_Titulo6"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo6"].TextScaled = true
+Converted["_Titulo6"].TextSize = 14
+Converted["_Titulo6"].TextWrapped = true
+Converted["_Titulo6"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo6"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo6"].BackgroundTransparency = 1
+Converted["_Titulo6"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo6"].BorderSizePixel = 0
+Converted["_Titulo6"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo6"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo6"].AutoLocalize = false
+Converted["_Titulo6"].Name = "Titulo"
+Converted["_Titulo6"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_TextLabel4"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel4"].Text = "Ro-Vibes"
-Converted["_TextLabel4"].TextColor3 = Color3.fromRGB(234.00001645088196, 234.00001645088196, 234.00001645088196)
-Converted["_TextLabel4"].TextScaled = true
-Converted["_TextLabel4"].TextSize = 14
-Converted["_TextLabel4"].TextWrapped = true
-Converted["_TextLabel4"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel4"].BackgroundTransparency = 1
-Converted["_TextLabel4"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel4"].BorderSizePixel = 0
-Converted["_TextLabel4"].LayoutOrder = 1
-Converted["_TextLabel4"].Size = UDim2.new(0.464120686, 0, 0.131406635, 0)
-Converted["_TextLabel4"].Parent = Converted["_voxUp"]
+Converted["_UITextSizeConstraint13"].MaxTextSize = 17
+Converted["_UITextSizeConstraint13"].Parent = Converted["_Titulo6"]
 
-Converted["_stalker"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
-Converted["_stalker"].BackgroundTransparency = 0.800000011920929
-Converted["_stalker"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_stalker"].BorderSizePixel = 0
-Converted["_stalker"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
-Converted["_stalker"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
-Converted["_stalker"].Visible = false
-Converted["_stalker"].Name = "stalker"
-Converted["_stalker"].Parent = Converted["_mainFrame"]
+Converted["_Atalho1"].Font = Enum.Font.FredokaOne
+Converted["_Atalho1"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho1"].PlaceholderText = "—"
+Converted["_Atalho1"].Text = ""
+Converted["_Atalho1"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho1"].TextScaled = true
+Converted["_Atalho1"].TextSize = 15
+Converted["_Atalho1"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho1"].TextWrapped = true
+Converted["_Atalho1"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho1"].BorderSizePixel = 0
+Converted["_Atalho1"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho1"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho1"].ZIndex = 3
+Converted["_Atalho1"].AutoLocalize = false
+Converted["_Atalho1"].Name = "Atalho"
+Converted["_Atalho1"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_SeachBox"].ClearTextOnFocus = false
-Converted["_SeachBox"].Font = Enum.Font.FredokaOne
-Converted["_SeachBox"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_SeachBox"].PlaceholderText = "🔍 Procurar jogador"
-Converted["_SeachBox"].Text = ""
-Converted["_SeachBox"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_SeachBox"].TextScaled = true
-Converted["_SeachBox"].TextSize = 20
-Converted["_SeachBox"].TextWrapped = true
-Converted["_SeachBox"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_SeachBox"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_SeachBox"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_SeachBox"].BorderSizePixel = 0
-Converted["_SeachBox"].Position = UDim2.new(0.499020159, 0, 0.465086609, 0)
-Converted["_SeachBox"].Size = UDim2.new(0.962783277, 0, 0.0751087666, 0)
-Converted["_SeachBox"].Name = "SeachBox"
-Converted["_SeachBox"].Parent = Converted["_stalker"]
+Converted["_UICorner13"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner13"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner13"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner13"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner13"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner13"].Parent = Converted["_Atalho1"]
 
-Converted["_UITextSizeConstraint17"].MaxTextSize = 20
-Converted["_UITextSizeConstraint17"].Parent = Converted["_SeachBox"]
+Converted["_UITextSizeConstraint14"].MaxTextSize = 16
+Converted["_UITextSizeConstraint14"].Parent = Converted["_Atalho1"]
 
-Converted["_UICorner14"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner14"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner14"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner14"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner14"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner14"].Parent = Converted["_SeachBox"]
+Converted["_UIStroke4"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke4"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke4"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_UICorner15"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner15"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner15"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner15"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner15"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner15"].Parent = Converted["_stalker"]
+Converted["_Favoritar1"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar1"].Text = "?"
+Converted["_Favoritar1"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar1"].TextScaled = true
+Converted["_Favoritar1"].TextWrapped = true
+Converted["_Favoritar1"].BackgroundTransparency = 1
+Converted["_Favoritar1"].BorderSizePixel = 0
+Converted["_Favoritar1"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar1"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar1"].ZIndex = 4
+Converted["_Favoritar1"].AutoLocalize = false
+Converted["_Favoritar1"].Name = "Favoritar"
+Converted["_Favoritar1"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_Cmds"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_Cmds"].BackgroundTransparency = 1
-Converted["_Cmds"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_Cmds"].BorderSizePixel = 0
-Converted["_Cmds"].Position = UDim2.new(3.880603e-07, 0, 0.000849637319, 0)
-Converted["_Cmds"].Size = UDim2.new(0.99999994, 0, 0.426682591, 0)
-Converted["_Cmds"].Name = "Cmds"
-Converted["_Cmds"].Parent = Converted["_stalker"]
+Converted["_Limite16"].MaxTextSize = 24
+Converted["_Limite16"].Name = "Limite"
+Converted["_Limite16"].Parent = Converted["_Favoritar1"]
 
-Converted["_verButton"].Font = Enum.Font.FredokaOne
-Converted["_verButton"].Text = "Ver"
-Converted["_verButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_verButton"].TextScaled = true
-Converted["_verButton"].TextSize = 20
-Converted["_verButton"].TextWrapped = true
-Converted["_verButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_verButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_verButton"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
-Converted["_verButton"].BorderSizePixel = 4
-Converted["_verButton"].Position = UDim2.new(1.14738882, 0, 0.593997657, 0)
-Converted["_verButton"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
-Converted["_verButton"].Name = "verButton"
-Converted["_verButton"].Parent = Converted["_Cmds"]
+Converted["_Executar1"].Name = "Executar"
+Converted["_Executar1"].Parent = Converted["_CmdLuckyBlock"]
 
-Converted["_UICorner16"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner16"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner16"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner16"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner16"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner16"].Parent = Converted["_verButton"]
+Converted["_CmdBau"].Font = Enum.Font.FredokaOne
+Converted["_CmdBau"].Text = ""
+Converted["_CmdBau"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdBau"].TextScaled = true
+Converted["_CmdBau"].TextSize = 14
+Converted["_CmdBau"].TextWrapped = true
+Converted["_CmdBau"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdBau"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdBau"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdBau"].BorderSizePixel = 0
+Converted["_CmdBau"].LayoutOrder = 19
+Converted["_CmdBau"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
+Converted["_CmdBau"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdBau"].Name = "CmdBau"
+Converted["_CmdBau"].Parent = Converted["_RoVibes"]
+
+Converted["_UITextSizeConstraint15"].MaxTextSize = 20
+Converted["_UITextSizeConstraint15"].Parent = Converted["_CmdBau"]
+
+Converted["_UICorner14"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner14"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner14"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner14"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner14"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner14"].Parent = Converted["_CmdBau"]
+
+Converted["_Titulo7"].Font = Enum.Font.FredokaOne
+Converted["_Titulo7"].Text = "Baú"
+Converted["_Titulo7"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo7"].TextScaled = true
+Converted["_Titulo7"].TextSize = 14
+Converted["_Titulo7"].TextWrapped = true
+Converted["_Titulo7"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo7"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo7"].BackgroundTransparency = 1
+Converted["_Titulo7"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo7"].BorderSizePixel = 0
+Converted["_Titulo7"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo7"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo7"].AutoLocalize = false
+Converted["_Titulo7"].Name = "Titulo"
+Converted["_Titulo7"].Parent = Converted["_CmdBau"]
+
+Converted["_UITextSizeConstraint16"].MaxTextSize = 17
+Converted["_UITextSizeConstraint16"].Parent = Converted["_Titulo7"]
+
+Converted["_Atalho2"].Font = Enum.Font.FredokaOne
+Converted["_Atalho2"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho2"].PlaceholderText = "—"
+Converted["_Atalho2"].Text = ""
+Converted["_Atalho2"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho2"].TextScaled = true
+Converted["_Atalho2"].TextSize = 15
+Converted["_Atalho2"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho2"].TextWrapped = true
+Converted["_Atalho2"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho2"].BorderSizePixel = 0
+Converted["_Atalho2"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho2"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho2"].ZIndex = 3
+Converted["_Atalho2"].AutoLocalize = false
+Converted["_Atalho2"].Name = "Atalho"
+Converted["_Atalho2"].Parent = Converted["_CmdBau"]
+
+Converted["_UICorner15"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner15"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner15"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner15"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner15"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner15"].Parent = Converted["_Atalho2"]
+
+Converted["_UITextSizeConstraint17"].MaxTextSize = 16
+Converted["_UITextSizeConstraint17"].Parent = Converted["_Atalho2"]
+
+Converted["_UIStroke5"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke5"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke5"].Parent = Converted["_CmdBau"]
+
+Converted["_Favoritar2"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar2"].Text = "?"
+Converted["_Favoritar2"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar2"].TextScaled = true
+Converted["_Favoritar2"].TextWrapped = true
+Converted["_Favoritar2"].BackgroundTransparency = 1
+Converted["_Favoritar2"].BorderSizePixel = 0
+Converted["_Favoritar2"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar2"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar2"].ZIndex = 4
+Converted["_Favoritar2"].AutoLocalize = false
+Converted["_Favoritar2"].Name = "Favoritar"
+Converted["_Favoritar2"].Parent = Converted["_CmdBau"]
+
+Converted["_Limite17"].MaxTextSize = 24
+Converted["_Limite17"].Name = "Limite"
+Converted["_Limite17"].Parent = Converted["_Favoritar2"]
+
+Converted["_Executar2"].Name = "Executar"
+Converted["_Executar2"].Parent = Converted["_CmdBau"]
+
+Converted["_CmdPumpkin"].Font = Enum.Font.FredokaOne
+Converted["_CmdPumpkin"].Text = ""
+Converted["_CmdPumpkin"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdPumpkin"].TextScaled = true
+Converted["_CmdPumpkin"].TextSize = 14
+Converted["_CmdPumpkin"].TextWrapped = true
+Converted["_CmdPumpkin"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdPumpkin"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdPumpkin"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdPumpkin"].BorderSizePixel = 0
+Converted["_CmdPumpkin"].LayoutOrder = 20
+Converted["_CmdPumpkin"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
+Converted["_CmdPumpkin"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdPumpkin"].Name = "CmdPumpkin"
+Converted["_CmdPumpkin"].Parent = Converted["_RoVibes"]
 
 Converted["_UITextSizeConstraint18"].MaxTextSize = 20
-Converted["_UITextSizeConstraint18"].Parent = Converted["_verButton"]
+Converted["_UITextSizeConstraint18"].Parent = Converted["_CmdPumpkin"]
 
-Converted["_syncButton"].Font = Enum.Font.FredokaOne
-Converted["_syncButton"].Text = "sync emote"
-Converted["_syncButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_syncButton"].TextScaled = true
-Converted["_syncButton"].TextSize = 10
-Converted["_syncButton"].TextWrapped = true
-Converted["_syncButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_syncButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_syncButton"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
-Converted["_syncButton"].BorderSizePixel = 4
-Converted["_syncButton"].Position = UDim2.new(1.18295968, 0, 0.755136311, 0)
-Converted["_syncButton"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
-Converted["_syncButton"].Name = "syncButton"
-Converted["_syncButton"].Parent = Converted["_Cmds"]
+Converted["_UICorner16"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner16"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner16"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner16"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner16"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner16"].Parent = Converted["_CmdPumpkin"]
 
-Converted["_UICorner17"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner17"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner17"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner17"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner17"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner17"].Parent = Converted["_syncButton"]
+Converted["_Titulo8"].Font = Enum.Font.FredokaOne
+Converted["_Titulo8"].Text = "PumpkinGun"
+Converted["_Titulo8"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo8"].TextScaled = true
+Converted["_Titulo8"].TextSize = 14
+Converted["_Titulo8"].TextWrapped = true
+Converted["_Titulo8"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo8"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo8"].BackgroundTransparency = 1
+Converted["_Titulo8"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo8"].BorderSizePixel = 0
+Converted["_Titulo8"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo8"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo8"].AutoLocalize = false
+Converted["_Titulo8"].Name = "Titulo"
+Converted["_Titulo8"].Parent = Converted["_CmdPumpkin"]
 
-Converted["_UITextSizeConstraint19"].MaxTextSize = 20
-Converted["_UITextSizeConstraint19"].Parent = Converted["_syncButton"]
+Converted["_UITextSizeConstraint19"].MaxTextSize = 17
+Converted["_UITextSizeConstraint19"].Parent = Converted["_Titulo8"]
 
-Converted["_TpButton"].Font = Enum.Font.FredokaOne
-Converted["_TpButton"].Text = "TP"
-Converted["_TpButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TpButton"].TextScaled = true
-Converted["_TpButton"].TextSize = 20
-Converted["_TpButton"].TextWrapped = true
-Converted["_TpButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TpButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TpButton"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
-Converted["_TpButton"].BorderSizePixel = 4
-Converted["_TpButton"].Position = UDim2.new(1.14738882, 0, 0.875990391, 0)
-Converted["_TpButton"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
-Converted["_TpButton"].Name = "TpButton"
-Converted["_TpButton"].Parent = Converted["_Cmds"]
+Converted["_Atalho3"].Font = Enum.Font.FredokaOne
+Converted["_Atalho3"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho3"].PlaceholderText = "—"
+Converted["_Atalho3"].Text = ""
+Converted["_Atalho3"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho3"].TextScaled = true
+Converted["_Atalho3"].TextSize = 15
+Converted["_Atalho3"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho3"].TextWrapped = true
+Converted["_Atalho3"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho3"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho3"].BorderSizePixel = 0
+Converted["_Atalho3"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho3"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho3"].ZIndex = 3
+Converted["_Atalho3"].AutoLocalize = false
+Converted["_Atalho3"].Name = "Atalho"
+Converted["_Atalho3"].Parent = Converted["_CmdPumpkin"]
+
+Converted["_UICorner17"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner17"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner17"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner17"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner17"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner17"].Parent = Converted["_Atalho3"]
+
+Converted["_UITextSizeConstraint20"].MaxTextSize = 16
+Converted["_UITextSizeConstraint20"].Parent = Converted["_Atalho3"]
+
+Converted["_UIStroke6"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke6"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke6"].Parent = Converted["_CmdPumpkin"]
+
+Converted["_Favoritar3"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar3"].Text = "?"
+Converted["_Favoritar3"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar3"].TextScaled = true
+Converted["_Favoritar3"].TextWrapped = true
+Converted["_Favoritar3"].BackgroundTransparency = 1
+Converted["_Favoritar3"].BorderSizePixel = 0
+Converted["_Favoritar3"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar3"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar3"].ZIndex = 4
+Converted["_Favoritar3"].AutoLocalize = false
+Converted["_Favoritar3"].Name = "Favoritar"
+Converted["_Favoritar3"].Parent = Converted["_CmdPumpkin"]
+
+Converted["_Limite18"].MaxTextSize = 24
+Converted["_Limite18"].Name = "Limite"
+Converted["_Limite18"].Parent = Converted["_Favoritar3"]
+
+Converted["_Executar3"].Name = "Executar"
+Converted["_Executar3"].Parent = Converted["_CmdPumpkin"]
+
+Converted["_UIListLayout"].Padding = UDim.new(0.0219999999, 0)
+Converted["_UIListLayout"].HorizontalAlignment = Enum.HorizontalAlignment.Center
+Converted["_UIListLayout"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIListLayout"].Parent = Converted["_Jogos"]
+
+Converted["_Titulo9"].Font = Enum.Font.FredokaOne
+Converted["_Titulo9"].Text = "Ro-Vibes"
+Converted["_Titulo9"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo9"].TextScaled = true
+Converted["_Titulo9"].TextSize = 14
+Converted["_Titulo9"].TextWrapped = true
+Converted["_Titulo9"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo9"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo9"].BackgroundTransparency = 1
+Converted["_Titulo9"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo9"].BorderSizePixel = 0
+Converted["_Titulo9"].LayoutOrder = 1
+Converted["_Titulo9"].Size = UDim2.new(1, 0, 0.0900000036, 0)
+Converted["_Titulo9"].Name = "Titulo"
+Converted["_Titulo9"].Parent = Converted["_Jogos"]
+
+Converted["_UITextSizeConstraint21"].MaxTextSize = 21
+Converted["_UITextSizeConstraint21"].Parent = Converted["_Titulo9"]
+
+Converted["_Jogadores"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
+Converted["_Jogadores"].BackgroundTransparency = 0.800000011920929
+Converted["_Jogadores"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Jogadores"].BorderSizePixel = 0
+Converted["_Jogadores"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
+Converted["_Jogadores"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
+Converted["_Jogadores"].Visible = false
+Converted["_Jogadores"].Name = "Jogadores"
+Converted["_Jogadores"].Parent = Converted["_mainFrame"]
+
+Converted["_BuscarJogador"].ClearTextOnFocus = false
+Converted["_BuscarJogador"].Font = Enum.Font.FredokaOne
+Converted["_BuscarJogador"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_BuscarJogador"].PlaceholderText = "?? Procurar jogador"
+Converted["_BuscarJogador"].Text = ""
+Converted["_BuscarJogador"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_BuscarJogador"].TextScaled = true
+Converted["_BuscarJogador"].TextSize = 20
+Converted["_BuscarJogador"].TextWrapped = true
+Converted["_BuscarJogador"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_BuscarJogador"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_BuscarJogador"].BorderSizePixel = 0
+Converted["_BuscarJogador"].Position = UDim2.new(0.0219999999, 0, 0.335999995, 0)
+Converted["_BuscarJogador"].Size = UDim2.new(0.95599997, 0, 0.101999998, 0)
+Converted["_BuscarJogador"].Name = "BuscarJogador"
+Converted["_BuscarJogador"].Parent = Converted["_Jogadores"]
+
+Converted["_UITextSizeConstraint22"].MaxTextSize = 17
+Converted["_UITextSizeConstraint22"].Parent = Converted["_BuscarJogador"]
 
 Converted["_UICorner18"].BottomLeftRadius = UDim.new(0, 9)
 Converted["_UICorner18"].BottomRightRadius = UDim.new(0, 9)
 Converted["_UICorner18"].CornerRadius = UDim.new(0, 9)
 Converted["_UICorner18"].TopLeftRadius = UDim.new(0, 9)
 Converted["_UICorner18"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner18"].Parent = Converted["_TpButton"]
+Converted["_UICorner18"].Parent = Converted["_BuscarJogador"]
 
-Converted["_UITextSizeConstraint20"].MaxTextSize = 20
-Converted["_UITextSizeConstraint20"].Parent = Converted["_TpButton"]
+Converted["_UICorner19"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner19"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner19"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner19"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner19"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner19"].Parent = Converted["_Jogadores"]
 
-Converted["_UIGridLayout2"].CellPadding = UDim2.new(0.00999999978, 0, 0.0199999996, 0)
-Converted["_UIGridLayout2"].CellSize = UDim2.new(0.241999999, 0, 0.200000003, 0)
-Converted["_UIGridLayout2"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIGridLayout2"].Parent = Converted["_Cmds"]
-
-Converted["_carinhoButton"].Font = Enum.Font.FredokaOne
-Converted["_carinhoButton"].Text = "Carinho"
-Converted["_carinhoButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_carinhoButton"].TextScaled = true
-Converted["_carinhoButton"].TextSize = 20
-Converted["_carinhoButton"].TextWrapped = true
-Converted["_carinhoButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_carinhoButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_carinhoButton"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
-Converted["_carinhoButton"].BorderSizePixel = 4
-Converted["_carinhoButton"].Position = UDim2.new(1.14738882, 0, 0.593997657, 0)
-Converted["_carinhoButton"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
-Converted["_carinhoButton"].Name = "carinhoButton"
-Converted["_carinhoButton"].Parent = Converted["_Cmds"]
-
-Converted["_UICorner19"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner19"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner19"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner19"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner19"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner19"].Parent = Converted["_carinhoButton"]
-
-Converted["_UITextSizeConstraint21"].MaxTextSize = 20
-Converted["_UITextSizeConstraint21"].Parent = Converted["_carinhoButton"]
-
-Converted["_UIPadding3"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding3"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding3"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding3"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding3"].Parent = Converted["_Cmds"]
-
-Converted["_Lista"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_Lista"].ScrollBarThickness = 4
-Converted["_Lista"].Active = true
-Converted["_Lista"].BackgroundColor3 = Color3.fromRGB(68.00000354647636, 68.00000354647636, 68.00000354647636)
-Converted["_Lista"].BackgroundTransparency = 1
-Converted["_Lista"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_Lista"].BorderSizePixel = 0
-Converted["_Lista"].Position = UDim2.new(1.29353424e-07, 0, 0.502987385, 0)
-Converted["_Lista"].Size = UDim2.new(0.999999821, 0, 0.497012466, 0)
-Converted["_Lista"].Name = "Lista"
-Converted["_Lista"].Parent = Converted["_stalker"]
+Converted["_Lista1"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Lista1"].ScrollBarThickness = 4
+Converted["_Lista1"].Active = true
+Converted["_Lista1"].BackgroundColor3 = Color3.fromRGB(68.00000354647636, 68.00000354647636, 68.00000354647636)
+Converted["_Lista1"].BackgroundTransparency = 1
+Converted["_Lista1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Lista1"].BorderSizePixel = 0
+Converted["_Lista1"].Position = UDim2.new(0.0120000001, 0, 0.456, 0)
+Converted["_Lista1"].Size = UDim2.new(0.976000011, 0, 0.529999971, 0)
+Converted["_Lista1"].Name = "Lista"
+Converted["_Lista1"].Parent = Converted["_Jogadores"]
 
 Converted["_Banner"].Font = Enum.Font.SourceSans
 Converted["_Banner"].Text = ""
@@ -1168,7 +1834,7 @@ Converted["_Banner"].Position = UDim2.new(0.142633975, 0, 0.0773087442, 0)
 Converted["_Banner"].Size = UDim2.new(0.476359338, 0, 0.0681671277, 0)
 Converted["_Banner"].Visible = false
 Converted["_Banner"].Name = "Banner"
-Converted["_Banner"].Parent = Converted["_Lista"]
+Converted["_Banner"].Parent = Converted["_Lista1"]
 
 Converted["_UICorner20"].BottomLeftRadius = UDim.new(0, 9)
 Converted["_UICorner20"].BottomRightRadius = UDim.new(0, 9)
@@ -1177,23 +1843,426 @@ Converted["_UICorner20"].TopLeftRadius = UDim.new(0, 9)
 Converted["_UICorner20"].TopRightRadius = UDim.new(0, 9)
 Converted["_UICorner20"].Parent = Converted["_Banner"]
 
-Converted["_UIPadding4"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding4"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding4"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding4"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding4"].Parent = Converted["_Lista"]
+Converted["_UIPadding3"].PaddingBottom = UDim.new(0, 10)
+Converted["_UIPadding3"].PaddingLeft = UDim.new(0, 10)
+Converted["_UIPadding3"].PaddingRight = UDim.new(0, 10)
+Converted["_UIPadding3"].PaddingTop = UDim.new(0, 10)
+Converted["_UIPadding3"].Parent = Converted["_Lista1"]
 
-Converted["_UIGridLayout3"].CellPadding = UDim2.new(0.0199999996, 0, 0.00999999978, 0)
-Converted["_UIGridLayout3"].CellSize = UDim2.new(0.49000001, 0, 0.0700000003, 0)
+Converted["_UIGridLayout2"].CellPadding = UDim2.new(0.0199999996, 0, 0.00999999978, 0)
+Converted["_UIGridLayout2"].CellSize = UDim2.new(0.49000001, 0, 0.0700000003, 0)
+Converted["_UIGridLayout2"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIGridLayout2"].Parent = Converted["_Lista1"]
+
+Converted["_Comandos"].AutomaticCanvasSize = Enum.AutomaticSize.Y
+Converted["_Comandos"].CanvasSize = UDim2.new(0, 0, 0, 0)
+Converted["_Comandos"].ScrollBarImageColor3 = Color3.fromRGB(161.0000056028366, 167.00000524520874, 187.00000405311584)
+Converted["_Comandos"].ScrollBarImageTransparency = 0.15000000596046448
+Converted["_Comandos"].ScrollBarThickness = 5
+Converted["_Comandos"].ScrollingDirection = Enum.ScrollingDirection.Y
+Converted["_Comandos"].VerticalScrollBarInset = Enum.ScrollBarInset.Always
+Converted["_Comandos"].Active = true
+Converted["_Comandos"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Comandos"].BackgroundTransparency = 1
+Converted["_Comandos"].BorderSizePixel = 0
+Converted["_Comandos"].Position = UDim2.new(0.0219999999, 0, 0.0219999999, 0)
+Converted["_Comandos"].Size = UDim2.new(0.95599997, 0, 0.289000005, 0)
+Converted["_Comandos"].Name = "Comandos"
+Converted["_Comandos"].Parent = Converted["_Jogadores"]
+
+Converted["_CmdVer"].Font = Enum.Font.FredokaOne
+Converted["_CmdVer"].Text = ""
+Converted["_CmdVer"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdVer"].TextScaled = true
+Converted["_CmdVer"].TextSize = 20
+Converted["_CmdVer"].TextWrapped = true
+Converted["_CmdVer"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_CmdVer"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdVer"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
+Converted["_CmdVer"].BorderSizePixel = 0
+Converted["_CmdVer"].LayoutOrder = 1
+Converted["_CmdVer"].Position = UDim2.new(1.14738882, 0, 0.593997657, 0)
+Converted["_CmdVer"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
+Converted["_CmdVer"].Name = "CmdVer"
+Converted["_CmdVer"].Parent = Converted["_Comandos"]
+
+Converted["_UICorner21"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner21"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner21"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner21"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner21"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner21"].Parent = Converted["_CmdVer"]
+
+Converted["_UITextSizeConstraint23"].MaxTextSize = 20
+Converted["_UITextSizeConstraint23"].Parent = Converted["_CmdVer"]
+
+Converted["_UIStroke7"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke7"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke7"].Parent = Converted["_CmdVer"]
+
+Converted["_Titulo10"].Font = Enum.Font.FredokaOne
+Converted["_Titulo10"].Text = "Ver"
+Converted["_Titulo10"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo10"].TextScaled = true
+Converted["_Titulo10"].TextWrapped = true
+Converted["_Titulo10"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo10"].BackgroundTransparency = 1
+Converted["_Titulo10"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo10"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo10"].AutoLocalize = false
+Converted["_Titulo10"].Name = "Titulo"
+Converted["_Titulo10"].Parent = Converted["_CmdVer"]
+
+Converted["_UITextSizeConstraint24"].MaxTextSize = 17
+Converted["_UITextSizeConstraint24"].Parent = Converted["_Titulo10"]
+
+Converted["_Atalho4"].Font = Enum.Font.FredokaOne
+Converted["_Atalho4"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho4"].PlaceholderText = "—"
+Converted["_Atalho4"].Text = ""
+Converted["_Atalho4"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho4"].TextScaled = true
+Converted["_Atalho4"].TextWrapped = true
+Converted["_Atalho4"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho4"].BorderSizePixel = 0
+Converted["_Atalho4"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho4"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho4"].ZIndex = 3
+Converted["_Atalho4"].AutoLocalize = false
+Converted["_Atalho4"].Name = "Atalho"
+Converted["_Atalho4"].Parent = Converted["_CmdVer"]
+
+Converted["_UITextSizeConstraint25"].MaxTextSize = 16
+Converted["_UITextSizeConstraint25"].Parent = Converted["_Atalho4"]
+
+Converted["_UICorner22"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner22"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner22"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner22"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner22"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner22"].Parent = Converted["_Atalho4"]
+
+Converted["_Favoritar4"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar4"].Text = "?"
+Converted["_Favoritar4"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar4"].TextScaled = true
+Converted["_Favoritar4"].TextWrapped = true
+Converted["_Favoritar4"].BackgroundTransparency = 1
+Converted["_Favoritar4"].BorderSizePixel = 0
+Converted["_Favoritar4"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar4"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar4"].ZIndex = 4
+Converted["_Favoritar4"].AutoLocalize = false
+Converted["_Favoritar4"].Name = "Favoritar"
+Converted["_Favoritar4"].Parent = Converted["_CmdVer"]
+
+Converted["_Limite19"].MaxTextSize = 24
+Converted["_Limite19"].Name = "Limite"
+Converted["_Limite19"].Parent = Converted["_Favoritar4"]
+
+Converted["_Executar4"].Name = "Executar"
+Converted["_Executar4"].Parent = Converted["_CmdVer"]
+
+Converted["_CmdSincronizar"].Font = Enum.Font.FredokaOne
+Converted["_CmdSincronizar"].Text = ""
+Converted["_CmdSincronizar"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdSincronizar"].TextScaled = true
+Converted["_CmdSincronizar"].TextSize = 10
+Converted["_CmdSincronizar"].TextWrapped = true
+Converted["_CmdSincronizar"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_CmdSincronizar"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdSincronizar"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
+Converted["_CmdSincronizar"].BorderSizePixel = 0
+Converted["_CmdSincronizar"].LayoutOrder = 2
+Converted["_CmdSincronizar"].Position = UDim2.new(1.18295968, 0, 0.755136311, 0)
+Converted["_CmdSincronizar"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
+Converted["_CmdSincronizar"].Name = "CmdSincronizar"
+Converted["_CmdSincronizar"].Parent = Converted["_Comandos"]
+
+Converted["_UICorner23"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner23"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner23"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner23"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner23"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner23"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_UITextSizeConstraint26"].MaxTextSize = 20
+Converted["_UITextSizeConstraint26"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_UIStroke8"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke8"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke8"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_Titulo11"].Font = Enum.Font.FredokaOne
+Converted["_Titulo11"].Text = "Sincronizar"
+Converted["_Titulo11"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo11"].TextScaled = true
+Converted["_Titulo11"].TextWrapped = true
+Converted["_Titulo11"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo11"].BackgroundTransparency = 1
+Converted["_Titulo11"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo11"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo11"].AutoLocalize = false
+Converted["_Titulo11"].Name = "Titulo"
+Converted["_Titulo11"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_UITextSizeConstraint27"].MaxTextSize = 17
+Converted["_UITextSizeConstraint27"].Parent = Converted["_Titulo11"]
+
+Converted["_Atalho5"].Font = Enum.Font.FredokaOne
+Converted["_Atalho5"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho5"].PlaceholderText = "—"
+Converted["_Atalho5"].Text = ""
+Converted["_Atalho5"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho5"].TextScaled = true
+Converted["_Atalho5"].TextWrapped = true
+Converted["_Atalho5"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho5"].BorderSizePixel = 0
+Converted["_Atalho5"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho5"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho5"].ZIndex = 3
+Converted["_Atalho5"].AutoLocalize = false
+Converted["_Atalho5"].Name = "Atalho"
+Converted["_Atalho5"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_UITextSizeConstraint28"].MaxTextSize = 16
+Converted["_UITextSizeConstraint28"].Parent = Converted["_Atalho5"]
+
+Converted["_UICorner24"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner24"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner24"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner24"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner24"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner24"].Parent = Converted["_Atalho5"]
+
+Converted["_Favoritar5"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar5"].Text = "?"
+Converted["_Favoritar5"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar5"].TextScaled = true
+Converted["_Favoritar5"].TextWrapped = true
+Converted["_Favoritar5"].BackgroundTransparency = 1
+Converted["_Favoritar5"].BorderSizePixel = 0
+Converted["_Favoritar5"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar5"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar5"].ZIndex = 4
+Converted["_Favoritar5"].AutoLocalize = false
+Converted["_Favoritar5"].Name = "Favoritar"
+Converted["_Favoritar5"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_Limite20"].MaxTextSize = 24
+Converted["_Limite20"].Name = "Limite"
+Converted["_Limite20"].Parent = Converted["_Favoritar5"]
+
+Converted["_Executar5"].Name = "Executar"
+Converted["_Executar5"].Parent = Converted["_CmdSincronizar"]
+
+Converted["_CmdTeleportar"].Font = Enum.Font.FredokaOne
+Converted["_CmdTeleportar"].Text = ""
+Converted["_CmdTeleportar"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdTeleportar"].TextScaled = true
+Converted["_CmdTeleportar"].TextSize = 20
+Converted["_CmdTeleportar"].TextWrapped = true
+Converted["_CmdTeleportar"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_CmdTeleportar"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdTeleportar"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
+Converted["_CmdTeleportar"].BorderSizePixel = 0
+Converted["_CmdTeleportar"].LayoutOrder = 3
+Converted["_CmdTeleportar"].Position = UDim2.new(1.14738882, 0, 0.875990391, 0)
+Converted["_CmdTeleportar"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
+Converted["_CmdTeleportar"].Name = "CmdTeleportar"
+Converted["_CmdTeleportar"].Parent = Converted["_Comandos"]
+
+Converted["_UICorner25"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner25"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner25"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner25"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner25"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner25"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_UITextSizeConstraint29"].MaxTextSize = 20
+Converted["_UITextSizeConstraint29"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_UIStroke9"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke9"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke9"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_Titulo12"].Font = Enum.Font.FredokaOne
+Converted["_Titulo12"].Text = "Teleportar"
+Converted["_Titulo12"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo12"].TextScaled = true
+Converted["_Titulo12"].TextWrapped = true
+Converted["_Titulo12"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo12"].BackgroundTransparency = 1
+Converted["_Titulo12"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo12"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo12"].AutoLocalize = false
+Converted["_Titulo12"].Name = "Titulo"
+Converted["_Titulo12"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_UITextSizeConstraint30"].MaxTextSize = 17
+Converted["_UITextSizeConstraint30"].Parent = Converted["_Titulo12"]
+
+Converted["_Atalho6"].Font = Enum.Font.FredokaOne
+Converted["_Atalho6"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho6"].PlaceholderText = "—"
+Converted["_Atalho6"].Text = ""
+Converted["_Atalho6"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho6"].TextScaled = true
+Converted["_Atalho6"].TextWrapped = true
+Converted["_Atalho6"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho6"].BorderSizePixel = 0
+Converted["_Atalho6"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho6"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho6"].ZIndex = 3
+Converted["_Atalho6"].AutoLocalize = false
+Converted["_Atalho6"].Name = "Atalho"
+Converted["_Atalho6"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_UITextSizeConstraint31"].MaxTextSize = 16
+Converted["_UITextSizeConstraint31"].Parent = Converted["_Atalho6"]
+
+Converted["_UICorner26"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner26"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner26"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner26"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner26"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner26"].Parent = Converted["_Atalho6"]
+
+Converted["_Favoritar6"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar6"].Text = "?"
+Converted["_Favoritar6"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar6"].TextScaled = true
+Converted["_Favoritar6"].TextWrapped = true
+Converted["_Favoritar6"].BackgroundTransparency = 1
+Converted["_Favoritar6"].BorderSizePixel = 0
+Converted["_Favoritar6"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar6"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar6"].ZIndex = 4
+Converted["_Favoritar6"].AutoLocalize = false
+Converted["_Favoritar6"].Name = "Favoritar"
+Converted["_Favoritar6"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_Limite21"].MaxTextSize = 24
+Converted["_Limite21"].Name = "Limite"
+Converted["_Limite21"].Parent = Converted["_Favoritar6"]
+
+Converted["_Executar6"].Name = "Executar"
+Converted["_Executar6"].Parent = Converted["_CmdTeleportar"]
+
+Converted["_UIGridLayout3"].CellPadding = UDim2.new(0.0219999999, 0, 0.0700000003, 0)
+Converted["_UIGridLayout3"].CellSize = UDim2.new(0.486000001, 0, 0.460000008, 0)
+Converted["_UIGridLayout3"].FillDirectionMaxCells = 2
+Converted["_UIGridLayout3"].HorizontalAlignment = Enum.HorizontalAlignment.Center
 Converted["_UIGridLayout3"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIGridLayout3"].Parent = Converted["_Lista"]
+Converted["_UIGridLayout3"].Parent = Converted["_Comandos"]
 
-Converted["_UICorner21"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner21"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner21"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner21"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner21"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner21"].Parent = Converted["_mainFrame"]
+Converted["_CmdCarinho"].Font = Enum.Font.FredokaOne
+Converted["_CmdCarinho"].Text = ""
+Converted["_CmdCarinho"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdCarinho"].TextScaled = true
+Converted["_CmdCarinho"].TextSize = 20
+Converted["_CmdCarinho"].TextWrapped = true
+Converted["_CmdCarinho"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_CmdCarinho"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdCarinho"].BorderColor3 = Color3.fromRGB(140.00000685453415, 140.00000685453415, 160.00000566244125)
+Converted["_CmdCarinho"].BorderSizePixel = 0
+Converted["_CmdCarinho"].LayoutOrder = 4
+Converted["_CmdCarinho"].Position = UDim2.new(1.14738882, 0, 0.593997657, 0)
+Converted["_CmdCarinho"].Size = UDim2.new(0.287284046, 0, 0.17749913, 0)
+Converted["_CmdCarinho"].Name = "CmdCarinho"
+Converted["_CmdCarinho"].Parent = Converted["_Comandos"]
+
+Converted["_UICorner27"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner27"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner27"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner27"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner27"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner27"].Parent = Converted["_CmdCarinho"]
+
+Converted["_UITextSizeConstraint32"].MaxTextSize = 20
+Converted["_UITextSizeConstraint32"].Parent = Converted["_CmdCarinho"]
+
+Converted["_UIStroke10"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke10"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke10"].Parent = Converted["_CmdCarinho"]
+
+Converted["_Titulo13"].Font = Enum.Font.FredokaOne
+Converted["_Titulo13"].Text = "Carinho"
+Converted["_Titulo13"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo13"].TextScaled = true
+Converted["_Titulo13"].TextWrapped = true
+Converted["_Titulo13"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo13"].BackgroundTransparency = 1
+Converted["_Titulo13"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo13"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo13"].AutoLocalize = false
+Converted["_Titulo13"].Name = "Titulo"
+Converted["_Titulo13"].Parent = Converted["_CmdCarinho"]
+
+Converted["_UITextSizeConstraint33"].MaxTextSize = 17
+Converted["_UITextSizeConstraint33"].Parent = Converted["_Titulo13"]
+
+Converted["_Atalho7"].Font = Enum.Font.FredokaOne
+Converted["_Atalho7"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho7"].PlaceholderText = "—"
+Converted["_Atalho7"].Text = ""
+Converted["_Atalho7"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho7"].TextScaled = true
+Converted["_Atalho7"].TextWrapped = true
+Converted["_Atalho7"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho7"].BorderSizePixel = 0
+Converted["_Atalho7"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho7"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho7"].ZIndex = 3
+Converted["_Atalho7"].AutoLocalize = false
+Converted["_Atalho7"].Name = "Atalho"
+Converted["_Atalho7"].Parent = Converted["_CmdCarinho"]
+
+Converted["_UITextSizeConstraint34"].MaxTextSize = 16
+Converted["_UITextSizeConstraint34"].Parent = Converted["_Atalho7"]
+
+Converted["_UICorner28"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner28"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner28"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner28"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner28"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner28"].Parent = Converted["_Atalho7"]
+
+Converted["_Favoritar7"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar7"].Text = "?"
+Converted["_Favoritar7"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar7"].TextScaled = true
+Converted["_Favoritar7"].TextWrapped = true
+Converted["_Favoritar7"].BackgroundTransparency = 1
+Converted["_Favoritar7"].BorderSizePixel = 0
+Converted["_Favoritar7"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar7"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar7"].ZIndex = 4
+Converted["_Favoritar7"].AutoLocalize = false
+Converted["_Favoritar7"].Name = "Favoritar"
+Converted["_Favoritar7"].Parent = Converted["_CmdCarinho"]
+
+Converted["_Limite22"].MaxTextSize = 24
+Converted["_Limite22"].Name = "Limite"
+Converted["_Limite22"].Parent = Converted["_Favoritar7"]
+
+Converted["_Executar7"].Name = "Executar"
+Converted["_Executar7"].Parent = Converted["_CmdCarinho"]
+
+Converted["_UIPadding4"].Parent = Converted["_Comandos"]
+
+Converted["_PlayerSelecionado"].Name = "PlayerSelecionado"
+Converted["_PlayerSelecionado"].Parent = Converted["_Comandos"]
+
+Converted["_FlyAtivo"].Name = "FlyAtivo"
+Converted["_FlyAtivo"].Parent = Converted["_Comandos"]
+
+Converted["_UICorner29"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner29"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner29"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner29"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner29"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner29"].Parent = Converted["_mainFrame"]
 
 Converted["_UIAspectRatioConstraint"].AspectRatio = 1.355339765548706
 Converted["_UIAspectRatioConstraint"].Parent = Converted["_mainFrame"]
@@ -1223,12 +2292,12 @@ Converted["_ChatFrame"].Visible = false
 Converted["_ChatFrame"].Name = "ChatFrame"
 Converted["_ChatFrame"].Parent = Converted["_mainFrame"]
 
-Converted["_UICorner22"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner22"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner22"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner22"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner22"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner22"].Parent = Converted["_ChatFrame"]
+Converted["_UICorner30"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner30"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner30"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner30"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner30"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner30"].Parent = Converted["_ChatFrame"]
 
 Converted["_UIPadding5"].PaddingBottom = UDim.new(0, 10)
 Converted["_UIPadding5"].PaddingLeft = UDim.new(0, 10)
@@ -1247,12 +2316,12 @@ Converted["_Chat"].Size = UDim2.new(1, 0, 1, 0)
 Converted["_Chat"].Name = "Chat"
 Converted["_Chat"].Parent = Converted["_ChatFrame"]
 
-Converted["_UICorner23"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner23"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner23"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner23"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner23"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner23"].Parent = Converted["_Chat"]
+Converted["_UICorner31"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner31"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner31"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner31"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner31"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner31"].Parent = Converted["_Chat"]
 
 Converted["_escrita"].Font = Enum.Font.FredokaOne
 Converted["_escrita"].PlaceholderColor3 = Color3.fromRGB(182.00000435113907, 185.00000417232513, 193.00000369548798)
@@ -1271,18 +2340,18 @@ Converted["_escrita"].Size = UDim2.new(0.834029019, 0, 0.108060502, 0)
 Converted["_escrita"].Name = "escrita"
 Converted["_escrita"].Parent = Converted["_Chat"]
 
-Converted["_UICorner24"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner24"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner24"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner24"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner24"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner24"].Parent = Converted["_escrita"]
+Converted["_UICorner32"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner32"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner32"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner32"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner32"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner32"].Parent = Converted["_escrita"]
 
 Converted["_UIPadding6"].PaddingLeft = UDim.new(0.0549999997, 0)
 Converted["_UIPadding6"].Parent = Converted["_escrita"]
 
-Converted["_UITextSizeConstraint22"].MaxTextSize = 14
-Converted["_UITextSizeConstraint22"].Parent = Converted["_escrita"]
+Converted["_UITextSizeConstraint35"].MaxTextSize = 14
+Converted["_UITextSizeConstraint35"].Parent = Converted["_escrita"]
 
 Converted["_Enviar"].AutoButtonColor = false
 Converted["_Enviar"].BackgroundColor3 = Color3.fromRGB(0, 170.0000050663948, 0)
@@ -1293,12 +2362,12 @@ Converted["_Enviar"].Size = UDim2.new(0.0947909877, 0, 0.108060502, 0)
 Converted["_Enviar"].Name = "Enviar"
 Converted["_Enviar"].Parent = Converted["_Chat"]
 
-Converted["_UICorner25"].BottomLeftRadius = UDim.new(0.200000003, 0)
-Converted["_UICorner25"].BottomRightRadius = UDim.new(0.200000003, 0)
-Converted["_UICorner25"].CornerRadius = UDim.new(0.200000003, 0)
-Converted["_UICorner25"].TopLeftRadius = UDim.new(0.200000003, 0)
-Converted["_UICorner25"].TopRightRadius = UDim.new(0.200000003, 0)
-Converted["_UICorner25"].Parent = Converted["_Enviar"]
+Converted["_UICorner33"].BottomLeftRadius = UDim.new(0.200000003, 0)
+Converted["_UICorner33"].BottomRightRadius = UDim.new(0.200000003, 0)
+Converted["_UICorner33"].CornerRadius = UDim.new(0.200000003, 0)
+Converted["_UICorner33"].TopLeftRadius = UDim.new(0.200000003, 0)
+Converted["_UICorner33"].TopRightRadius = UDim.new(0.200000003, 0)
+Converted["_UICorner33"].Parent = Converted["_Enviar"]
 
 Converted["_ImageLabel1"].Image = "rbxassetid://75253323053409"
 Converted["_ImageLabel1"].AnchorPoint = Vector2.new(0.5, 0.5)
@@ -1335,882 +2404,1281 @@ Converted["_hpx"].Size = UDim2.new(0.213489994, 0, 0.167961255, 0)
 Converted["_hpx"].Name = "hpx"
 Converted["_hpx"].Parent = Converted["_mainFrame"]
 
-Converted["_movi"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
-Converted["_movi"].BackgroundTransparency = 0.800000011920929
-Converted["_movi"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_movi"].BorderSizePixel = 0
-Converted["_movi"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
-Converted["_movi"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
-Converted["_movi"].Visible = false
-Converted["_movi"].ZIndex = 10
-Converted["_movi"].Name = "movi"
-Converted["_movi"].Parent = Converted["_mainFrame"]
+Converted["_Movimento"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
+Converted["_Movimento"].BackgroundTransparency = 0.800000011920929
+Converted["_Movimento"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Movimento"].BorderSizePixel = 0
+Converted["_Movimento"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
+Converted["_Movimento"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
+Converted["_Movimento"].Visible = false
+Converted["_Movimento"].ZIndex = 10
+Converted["_Movimento"].Name = "Movimento"
+Converted["_Movimento"].Parent = Converted["_mainFrame"]
 
-Converted["_UICorner26"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner26"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner26"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner26"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner26"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner26"].Parent = Converted["_movi"]
+Converted["_UICorner34"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner34"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner34"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner34"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner34"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner34"].Parent = Converted["_Movimento"]
 
-Converted["_ScrollingFrame1"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_ScrollingFrame1"].ScrollBarThickness = 0
-Converted["_ScrollingFrame1"].Active = true
-Converted["_ScrollingFrame1"].BackgroundColor3 = Color3.fromRGB(52.00000450015068, 61.00000396370888, 83.00000265240669)
-Converted["_ScrollingFrame1"].BackgroundTransparency = 1
-Converted["_ScrollingFrame1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_ScrollingFrame1"].BorderSizePixel = 0
-Converted["_ScrollingFrame1"].Position = UDim2.new(0, 0, 1.48702298e-07, 0)
-Converted["_ScrollingFrame1"].Size = UDim2.new(0.995558858, 0, 0.637233138, 0)
-Converted["_ScrollingFrame1"].Parent = Converted["_movi"]
+Converted["_Acoes"].AutomaticCanvasSize = Enum.AutomaticSize.Y
+Converted["_Acoes"].CanvasSize = UDim2.new(0, 0, 0, 0)
+Converted["_Acoes"].ScrollBarImageColor3 = Color3.fromRGB(161.0000056028366, 167.00000524520874, 187.00000405311584)
+Converted["_Acoes"].ScrollBarImageTransparency = 0.15000000596046448
+Converted["_Acoes"].ScrollBarThickness = 5
+Converted["_Acoes"].ScrollingDirection = Enum.ScrollingDirection.Y
+Converted["_Acoes"].VerticalScrollBarInset = Enum.ScrollBarInset.Always
+Converted["_Acoes"].Active = true
+Converted["_Acoes"].BackgroundColor3 = Color3.fromRGB(52.00000450015068, 61.00000396370888, 83.00000265240669)
+Converted["_Acoes"].BackgroundTransparency = 1
+Converted["_Acoes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Acoes"].BorderSizePixel = 0
+Converted["_Acoes"].LayoutOrder = 1
+Converted["_Acoes"].Size = UDim2.new(1, 0, 0.745000005, 0)
+Converted["_Acoes"].Name = "Acoes"
+Converted["_Acoes"].Parent = Converted["_Movimento"]
 
-Converted["_UIGridLayout4"].CellPadding = UDim2.new(0.0199999996, 0, 0.00999999978, 0)
-Converted["_UIGridLayout4"].CellSize = UDim2.new(0.49000001, 0, 0.0500000007, 0)
+Converted["_UIGridLayout4"].CellPadding = UDim2.new(0.0219999999, 0, 0.0280000009, 0)
+Converted["_UIGridLayout4"].CellSize = UDim2.new(0.486000001, 0, 0.175600007, 0)
+Converted["_UIGridLayout4"].FillDirectionMaxCells = 2
+Converted["_UIGridLayout4"].HorizontalAlignment = Enum.HorizontalAlignment.Center
 Converted["_UIGridLayout4"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIGridLayout4"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UIPadding7"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding7"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding7"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding7"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding7"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_reverseButton"].Font = Enum.Font.FredokaOne
-Converted["_reverseButton"].Text = ""
-Converted["_reverseButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_reverseButton"].TextScaled = true
-Converted["_reverseButton"].TextSize = 25
-Converted["_reverseButton"].TextWrapped = true
-Converted["_reverseButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_reverseButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_reverseButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_reverseButton"].BorderSizePixel = 0
-Converted["_reverseButton"].Size = UDim2.new(0, 200, 0, 50)
-Converted["_reverseButton"].Name = "reverseButton"
-Converted["_reverseButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UICorner27"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner27"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner27"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner27"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner27"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner27"].Parent = Converted["_reverseButton"]
-
-Converted["_tecla"].Font = Enum.Font.FredokaOne
-Converted["_tecla"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_tecla"].PlaceholderText = "-"
-Converted["_tecla"].Text = ""
-Converted["_tecla"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_tecla"].TextScaled = true
-Converted["_tecla"].TextSize = 20
-Converted["_tecla"].TextWrapped = true
-Converted["_tecla"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_tecla"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_tecla"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
-Converted["_tecla"].BorderSizePixel = 0
-Converted["_tecla"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_tecla"].Size = UDim2.new(0.180999994, 0, 0.755999982, 0)
-Converted["_tecla"].Name = "tecla"
-Converted["_tecla"].Parent = Converted["_reverseButton"]
-
-Converted["_UITextSizeConstraint23"].MaxTextSize = 20
-Converted["_UITextSizeConstraint23"].Parent = Converted["_tecla"]
-
-Converted["_UICorner28"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner28"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner28"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner28"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner28"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner28"].Parent = Converted["_tecla"]
-
-Converted["_UITextSizeConstraint24"].MaxTextSize = 25
-Converted["_UITextSizeConstraint24"].Parent = Converted["_reverseButton"]
-
-Converted["_UIStroke3"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke3"].Thickness = 2
-Converted["_UIStroke3"].Parent = Converted["_reverseButton"]
-
-Converted["_TextLabel5"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel5"].Text = " reverso"
-Converted["_TextLabel5"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel5"].TextScaled = true
-Converted["_TextLabel5"].TextSize = 14
-Converted["_TextLabel5"].TextWrapped = true
-Converted["_TextLabel5"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel5"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel5"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel5"].BackgroundTransparency = 1
-Converted["_TextLabel5"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel5"].BorderSizePixel = 0
-Converted["_TextLabel5"].Position = UDim2.new(0.264076591, 0, 0.49999994, 0)
-Converted["_TextLabel5"].Size = UDim2.new(0.431014836, 0, 0.999999881, 0)
-Converted["_TextLabel5"].Parent = Converted["_reverseButton"]
-
-Converted["_clicktpButton"].Font = Enum.Font.FredokaOne
-Converted["_clicktpButton"].Text = ""
-Converted["_clicktpButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_clicktpButton"].TextScaled = true
-Converted["_clicktpButton"].TextSize = 25
-Converted["_clicktpButton"].TextWrapped = true
-Converted["_clicktpButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_clicktpButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_clicktpButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_clicktpButton"].BorderSizePixel = 0
-Converted["_clicktpButton"].Size = UDim2.new(0, 200, 0, 50)
-Converted["_clicktpButton"].Name = "clicktpButton"
-Converted["_clicktpButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UICorner29"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner29"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner29"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner29"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner29"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner29"].Parent = Converted["_clicktpButton"]
-
-Converted["_keybutton4"].Font = Enum.Font.FredokaOne
-Converted["_keybutton4"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton4"].PlaceholderText = "-"
-Converted["_keybutton4"].Text = ""
-Converted["_keybutton4"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton4"].TextScaled = true
-Converted["_keybutton4"].TextSize = 20
-Converted["_keybutton4"].TextWrapped = true
-Converted["_keybutton4"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton4"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton4"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
-Converted["_keybutton4"].BorderSizePixel = 0
-Converted["_keybutton4"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton4"].Size = UDim2.new(0.180999994, 0, 0.755999982, 0)
-Converted["_keybutton4"].Name = "keybutton"
-Converted["_keybutton4"].Parent = Converted["_clicktpButton"]
-
-Converted["_UITextSizeConstraint25"].MaxTextSize = 20
-Converted["_UITextSizeConstraint25"].Parent = Converted["_keybutton4"]
-
-Converted["_UICorner30"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner30"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner30"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner30"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner30"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner30"].Parent = Converted["_keybutton4"]
-
-Converted["_UITextSizeConstraint26"].MaxTextSize = 25
-Converted["_UITextSizeConstraint26"].Parent = Converted["_clicktpButton"]
-
-Converted["_TextLabel6"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel6"].Text = "Click teleport"
-Converted["_TextLabel6"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel6"].TextScaled = true
-Converted["_TextLabel6"].TextSize = 14
-Converted["_TextLabel6"].TextWrapped = true
-Converted["_TextLabel6"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel6"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel6"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel6"].BackgroundTransparency = 1
-Converted["_TextLabel6"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel6"].BorderSizePixel = 0
-Converted["_TextLabel6"].Position = UDim2.new(0.299999893, 0, 0.49999994, 0)
-Converted["_TextLabel6"].Size = UDim2.new(0.50286144, 0, 0.999999881, 0)
-Converted["_TextLabel6"].Parent = Converted["_clicktpButton"]
-
-Converted["_UIStroke4"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke4"].Thickness = 2
-Converted["_UIStroke4"].Parent = Converted["_clicktpButton"]
-
-Converted["_EspButton"].Font = Enum.Font.FredokaOne
-Converted["_EspButton"].Text = ""
-Converted["_EspButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_EspButton"].TextScaled = true
-Converted["_EspButton"].TextSize = 25
-Converted["_EspButton"].TextWrapped = true
-Converted["_EspButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_EspButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_EspButton"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
-Converted["_EspButton"].BorderSizePixel = 0
-Converted["_EspButton"].Position = UDim2.new(0.0154919364, 0, 0, 0)
-Converted["_EspButton"].Size = UDim2.new(0.286853015, 0, 0.114044294, 0)
-Converted["_EspButton"].Name = "EspButton"
-Converted["_EspButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UICorner31"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner31"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner31"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner31"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner31"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner31"].Parent = Converted["_EspButton"]
-
-Converted["_keybutton5"].Font = Enum.Font.FredokaOne
-Converted["_keybutton5"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton5"].PlaceholderText = "-"
-Converted["_keybutton5"].Text = ""
-Converted["_keybutton5"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton5"].TextScaled = true
-Converted["_keybutton5"].TextSize = 20
-Converted["_keybutton5"].TextWrapped = true
-Converted["_keybutton5"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton5"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton5"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
-Converted["_keybutton5"].BorderSizePixel = 0
-Converted["_keybutton5"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton5"].Size = UDim2.new(0.180999994, 0, 0.755999982, 0)
-Converted["_keybutton5"].Name = "keybutton"
-Converted["_keybutton5"].Parent = Converted["_EspButton"]
-
-Converted["_UITextSizeConstraint27"].MaxTextSize = 20
-Converted["_UITextSizeConstraint27"].Parent = Converted["_keybutton5"]
-
-Converted["_UICorner32"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner32"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner32"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner32"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner32"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner32"].Parent = Converted["_keybutton5"]
-
-Converted["_UITextSizeConstraint28"].MaxTextSize = 25
-Converted["_UITextSizeConstraint28"].Parent = Converted["_EspButton"]
-
-Converted["_UIStroke5"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke5"].Thickness = 2
-Converted["_UIStroke5"].Parent = Converted["_EspButton"]
-
-Converted["_TextLabel7"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel7"].Text = "Espião "
-Converted["_TextLabel7"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel7"].TextScaled = true
-Converted["_TextLabel7"].TextSize = 14
-Converted["_TextLabel7"].TextWrapped = true
-Converted["_TextLabel7"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel7"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel7"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel7"].BackgroundTransparency = 1
-Converted["_TextLabel7"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel7"].BorderSizePixel = 0
-Converted["_TextLabel7"].Position = UDim2.new(0.200000003, 0, 0.5, 0)
-Converted["_TextLabel7"].Size = UDim2.new(0.32100001, 0, 1, 0)
-Converted["_TextLabel7"].Parent = Converted["_EspButton"]
-
-Converted["_NoclipButton"].Font = Enum.Font.FredokaOne
-Converted["_NoclipButton"].Text = ""
-Converted["_NoclipButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_NoclipButton"].TextScaled = true
-Converted["_NoclipButton"].TextSize = 14
-Converted["_NoclipButton"].TextWrapped = true
-Converted["_NoclipButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_NoclipButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_NoclipButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_NoclipButton"].BorderSizePixel = 0
-Converted["_NoclipButton"].Position = UDim2.new(0.50999999, 0, 0.24000001, 0)
-Converted["_NoclipButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_NoclipButton"].Name = "NoclipButton"
-Converted["_NoclipButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UITextSizeConstraint29"].MaxTextSize = 20
-Converted["_UITextSizeConstraint29"].Parent = Converted["_NoclipButton"]
-
-Converted["_UICorner33"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner33"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner33"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner33"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner33"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner33"].Parent = Converted["_NoclipButton"]
-
-Converted["_TextLabel8"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel8"].Text = "Noclip"
-Converted["_TextLabel8"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel8"].TextScaled = true
-Converted["_TextLabel8"].TextSize = 14
-Converted["_TextLabel8"].TextWrapped = true
-Converted["_TextLabel8"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel8"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel8"].BackgroundTransparency = 1
-Converted["_TextLabel8"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel8"].BorderSizePixel = 0
-Converted["_TextLabel8"].Position = UDim2.new(0.26407665, 0, 0.5, 0)
-Converted["_TextLabel8"].Size = UDim2.new(0.431014955, 0, 1, 0)
-Converted["_TextLabel8"].Parent = Converted["_NoclipButton"]
-
-Converted["_UITextSizeConstraint30"].MaxTextSize = 30
-Converted["_UITextSizeConstraint30"].Parent = Converted["_TextLabel8"]
-
-Converted["_keybutton6"].Font = Enum.Font.FredokaOne
-Converted["_keybutton6"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton6"].PlaceholderText = "-"
-Converted["_keybutton6"].Text = ""
-Converted["_keybutton6"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton6"].TextScaled = true
-Converted["_keybutton6"].TextSize = 15
-Converted["_keybutton6"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton6"].TextWrapped = true
-Converted["_keybutton6"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton6"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton6"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton6"].BorderSizePixel = 0
-Converted["_keybutton6"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton6"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton6"].Name = "keybutton"
-Converted["_keybutton6"].Parent = Converted["_NoclipButton"]
-
-Converted["_UICorner34"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner34"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner34"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner34"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner34"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner34"].Parent = Converted["_keybutton6"]
-
-Converted["_UITextSizeConstraint31"].MaxTextSize = 15
-Converted["_UITextSizeConstraint31"].Parent = Converted["_keybutton6"]
-
-Converted["_UIStroke6"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke6"].Thickness = 2
-Converted["_UIStroke6"].Parent = Converted["_NoclipButton"]
-
-Converted["_UICorner35"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner35"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner35"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner35"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner35"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner35"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_FantasmaVerButton"].Font = Enum.Font.FredokaOne
-Converted["_FantasmaVerButton"].Text = ""
-Converted["_FantasmaVerButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_FantasmaVerButton"].TextScaled = true
-Converted["_FantasmaVerButton"].TextSize = 14
-Converted["_FantasmaVerButton"].TextWrapped = true
-Converted["_FantasmaVerButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_FantasmaVerButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_FantasmaVerButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_FantasmaVerButton"].BorderSizePixel = 0
-Converted["_FantasmaVerButton"].Position = UDim2.new(0.0177050699, 0, 0.480000049, 0)
-Converted["_FantasmaVerButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_FantasmaVerButton"].Name = "FantasmaVerButton"
-Converted["_FantasmaVerButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UITextSizeConstraint32"].MaxTextSize = 20
-Converted["_UITextSizeConstraint32"].Parent = Converted["_FantasmaVerButton"]
-
-Converted["_UICorner36"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner36"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner36"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner36"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner36"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner36"].Parent = Converted["_FantasmaVerButton"]
-
-Converted["_TextLabel9"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel9"].Text = "Ver Fantasma"
-Converted["_TextLabel9"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel9"].TextScaled = true
-Converted["_TextLabel9"].TextSize = 14
-Converted["_TextLabel9"].TextWrapped = true
-Converted["_TextLabel9"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel9"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel9"].BackgroundTransparency = 1
-Converted["_TextLabel9"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel9"].BorderSizePixel = 0
-Converted["_TextLabel9"].Position = UDim2.new(0.312792271, 0, 0.49999994, 0)
-Converted["_TextLabel9"].Size = UDim2.new(0.546681881, 0, 0.999999881, 0)
-Converted["_TextLabel9"].Parent = Converted["_FantasmaVerButton"]
-
-Converted["_UITextSizeConstraint33"].MaxTextSize = 30
-Converted["_UITextSizeConstraint33"].Parent = Converted["_TextLabel9"]
-
-Converted["_keybutton7"].Font = Enum.Font.FredokaOne
-Converted["_keybutton7"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton7"].PlaceholderText = "-"
-Converted["_keybutton7"].Text = ""
-Converted["_keybutton7"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton7"].TextScaled = true
-Converted["_keybutton7"].TextSize = 15
-Converted["_keybutton7"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton7"].TextWrapped = true
-Converted["_keybutton7"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton7"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton7"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton7"].BorderSizePixel = 0
-Converted["_keybutton7"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton7"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton7"].Name = "keybutton"
-Converted["_keybutton7"].Parent = Converted["_FantasmaVerButton"]
-
-Converted["_UICorner37"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner37"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner37"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner37"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner37"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner37"].Parent = Converted["_keybutton7"]
-
-Converted["_UITextSizeConstraint34"].MaxTextSize = 15
-Converted["_UITextSizeConstraint34"].Parent = Converted["_keybutton7"]
-
-Converted["_UIStroke7"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke7"].Thickness = 2
-Converted["_UIStroke7"].Parent = Converted["_FantasmaVerButton"]
-
-Converted["_VoarButton"].Font = Enum.Font.FredokaOne
-Converted["_VoarButton"].Text = ""
-Converted["_VoarButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_VoarButton"].TextScaled = true
-Converted["_VoarButton"].TextSize = 14
-Converted["_VoarButton"].TextWrapped = true
-Converted["_VoarButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_VoarButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_VoarButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_VoarButton"].BorderSizePixel = 0
-Converted["_VoarButton"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
-Converted["_VoarButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_VoarButton"].Name = "VoarButton"
-Converted["_VoarButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UITextSizeConstraint35"].MaxTextSize = 20
-Converted["_UITextSizeConstraint35"].Parent = Converted["_VoarButton"]
-
-Converted["_UICorner38"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner38"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner38"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner38"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner38"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner38"].Parent = Converted["_VoarButton"]
-
-Converted["_TextLabel10"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel10"].Text = "Voar"
-Converted["_TextLabel10"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel10"].TextScaled = true
-Converted["_TextLabel10"].TextSize = 14
-Converted["_TextLabel10"].TextWrapped = true
-Converted["_TextLabel10"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel10"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel10"].BackgroundTransparency = 1
-Converted["_TextLabel10"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel10"].BorderSizePixel = 0
-Converted["_TextLabel10"].Position = UDim2.new(0.199999645, 0, 0.50000006, 0)
-Converted["_TextLabel10"].Size = UDim2.new(0.320999861, 0, 1.00000012, 0)
-Converted["_TextLabel10"].Parent = Converted["_VoarButton"]
-
-Converted["_UITextSizeConstraint36"].MaxTextSize = 30
-Converted["_UITextSizeConstraint36"].Parent = Converted["_TextLabel10"]
-
-Converted["_keybutton8"].Font = Enum.Font.FredokaOne
-Converted["_keybutton8"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton8"].PlaceholderText = "-"
-Converted["_keybutton8"].Text = ""
-Converted["_keybutton8"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton8"].TextScaled = true
-Converted["_keybutton8"].TextSize = 15
-Converted["_keybutton8"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton8"].TextWrapped = true
-Converted["_keybutton8"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton8"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton8"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton8"].BorderSizePixel = 0
-Converted["_keybutton8"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton8"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton8"].Name = "keybutton"
-Converted["_keybutton8"].Parent = Converted["_VoarButton"]
-
-Converted["_UICorner39"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner39"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner39"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner39"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner39"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner39"].Parent = Converted["_keybutton8"]
-
-Converted["_UITextSizeConstraint37"].MaxTextSize = 15
-Converted["_UITextSizeConstraint37"].Parent = Converted["_keybutton8"]
-
-Converted["_UIStroke8"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke8"].Thickness = 2
-Converted["_UIStroke8"].Parent = Converted["_VoarButton"]
-
-Converted["_EmotesButton"].Font = Enum.Font.FredokaOne
-Converted["_EmotesButton"].Text = ""
-Converted["_EmotesButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_EmotesButton"].TextScaled = true
-Converted["_EmotesButton"].TextSize = 14
-Converted["_EmotesButton"].TextWrapped = true
-Converted["_EmotesButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_EmotesButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_EmotesButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_EmotesButton"].BorderSizePixel = 0
-Converted["_EmotesButton"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
-Converted["_EmotesButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_EmotesButton"].Name = "EmotesButton"
-Converted["_EmotesButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UITextSizeConstraint38"].MaxTextSize = 20
-Converted["_UITextSizeConstraint38"].Parent = Converted["_EmotesButton"]
-
-Converted["_UICorner40"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner40"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner40"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner40"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner40"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner40"].Parent = Converted["_EmotesButton"]
-
-Converted["_TextLabel11"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel11"].Text = "Free emotes"
-Converted["_TextLabel11"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel11"].TextScaled = true
-Converted["_TextLabel11"].TextSize = 14
-Converted["_TextLabel11"].TextWrapped = true
-Converted["_TextLabel11"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel11"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel11"].BackgroundTransparency = 1
-Converted["_TextLabel11"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel11"].BorderSizePixel = 0
-Converted["_TextLabel11"].Position = UDim2.new(0.295615137, 0, 0.50000006, 0)
-Converted["_TextLabel11"].Size = UDim2.new(0.512230992, 0, 1.00000012, 0)
-Converted["_TextLabel11"].Parent = Converted["_EmotesButton"]
-
-Converted["_UITextSizeConstraint39"].MaxTextSize = 30
-Converted["_UITextSizeConstraint39"].Parent = Converted["_TextLabel11"]
-
-Converted["_keybutton9"].Font = Enum.Font.FredokaOne
-Converted["_keybutton9"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton9"].PlaceholderText = "-"
-Converted["_keybutton9"].Text = ""
-Converted["_keybutton9"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton9"].TextScaled = true
-Converted["_keybutton9"].TextSize = 15
-Converted["_keybutton9"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton9"].TextWrapped = true
-Converted["_keybutton9"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton9"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton9"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton9"].BorderSizePixel = 0
-Converted["_keybutton9"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton9"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton9"].Name = "keybutton"
-Converted["_keybutton9"].Parent = Converted["_EmotesButton"]
-
-Converted["_UICorner41"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner41"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner41"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner41"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner41"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner41"].Parent = Converted["_keybutton9"]
-
-Converted["_UITextSizeConstraint40"].MaxTextSize = 15
-Converted["_UITextSizeConstraint40"].Parent = Converted["_keybutton9"]
-
-Converted["_UIStroke9"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke9"].Thickness = 2
-Converted["_UIStroke9"].Parent = Converted["_EmotesButton"]
-
-Converted["_waterButton"].Font = Enum.Font.FredokaOne
-Converted["_waterButton"].Text = ""
-Converted["_waterButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_waterButton"].TextScaled = true
-Converted["_waterButton"].TextSize = 14
-Converted["_waterButton"].TextWrapped = true
-Converted["_waterButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_waterButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_waterButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_waterButton"].BorderSizePixel = 0
-Converted["_waterButton"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
-Converted["_waterButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_waterButton"].Name = "waterButton"
-Converted["_waterButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UITextSizeConstraint41"].MaxTextSize = 20
-Converted["_UITextSizeConstraint41"].Parent = Converted["_waterButton"]
-
-Converted["_UICorner42"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner42"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner42"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner42"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner42"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner42"].Parent = Converted["_waterButton"]
-
-Converted["_TextLabel12"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel12"].Text = "Andar na água"
-Converted["_TextLabel12"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel12"].TextScaled = true
-Converted["_TextLabel12"].TextSize = 14
-Converted["_TextLabel12"].TextWrapped = true
-Converted["_TextLabel12"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel12"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel12"].BackgroundTransparency = 1
-Converted["_TextLabel12"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel12"].BorderSizePixel = 0
-Converted["_TextLabel12"].Position = UDim2.new(0.325396746, 0, 0.5, 0)
-Converted["_TextLabel12"].Size = UDim2.new(0.571794152, 0, 1, 0)
-Converted["_TextLabel12"].Parent = Converted["_waterButton"]
-
-Converted["_UITextSizeConstraint42"].MaxTextSize = 30
-Converted["_UITextSizeConstraint42"].Parent = Converted["_TextLabel12"]
-
-Converted["_keybutton10"].Font = Enum.Font.FredokaOne
-Converted["_keybutton10"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton10"].PlaceholderText = "-"
-Converted["_keybutton10"].Text = ""
-Converted["_keybutton10"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton10"].TextScaled = true
-Converted["_keybutton10"].TextSize = 15
-Converted["_keybutton10"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton10"].TextWrapped = true
-Converted["_keybutton10"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton10"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton10"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton10"].BorderSizePixel = 0
-Converted["_keybutton10"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton10"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton10"].Name = "keybutton"
-Converted["_keybutton10"].Parent = Converted["_waterButton"]
-
-Converted["_UICorner43"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner43"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner43"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner43"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner43"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner43"].Parent = Converted["_keybutton10"]
-
-Converted["_UITextSizeConstraint43"].MaxTextSize = 15
-Converted["_UITextSizeConstraint43"].Parent = Converted["_keybutton10"]
-
-Converted["_UIStroke10"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke10"].Thickness = 2
-Converted["_UIStroke10"].Parent = Converted["_waterButton"]
-
-Converted["_CamlivreButton"].Font = Enum.Font.FredokaOne
-Converted["_CamlivreButton"].Text = ""
-Converted["_CamlivreButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_CamlivreButton"].TextScaled = true
-Converted["_CamlivreButton"].TextSize = 14
-Converted["_CamlivreButton"].TextWrapped = true
-Converted["_CamlivreButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_CamlivreButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_CamlivreButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_CamlivreButton"].BorderSizePixel = 0
-Converted["_CamlivreButton"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
-Converted["_CamlivreButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_CamlivreButton"].Name = "CamlivreButton"
-Converted["_CamlivreButton"].Parent = Converted["_ScrollingFrame1"]
-
-Converted["_UITextSizeConstraint44"].MaxTextSize = 20
-Converted["_UITextSizeConstraint44"].Parent = Converted["_CamlivreButton"]
-
-Converted["_UICorner44"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner44"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner44"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner44"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner44"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner44"].Parent = Converted["_CamlivreButton"]
-
-Converted["_TextLabel13"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel13"].Text = "Camera livre"
-Converted["_TextLabel13"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel13"].TextScaled = true
-Converted["_TextLabel13"].TextSize = 14
-Converted["_TextLabel13"].TextWrapped = true
-Converted["_TextLabel13"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel13"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel13"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel13"].BackgroundTransparency = 1
-Converted["_TextLabel13"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel13"].BorderSizePixel = 0
-Converted["_TextLabel13"].Position = UDim2.new(0.343422949, 0, 0.50000006, 0)
-Converted["_TextLabel13"].Size = UDim2.new(0.607846618, 0, 1.00000012, 0)
-Converted["_TextLabel13"].Parent = Converted["_CamlivreButton"]
-
-Converted["_UITextSizeConstraint45"].MaxTextSize = 30
-Converted["_UITextSizeConstraint45"].Parent = Converted["_TextLabel13"]
-
-Converted["_keybutton11"].Font = Enum.Font.FredokaOne
-Converted["_keybutton11"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton11"].PlaceholderText = "-"
-Converted["_keybutton11"].Text = ""
-Converted["_keybutton11"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton11"].TextScaled = true
-Converted["_keybutton11"].TextSize = 15
-Converted["_keybutton11"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton11"].TextWrapped = true
-Converted["_keybutton11"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton11"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton11"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton11"].BorderSizePixel = 0
-Converted["_keybutton11"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton11"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton11"].Name = "keybutton"
-Converted["_keybutton11"].Parent = Converted["_CamlivreButton"]
-
-Converted["_UICorner45"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner45"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner45"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner45"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner45"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner45"].Parent = Converted["_keybutton11"]
-
-Converted["_UITextSizeConstraint46"].MaxTextSize = 15
-Converted["_UITextSizeConstraint46"].Parent = Converted["_keybutton11"]
+Converted["_UIGridLayout4"].Parent = Converted["_Acoes"]
+
+Converted["_UIPadding7"].Parent = Converted["_Acoes"]
+
+Converted["_CmdReverso"].Font = Enum.Font.FredokaOne
+Converted["_CmdReverso"].Text = ""
+Converted["_CmdReverso"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdReverso"].TextScaled = true
+Converted["_CmdReverso"].TextSize = 25
+Converted["_CmdReverso"].TextWrapped = true
+Converted["_CmdReverso"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdReverso"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdReverso"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdReverso"].BorderSizePixel = 0
+Converted["_CmdReverso"].LayoutOrder = 10
+Converted["_CmdReverso"].Size = UDim2.new(0, 200, 0, 50)
+Converted["_CmdReverso"].Name = "CmdReverso"
+Converted["_CmdReverso"].Parent = Converted["_Acoes"]
+
+Converted["_UICorner35"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner35"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner35"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner35"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner35"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner35"].Parent = Converted["_CmdReverso"]
+
+Converted["_Atalho8"].Font = Enum.Font.FredokaOne
+Converted["_Atalho8"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho8"].PlaceholderText = "—"
+Converted["_Atalho8"].Text = ""
+Converted["_Atalho8"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho8"].TextScaled = true
+Converted["_Atalho8"].TextSize = 20
+Converted["_Atalho8"].TextWrapped = true
+Converted["_Atalho8"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho8"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
+Converted["_Atalho8"].BorderSizePixel = 0
+Converted["_Atalho8"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho8"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho8"].ZIndex = 3
+Converted["_Atalho8"].AutoLocalize = false
+Converted["_Atalho8"].Name = "Atalho"
+Converted["_Atalho8"].Parent = Converted["_CmdReverso"]
+
+Converted["_UITextSizeConstraint36"].MaxTextSize = 16
+Converted["_UITextSizeConstraint36"].Parent = Converted["_Atalho8"]
+
+Converted["_UICorner36"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner36"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner36"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner36"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner36"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner36"].Parent = Converted["_Atalho8"]
+
+Converted["_UITextSizeConstraint37"].MaxTextSize = 25
+Converted["_UITextSizeConstraint37"].Parent = Converted["_CmdReverso"]
 
 Converted["_UIStroke11"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke11"].Thickness = 2
-Converted["_UIStroke11"].Parent = Converted["_CamlivreButton"]
+Converted["_UIStroke11"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke11"].Parent = Converted["_CmdReverso"]
 
-Converted["_pointButton"].Font = Enum.Font.FredokaOne
-Converted["_pointButton"].Text = ""
-Converted["_pointButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_pointButton"].TextScaled = true
-Converted["_pointButton"].TextSize = 14
-Converted["_pointButton"].TextWrapped = true
-Converted["_pointButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_pointButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_pointButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_pointButton"].BorderSizePixel = 0
-Converted["_pointButton"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
-Converted["_pointButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_pointButton"].Name = "pointButton"
-Converted["_pointButton"].Parent = Converted["_ScrollingFrame1"]
+Converted["_Titulo14"].Font = Enum.Font.FredokaOne
+Converted["_Titulo14"].Text = "Reverso"
+Converted["_Titulo14"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo14"].TextScaled = true
+Converted["_Titulo14"].TextSize = 14
+Converted["_Titulo14"].TextWrapped = true
+Converted["_Titulo14"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo14"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo14"].BackgroundTransparency = 1
+Converted["_Titulo14"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo14"].BorderSizePixel = 0
+Converted["_Titulo14"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo14"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo14"].AutoLocalize = false
+Converted["_Titulo14"].Name = "Titulo"
+Converted["_Titulo14"].Parent = Converted["_CmdReverso"]
 
-Converted["_UITextSizeConstraint47"].MaxTextSize = 20
-Converted["_UITextSizeConstraint47"].Parent = Converted["_pointButton"]
+Converted["_UITextSizeConstraint38"].MaxTextSize = 17
+Converted["_UITextSizeConstraint38"].Parent = Converted["_Titulo14"]
 
-Converted["_UICorner46"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner46"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner46"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner46"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner46"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner46"].Parent = Converted["_pointButton"]
+Converted["_Favoritar8"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar8"].Text = "?"
+Converted["_Favoritar8"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar8"].TextScaled = true
+Converted["_Favoritar8"].TextWrapped = true
+Converted["_Favoritar8"].BackgroundTransparency = 1
+Converted["_Favoritar8"].BorderSizePixel = 0
+Converted["_Favoritar8"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar8"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar8"].ZIndex = 4
+Converted["_Favoritar8"].AutoLocalize = false
+Converted["_Favoritar8"].Name = "Favoritar"
+Converted["_Favoritar8"].Parent = Converted["_CmdReverso"]
 
-Converted["_TextLabel14"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel14"].Text = "Point"
-Converted["_TextLabel14"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel14"].TextScaled = true
-Converted["_TextLabel14"].TextSize = 14
-Converted["_TextLabel14"].TextWrapped = true
-Converted["_TextLabel14"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_TextLabel14"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel14"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel14"].BackgroundTransparency = 1
-Converted["_TextLabel14"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel14"].BorderSizePixel = 0
-Converted["_TextLabel14"].Position = UDim2.new(0.343422949, 0, 0.50000006, 0)
-Converted["_TextLabel14"].Size = UDim2.new(0.607846618, 0, 1.00000012, 0)
-Converted["_TextLabel14"].Parent = Converted["_pointButton"]
+Converted["_Limite23"].MaxTextSize = 24
+Converted["_Limite23"].Name = "Limite"
+Converted["_Limite23"].Parent = Converted["_Favoritar8"]
 
-Converted["_UITextSizeConstraint48"].MaxTextSize = 30
-Converted["_UITextSizeConstraint48"].Parent = Converted["_TextLabel14"]
+Converted["_Executar8"].Name = "Executar"
+Converted["_Executar8"].Parent = Converted["_CmdReverso"]
 
-Converted["_keybutton12"].Font = Enum.Font.FredokaOne
-Converted["_keybutton12"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton12"].PlaceholderText = "-"
-Converted["_keybutton12"].Text = ""
-Converted["_keybutton12"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton12"].TextScaled = true
-Converted["_keybutton12"].TextSize = 15
-Converted["_keybutton12"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_keybutton12"].TextWrapped = true
-Converted["_keybutton12"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_keybutton12"].BackgroundColor3 = Color3.fromRGB(72.00000330805779, 72.00000330805779, 72.00000330805779)
-Converted["_keybutton12"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_keybutton12"].BorderSizePixel = 0
-Converted["_keybutton12"].Position = UDim2.new(0.800000012, 0, 0.5, 0)
-Converted["_keybutton12"].Size = UDim2.new(0.180663973, 0, 0.756362855, 0)
-Converted["_keybutton12"].Name = "keybutton"
-Converted["_keybutton12"].Parent = Converted["_pointButton"]
+Converted["_CmdCliqueTP"].Font = Enum.Font.FredokaOne
+Converted["_CmdCliqueTP"].Text = ""
+Converted["_CmdCliqueTP"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdCliqueTP"].TextScaled = true
+Converted["_CmdCliqueTP"].TextSize = 25
+Converted["_CmdCliqueTP"].TextWrapped = true
+Converted["_CmdCliqueTP"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdCliqueTP"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdCliqueTP"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdCliqueTP"].BorderSizePixel = 0
+Converted["_CmdCliqueTP"].LayoutOrder = 7
+Converted["_CmdCliqueTP"].Size = UDim2.new(0, 200, 0, 50)
+Converted["_CmdCliqueTP"].Name = "CmdCliqueTP"
+Converted["_CmdCliqueTP"].Parent = Converted["_Acoes"]
 
-Converted["_UICorner47"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner47"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner47"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner47"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner47"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner47"].Parent = Converted["_keybutton12"]
+Converted["_UICorner37"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner37"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner37"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner37"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner37"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner37"].Parent = Converted["_CmdCliqueTP"]
 
-Converted["_UITextSizeConstraint49"].MaxTextSize = 15
-Converted["_UITextSizeConstraint49"].Parent = Converted["_keybutton12"]
+Converted["_Atalho9"].Font = Enum.Font.FredokaOne
+Converted["_Atalho9"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho9"].PlaceholderText = "—"
+Converted["_Atalho9"].Text = ""
+Converted["_Atalho9"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho9"].TextScaled = true
+Converted["_Atalho9"].TextSize = 20
+Converted["_Atalho9"].TextWrapped = true
+Converted["_Atalho9"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho9"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
+Converted["_Atalho9"].BorderSizePixel = 0
+Converted["_Atalho9"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho9"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho9"].ZIndex = 3
+Converted["_Atalho9"].AutoLocalize = false
+Converted["_Atalho9"].Name = "Atalho"
+Converted["_Atalho9"].Parent = Converted["_CmdCliqueTP"]
+
+Converted["_UITextSizeConstraint39"].MaxTextSize = 16
+Converted["_UITextSizeConstraint39"].Parent = Converted["_Atalho9"]
+
+Converted["_UICorner38"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner38"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner38"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner38"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner38"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner38"].Parent = Converted["_Atalho9"]
+
+Converted["_UITextSizeConstraint40"].MaxTextSize = 25
+Converted["_UITextSizeConstraint40"].Parent = Converted["_CmdCliqueTP"]
+
+Converted["_Titulo15"].Font = Enum.Font.FredokaOne
+Converted["_Titulo15"].Text = "TP por clique"
+Converted["_Titulo15"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo15"].TextScaled = true
+Converted["_Titulo15"].TextSize = 14
+Converted["_Titulo15"].TextWrapped = true
+Converted["_Titulo15"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo15"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo15"].BackgroundTransparency = 1
+Converted["_Titulo15"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo15"].BorderSizePixel = 0
+Converted["_Titulo15"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo15"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo15"].AutoLocalize = false
+Converted["_Titulo15"].Name = "Titulo"
+Converted["_Titulo15"].Parent = Converted["_CmdCliqueTP"]
+
+Converted["_UITextSizeConstraint41"].MaxTextSize = 17
+Converted["_UITextSizeConstraint41"].Parent = Converted["_Titulo15"]
 
 Converted["_UIStroke12"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke12"].Thickness = 2
-Converted["_UIStroke12"].Parent = Converted["_pointButton"]
+Converted["_UIStroke12"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke12"].Parent = Converted["_CmdCliqueTP"]
 
-Converted["_UIListLayout2"].Padding = UDim.new(0, 9)
-Converted["_UIListLayout2"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIListLayout2"].Parent = Converted["_movi"]
+Converted["_Favoritar9"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar9"].Text = "?"
+Converted["_Favoritar9"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar9"].TextScaled = true
+Converted["_Favoritar9"].TextWrapped = true
+Converted["_Favoritar9"].BackgroundTransparency = 1
+Converted["_Favoritar9"].BorderSizePixel = 0
+Converted["_Favoritar9"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar9"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar9"].ZIndex = 4
+Converted["_Favoritar9"].AutoLocalize = false
+Converted["_Favoritar9"].Name = "Favoritar"
+Converted["_Favoritar9"].Parent = Converted["_CmdCliqueTP"]
 
-Converted["_ScrollingFrame2"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_ScrollingFrame2"].ScrollBarThickness = 0
-Converted["_ScrollingFrame2"].Active = true
-Converted["_ScrollingFrame2"].BackgroundColor3 = Color3.fromRGB(52.000000700354576, 61.00000016391277, 83.00000265240669)
-Converted["_ScrollingFrame2"].BackgroundTransparency = 1
-Converted["_ScrollingFrame2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_ScrollingFrame2"].BorderSizePixel = 0
-Converted["_ScrollingFrame2"].Position = UDim2.new(0, 0, 0.659160435, 0)
-Converted["_ScrollingFrame2"].Size = UDim2.new(0.995558858, 0, 0.340449572, 0)
-Converted["_ScrollingFrame2"].Parent = Converted["_movi"]
+Converted["_Limite24"].MaxTextSize = 24
+Converted["_Limite24"].Name = "Limite"
+Converted["_Limite24"].Parent = Converted["_Favoritar9"]
 
-Converted["_UIPadding8"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding8"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding8"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding8"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding8"].Parent = Converted["_ScrollingFrame2"]
+Converted["_Executar9"].Name = "Executar"
+Converted["_Executar9"].Parent = Converted["_CmdCliqueTP"]
 
-Converted["_RunButton"].Font = Enum.Font.FredokaOne
-Converted["_RunButton"].Text = ""
-Converted["_RunButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_RunButton"].TextScaled = true
-Converted["_RunButton"].TextSize = 14
-Converted["_RunButton"].TextWrapped = true
-Converted["_RunButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_RunButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_RunButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_RunButton"].BorderSizePixel = 0
-Converted["_RunButton"].Position = UDim2.new(0.034397617, 0, 0.489635795, 0)
-Converted["_RunButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_RunButton"].Name = "RunButton"
-Converted["_RunButton"].Parent = Converted["_ScrollingFrame2"]
+Converted["_CmdEspiao"].Font = Enum.Font.FredokaOne
+Converted["_CmdEspiao"].Text = ""
+Converted["_CmdEspiao"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdEspiao"].TextScaled = true
+Converted["_CmdEspiao"].TextSize = 25
+Converted["_CmdEspiao"].TextWrapped = true
+Converted["_CmdEspiao"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdEspiao"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdEspiao"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
+Converted["_CmdEspiao"].BorderSizePixel = 0
+Converted["_CmdEspiao"].LayoutOrder = 14
+Converted["_CmdEspiao"].Position = UDim2.new(0.0154919364, 0, 0, 0)
+Converted["_CmdEspiao"].Size = UDim2.new(0.286853015, 0, 0.114044294, 0)
+Converted["_CmdEspiao"].Name = "CmdEspiao"
+Converted["_CmdEspiao"].Parent = Converted["_Acoes"]
 
-Converted["_UITextSizeConstraint50"].MaxTextSize = 20
-Converted["_UITextSizeConstraint50"].Parent = Converted["_RunButton"]
+Converted["_UICorner39"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner39"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner39"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner39"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner39"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner39"].Parent = Converted["_CmdEspiao"]
 
-Converted["_UICorner48"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner48"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner48"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner48"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner48"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner48"].Parent = Converted["_RunButton"]
+Converted["_Atalho10"].Font = Enum.Font.FredokaOne
+Converted["_Atalho10"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho10"].PlaceholderText = "—"
+Converted["_Atalho10"].Text = ""
+Converted["_Atalho10"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho10"].TextScaled = true
+Converted["_Atalho10"].TextSize = 20
+Converted["_Atalho10"].TextWrapped = true
+Converted["_Atalho10"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho10"].BorderColor3 = Color3.fromRGB(0, 170.0000050663948, 255)
+Converted["_Atalho10"].BorderSizePixel = 0
+Converted["_Atalho10"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho10"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho10"].ZIndex = 3
+Converted["_Atalho10"].AutoLocalize = false
+Converted["_Atalho10"].Name = "Atalho"
+Converted["_Atalho10"].Parent = Converted["_CmdEspiao"]
 
-Converted["_GirarButton"].Font = Enum.Font.FredokaOne
-Converted["_GirarButton"].Text = ""
-Converted["_GirarButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_GirarButton"].TextScaled = true
-Converted["_GirarButton"].TextSize = 14
-Converted["_GirarButton"].TextWrapped = true
-Converted["_GirarButton"].TextXAlignment = Enum.TextXAlignment.Left
-Converted["_GirarButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_GirarButton"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_GirarButton"].BorderSizePixel = 0
-Converted["_GirarButton"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
-Converted["_GirarButton"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
-Converted["_GirarButton"].Name = "GirarButton"
-Converted["_GirarButton"].Parent = Converted["_ScrollingFrame2"]
+Converted["_UITextSizeConstraint42"].MaxTextSize = 16
+Converted["_UITextSizeConstraint42"].Parent = Converted["_Atalho10"]
+
+Converted["_UICorner40"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner40"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner40"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner40"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner40"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner40"].Parent = Converted["_Atalho10"]
+
+Converted["_UITextSizeConstraint43"].MaxTextSize = 25
+Converted["_UITextSizeConstraint43"].Parent = Converted["_CmdEspiao"]
+
+Converted["_UIStroke13"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke13"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke13"].Parent = Converted["_CmdEspiao"]
+
+Converted["_Titulo16"].Font = Enum.Font.FredokaOne
+Converted["_Titulo16"].Text = "Espião"
+Converted["_Titulo16"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo16"].TextScaled = true
+Converted["_Titulo16"].TextSize = 14
+Converted["_Titulo16"].TextWrapped = true
+Converted["_Titulo16"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo16"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo16"].BackgroundTransparency = 1
+Converted["_Titulo16"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo16"].BorderSizePixel = 0
+Converted["_Titulo16"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo16"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo16"].AutoLocalize = false
+Converted["_Titulo16"].Name = "Titulo"
+Converted["_Titulo16"].Parent = Converted["_CmdEspiao"]
+
+Converted["_UITextSizeConstraint44"].MaxTextSize = 17
+Converted["_UITextSizeConstraint44"].Parent = Converted["_Titulo16"]
+
+Converted["_Favoritar10"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar10"].Text = "?"
+Converted["_Favoritar10"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar10"].TextScaled = true
+Converted["_Favoritar10"].TextWrapped = true
+Converted["_Favoritar10"].BackgroundTransparency = 1
+Converted["_Favoritar10"].BorderSizePixel = 0
+Converted["_Favoritar10"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar10"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar10"].ZIndex = 4
+Converted["_Favoritar10"].AutoLocalize = false
+Converted["_Favoritar10"].Name = "Favoritar"
+Converted["_Favoritar10"].Parent = Converted["_CmdEspiao"]
+
+Converted["_Limite25"].MaxTextSize = 24
+Converted["_Limite25"].Name = "Limite"
+Converted["_Limite25"].Parent = Converted["_Favoritar10"]
+
+Converted["_Executar10"].Name = "Executar"
+Converted["_Executar10"].Parent = Converted["_CmdEspiao"]
+
+Converted["_CmdNoclip"].Font = Enum.Font.FredokaOne
+Converted["_CmdNoclip"].Text = ""
+Converted["_CmdNoclip"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdNoclip"].TextScaled = true
+Converted["_CmdNoclip"].TextSize = 14
+Converted["_CmdNoclip"].TextWrapped = true
+Converted["_CmdNoclip"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdNoclip"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdNoclip"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdNoclip"].BorderSizePixel = 0
+Converted["_CmdNoclip"].LayoutOrder = 11
+Converted["_CmdNoclip"].Position = UDim2.new(0.50999999, 0, 0.24000001, 0)
+Converted["_CmdNoclip"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdNoclip"].Name = "CmdNoclip"
+Converted["_CmdNoclip"].Parent = Converted["_Acoes"]
+
+Converted["_UITextSizeConstraint45"].MaxTextSize = 20
+Converted["_UITextSizeConstraint45"].Parent = Converted["_CmdNoclip"]
+
+Converted["_UICorner41"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner41"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner41"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner41"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner41"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner41"].Parent = Converted["_CmdNoclip"]
+
+Converted["_Titulo17"].Font = Enum.Font.FredokaOne
+Converted["_Titulo17"].Text = "Noclip"
+Converted["_Titulo17"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo17"].TextScaled = true
+Converted["_Titulo17"].TextSize = 14
+Converted["_Titulo17"].TextWrapped = true
+Converted["_Titulo17"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo17"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo17"].BackgroundTransparency = 1
+Converted["_Titulo17"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo17"].BorderSizePixel = 0
+Converted["_Titulo17"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo17"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo17"].AutoLocalize = false
+Converted["_Titulo17"].Name = "Titulo"
+Converted["_Titulo17"].Parent = Converted["_CmdNoclip"]
+
+Converted["_UITextSizeConstraint46"].MaxTextSize = 17
+Converted["_UITextSizeConstraint46"].Parent = Converted["_Titulo17"]
+
+Converted["_Atalho11"].Font = Enum.Font.FredokaOne
+Converted["_Atalho11"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho11"].PlaceholderText = "—"
+Converted["_Atalho11"].Text = ""
+Converted["_Atalho11"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho11"].TextScaled = true
+Converted["_Atalho11"].TextSize = 15
+Converted["_Atalho11"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho11"].TextWrapped = true
+Converted["_Atalho11"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho11"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho11"].BorderSizePixel = 0
+Converted["_Atalho11"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho11"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho11"].ZIndex = 3
+Converted["_Atalho11"].AutoLocalize = false
+Converted["_Atalho11"].Name = "Atalho"
+Converted["_Atalho11"].Parent = Converted["_CmdNoclip"]
+
+Converted["_UICorner42"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner42"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner42"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner42"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner42"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner42"].Parent = Converted["_Atalho11"]
+
+Converted["_UITextSizeConstraint47"].MaxTextSize = 16
+Converted["_UITextSizeConstraint47"].Parent = Converted["_Atalho11"]
+
+Converted["_UIStroke14"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke14"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke14"].Parent = Converted["_CmdNoclip"]
+
+Converted["_Favoritar11"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar11"].Text = "?"
+Converted["_Favoritar11"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar11"].TextScaled = true
+Converted["_Favoritar11"].TextWrapped = true
+Converted["_Favoritar11"].BackgroundTransparency = 1
+Converted["_Favoritar11"].BorderSizePixel = 0
+Converted["_Favoritar11"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar11"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar11"].ZIndex = 4
+Converted["_Favoritar11"].AutoLocalize = false
+Converted["_Favoritar11"].Name = "Favoritar"
+Converted["_Favoritar11"].Parent = Converted["_CmdNoclip"]
+
+Converted["_Limite26"].MaxTextSize = 24
+Converted["_Limite26"].Name = "Limite"
+Converted["_Limite26"].Parent = Converted["_Favoritar11"]
+
+Converted["_Executar11"].Name = "Executar"
+Converted["_Executar11"].Parent = Converted["_CmdNoclip"]
+
+Converted["_UICorner43"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner43"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner43"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner43"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner43"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner43"].Parent = Converted["_Acoes"]
+
+Converted["_CmdFantasma"].Font = Enum.Font.FredokaOne
+Converted["_CmdFantasma"].Text = ""
+Converted["_CmdFantasma"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdFantasma"].TextScaled = true
+Converted["_CmdFantasma"].TextSize = 14
+Converted["_CmdFantasma"].TextWrapped = true
+Converted["_CmdFantasma"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdFantasma"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdFantasma"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdFantasma"].BorderSizePixel = 0
+Converted["_CmdFantasma"].LayoutOrder = 13
+Converted["_CmdFantasma"].Position = UDim2.new(0.0177050699, 0, 0.480000049, 0)
+Converted["_CmdFantasma"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdFantasma"].Name = "CmdFantasma"
+Converted["_CmdFantasma"].Parent = Converted["_Acoes"]
+
+Converted["_UITextSizeConstraint48"].MaxTextSize = 20
+Converted["_UITextSizeConstraint48"].Parent = Converted["_CmdFantasma"]
+
+Converted["_UICorner44"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner44"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner44"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner44"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner44"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner44"].Parent = Converted["_CmdFantasma"]
+
+Converted["_Titulo18"].Font = Enum.Font.FredokaOne
+Converted["_Titulo18"].Text = "Ver fantasma"
+Converted["_Titulo18"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo18"].TextScaled = true
+Converted["_Titulo18"].TextSize = 14
+Converted["_Titulo18"].TextWrapped = true
+Converted["_Titulo18"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo18"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo18"].BackgroundTransparency = 1
+Converted["_Titulo18"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo18"].BorderSizePixel = 0
+Converted["_Titulo18"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo18"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo18"].AutoLocalize = false
+Converted["_Titulo18"].Name = "Titulo"
+Converted["_Titulo18"].Parent = Converted["_CmdFantasma"]
+
+Converted["_UITextSizeConstraint49"].MaxTextSize = 17
+Converted["_UITextSizeConstraint49"].Parent = Converted["_Titulo18"]
+
+Converted["_Atalho12"].Font = Enum.Font.FredokaOne
+Converted["_Atalho12"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho12"].PlaceholderText = "—"
+Converted["_Atalho12"].Text = ""
+Converted["_Atalho12"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho12"].TextScaled = true
+Converted["_Atalho12"].TextSize = 15
+Converted["_Atalho12"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho12"].TextWrapped = true
+Converted["_Atalho12"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho12"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho12"].BorderSizePixel = 0
+Converted["_Atalho12"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho12"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho12"].ZIndex = 3
+Converted["_Atalho12"].AutoLocalize = false
+Converted["_Atalho12"].Name = "Atalho"
+Converted["_Atalho12"].Parent = Converted["_CmdFantasma"]
+
+Converted["_UICorner45"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner45"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner45"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner45"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner45"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner45"].Parent = Converted["_Atalho12"]
+
+Converted["_UITextSizeConstraint50"].MaxTextSize = 16
+Converted["_UITextSizeConstraint50"].Parent = Converted["_Atalho12"]
+
+Converted["_UIStroke15"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke15"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke15"].Parent = Converted["_CmdFantasma"]
+
+Converted["_Favoritar12"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar12"].Text = "?"
+Converted["_Favoritar12"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar12"].TextScaled = true
+Converted["_Favoritar12"].TextWrapped = true
+Converted["_Favoritar12"].BackgroundTransparency = 1
+Converted["_Favoritar12"].BorderSizePixel = 0
+Converted["_Favoritar12"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar12"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar12"].ZIndex = 4
+Converted["_Favoritar12"].AutoLocalize = false
+Converted["_Favoritar12"].Name = "Favoritar"
+Converted["_Favoritar12"].Parent = Converted["_CmdFantasma"]
+
+Converted["_Limite27"].MaxTextSize = 24
+Converted["_Limite27"].Name = "Limite"
+Converted["_Limite27"].Parent = Converted["_Favoritar12"]
+
+Converted["_Executar12"].Name = "Executar"
+Converted["_Executar12"].Parent = Converted["_CmdFantasma"]
+
+Converted["_CmdVoar"].Font = Enum.Font.FredokaOne
+Converted["_CmdVoar"].Text = ""
+Converted["_CmdVoar"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdVoar"].TextScaled = true
+Converted["_CmdVoar"].TextSize = 14
+Converted["_CmdVoar"].TextWrapped = true
+Converted["_CmdVoar"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdVoar"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdVoar"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdVoar"].BorderSizePixel = 0
+Converted["_CmdVoar"].LayoutOrder = 5
+Converted["_CmdVoar"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_CmdVoar"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdVoar"].Name = "CmdVoar"
+Converted["_CmdVoar"].Parent = Converted["_Acoes"]
 
 Converted["_UITextSizeConstraint51"].MaxTextSize = 20
-Converted["_UITextSizeConstraint51"].Parent = Converted["_GirarButton"]
+Converted["_UITextSizeConstraint51"].Parent = Converted["_CmdVoar"]
 
-Converted["_UICorner49"].BottomLeftRadius = UDim.new(0, 9)
-Converted["_UICorner49"].BottomRightRadius = UDim.new(0, 9)
-Converted["_UICorner49"].CornerRadius = UDim.new(0, 9)
-Converted["_UICorner49"].TopLeftRadius = UDim.new(0, 9)
-Converted["_UICorner49"].TopRightRadius = UDim.new(0, 9)
-Converted["_UICorner49"].Parent = Converted["_GirarButton"]
+Converted["_UICorner46"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner46"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner46"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner46"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner46"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner46"].Parent = Converted["_CmdVoar"]
 
-Converted["_UICorner50"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner50"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner50"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner50"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner50"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner50"].Parent = Converted["_ScrollingFrame2"]
+Converted["_Titulo19"].Font = Enum.Font.FredokaOne
+Converted["_Titulo19"].Text = "Voar"
+Converted["_Titulo19"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo19"].TextScaled = true
+Converted["_Titulo19"].TextSize = 14
+Converted["_Titulo19"].TextWrapped = true
+Converted["_Titulo19"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo19"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo19"].BackgroundTransparency = 1
+Converted["_Titulo19"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo19"].BorderSizePixel = 0
+Converted["_Titulo19"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo19"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo19"].AutoLocalize = false
+Converted["_Titulo19"].Name = "Titulo"
+Converted["_Titulo19"].Parent = Converted["_CmdVoar"]
 
-Converted["_UIGridLayout5"].CellPadding = UDim2.new(0.0199999996, 0, 0.00999999978, 0)
-Converted["_UIGridLayout5"].CellSize = UDim2.new(0.49000001, 0, 0.100000001, 0)
+Converted["_UITextSizeConstraint52"].MaxTextSize = 17
+Converted["_UITextSizeConstraint52"].Parent = Converted["_Titulo19"]
+
+Converted["_Atalho13"].Font = Enum.Font.FredokaOne
+Converted["_Atalho13"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho13"].PlaceholderText = "—"
+Converted["_Atalho13"].Text = ""
+Converted["_Atalho13"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho13"].TextScaled = true
+Converted["_Atalho13"].TextSize = 15
+Converted["_Atalho13"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho13"].TextWrapped = true
+Converted["_Atalho13"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho13"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho13"].BorderSizePixel = 0
+Converted["_Atalho13"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho13"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho13"].ZIndex = 3
+Converted["_Atalho13"].AutoLocalize = false
+Converted["_Atalho13"].Name = "Atalho"
+Converted["_Atalho13"].Parent = Converted["_CmdVoar"]
+
+Converted["_UICorner47"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner47"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner47"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner47"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner47"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner47"].Parent = Converted["_Atalho13"]
+
+Converted["_UITextSizeConstraint53"].MaxTextSize = 16
+Converted["_UITextSizeConstraint53"].Parent = Converted["_Atalho13"]
+
+Converted["_UIStroke16"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke16"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke16"].Parent = Converted["_CmdVoar"]
+
+Converted["_Favoritar13"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar13"].Text = "?"
+Converted["_Favoritar13"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar13"].TextScaled = true
+Converted["_Favoritar13"].TextWrapped = true
+Converted["_Favoritar13"].BackgroundTransparency = 1
+Converted["_Favoritar13"].BorderSizePixel = 0
+Converted["_Favoritar13"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar13"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar13"].ZIndex = 4
+Converted["_Favoritar13"].AutoLocalize = false
+Converted["_Favoritar13"].Name = "Favoritar"
+Converted["_Favoritar13"].Parent = Converted["_CmdVoar"]
+
+Converted["_Limite28"].MaxTextSize = 24
+Converted["_Limite28"].Name = "Limite"
+Converted["_Limite28"].Parent = Converted["_Favoritar13"]
+
+Converted["_Executar13"].Name = "Executar"
+Converted["_Executar13"].Parent = Converted["_CmdVoar"]
+
+Converted["_CmdEmotes"].Font = Enum.Font.FredokaOne
+Converted["_CmdEmotes"].Text = ""
+Converted["_CmdEmotes"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdEmotes"].TextScaled = true
+Converted["_CmdEmotes"].TextSize = 14
+Converted["_CmdEmotes"].TextWrapped = true
+Converted["_CmdEmotes"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdEmotes"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdEmotes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdEmotes"].BorderSizePixel = 0
+Converted["_CmdEmotes"].LayoutOrder = 9
+Converted["_CmdEmotes"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_CmdEmotes"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdEmotes"].Name = "CmdEmotes"
+Converted["_CmdEmotes"].Parent = Converted["_Acoes"]
+
+Converted["_UITextSizeConstraint54"].MaxTextSize = 20
+Converted["_UITextSizeConstraint54"].Parent = Converted["_CmdEmotes"]
+
+Converted["_UICorner48"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner48"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner48"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner48"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner48"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner48"].Parent = Converted["_CmdEmotes"]
+
+Converted["_Titulo20"].Font = Enum.Font.FredokaOne
+Converted["_Titulo20"].Text = "Emotes"
+Converted["_Titulo20"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo20"].TextScaled = true
+Converted["_Titulo20"].TextSize = 14
+Converted["_Titulo20"].TextWrapped = true
+Converted["_Titulo20"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo20"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo20"].BackgroundTransparency = 1
+Converted["_Titulo20"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo20"].BorderSizePixel = 0
+Converted["_Titulo20"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo20"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo20"].AutoLocalize = false
+Converted["_Titulo20"].Name = "Titulo"
+Converted["_Titulo20"].Parent = Converted["_CmdEmotes"]
+
+Converted["_UITextSizeConstraint55"].MaxTextSize = 17
+Converted["_UITextSizeConstraint55"].Parent = Converted["_Titulo20"]
+
+Converted["_Atalho14"].Font = Enum.Font.FredokaOne
+Converted["_Atalho14"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho14"].PlaceholderText = "—"
+Converted["_Atalho14"].Text = ""
+Converted["_Atalho14"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho14"].TextScaled = true
+Converted["_Atalho14"].TextSize = 15
+Converted["_Atalho14"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho14"].TextWrapped = true
+Converted["_Atalho14"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho14"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho14"].BorderSizePixel = 0
+Converted["_Atalho14"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho14"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho14"].ZIndex = 3
+Converted["_Atalho14"].AutoLocalize = false
+Converted["_Atalho14"].Name = "Atalho"
+Converted["_Atalho14"].Parent = Converted["_CmdEmotes"]
+
+Converted["_UICorner49"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner49"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner49"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner49"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner49"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner49"].Parent = Converted["_Atalho14"]
+
+Converted["_UITextSizeConstraint56"].MaxTextSize = 16
+Converted["_UITextSizeConstraint56"].Parent = Converted["_Atalho14"]
+
+Converted["_UIStroke17"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke17"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke17"].Parent = Converted["_CmdEmotes"]
+
+Converted["_Favoritar14"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar14"].Text = "?"
+Converted["_Favoritar14"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar14"].TextScaled = true
+Converted["_Favoritar14"].TextWrapped = true
+Converted["_Favoritar14"].BackgroundTransparency = 1
+Converted["_Favoritar14"].BorderSizePixel = 0
+Converted["_Favoritar14"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar14"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar14"].ZIndex = 4
+Converted["_Favoritar14"].AutoLocalize = false
+Converted["_Favoritar14"].Name = "Favoritar"
+Converted["_Favoritar14"].Parent = Converted["_CmdEmotes"]
+
+Converted["_Limite29"].MaxTextSize = 24
+Converted["_Limite29"].Name = "Limite"
+Converted["_Limite29"].Parent = Converted["_Favoritar14"]
+
+Converted["_Executar14"].Name = "Executar"
+Converted["_Executar14"].Parent = Converted["_CmdEmotes"]
+
+Converted["_CmdAndarAgua"].Font = Enum.Font.FredokaOne
+Converted["_CmdAndarAgua"].Text = ""
+Converted["_CmdAndarAgua"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdAndarAgua"].TextScaled = true
+Converted["_CmdAndarAgua"].TextSize = 14
+Converted["_CmdAndarAgua"].TextWrapped = true
+Converted["_CmdAndarAgua"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdAndarAgua"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdAndarAgua"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdAndarAgua"].BorderSizePixel = 0
+Converted["_CmdAndarAgua"].LayoutOrder = 12
+Converted["_CmdAndarAgua"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_CmdAndarAgua"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdAndarAgua"].Name = "CmdAndarAgua"
+Converted["_CmdAndarAgua"].Parent = Converted["_Acoes"]
+
+Converted["_UITextSizeConstraint57"].MaxTextSize = 20
+Converted["_UITextSizeConstraint57"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_UICorner50"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner50"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner50"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner50"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner50"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner50"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_Titulo21"].Font = Enum.Font.FredokaOne
+Converted["_Titulo21"].Text = "Andar na água"
+Converted["_Titulo21"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo21"].TextScaled = true
+Converted["_Titulo21"].TextSize = 14
+Converted["_Titulo21"].TextWrapped = true
+Converted["_Titulo21"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo21"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo21"].BackgroundTransparency = 1
+Converted["_Titulo21"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo21"].BorderSizePixel = 0
+Converted["_Titulo21"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo21"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo21"].AutoLocalize = false
+Converted["_Titulo21"].Name = "Titulo"
+Converted["_Titulo21"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_UITextSizeConstraint58"].MaxTextSize = 17
+Converted["_UITextSizeConstraint58"].Parent = Converted["_Titulo21"]
+
+Converted["_Atalho15"].Font = Enum.Font.FredokaOne
+Converted["_Atalho15"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho15"].PlaceholderText = "—"
+Converted["_Atalho15"].Text = ""
+Converted["_Atalho15"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho15"].TextScaled = true
+Converted["_Atalho15"].TextSize = 15
+Converted["_Atalho15"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho15"].TextWrapped = true
+Converted["_Atalho15"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho15"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho15"].BorderSizePixel = 0
+Converted["_Atalho15"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho15"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho15"].ZIndex = 3
+Converted["_Atalho15"].AutoLocalize = false
+Converted["_Atalho15"].Name = "Atalho"
+Converted["_Atalho15"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_UICorner51"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner51"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner51"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner51"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner51"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner51"].Parent = Converted["_Atalho15"]
+
+Converted["_UITextSizeConstraint59"].MaxTextSize = 16
+Converted["_UITextSizeConstraint59"].Parent = Converted["_Atalho15"]
+
+Converted["_UIStroke18"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke18"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke18"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_Favoritar15"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar15"].Text = "?"
+Converted["_Favoritar15"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar15"].TextScaled = true
+Converted["_Favoritar15"].TextWrapped = true
+Converted["_Favoritar15"].BackgroundTransparency = 1
+Converted["_Favoritar15"].BorderSizePixel = 0
+Converted["_Favoritar15"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar15"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar15"].ZIndex = 4
+Converted["_Favoritar15"].AutoLocalize = false
+Converted["_Favoritar15"].Name = "Favoritar"
+Converted["_Favoritar15"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_Limite30"].MaxTextSize = 24
+Converted["_Limite30"].Name = "Limite"
+Converted["_Limite30"].Parent = Converted["_Favoritar15"]
+
+Converted["_Executar15"].Name = "Executar"
+Converted["_Executar15"].Parent = Converted["_CmdAndarAgua"]
+
+Converted["_CmdCameraLivre"].Font = Enum.Font.FredokaOne
+Converted["_CmdCameraLivre"].Text = ""
+Converted["_CmdCameraLivre"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdCameraLivre"].TextScaled = true
+Converted["_CmdCameraLivre"].TextSize = 14
+Converted["_CmdCameraLivre"].TextWrapped = true
+Converted["_CmdCameraLivre"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdCameraLivre"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdCameraLivre"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdCameraLivre"].BorderSizePixel = 0
+Converted["_CmdCameraLivre"].LayoutOrder = 6
+Converted["_CmdCameraLivre"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_CmdCameraLivre"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdCameraLivre"].Name = "CmdCameraLivre"
+Converted["_CmdCameraLivre"].Parent = Converted["_Acoes"]
+
+Converted["_UITextSizeConstraint60"].MaxTextSize = 20
+Converted["_UITextSizeConstraint60"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_UICorner52"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner52"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner52"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner52"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner52"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner52"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_Titulo22"].Font = Enum.Font.FredokaOne
+Converted["_Titulo22"].Text = "Câmera livre"
+Converted["_Titulo22"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo22"].TextScaled = true
+Converted["_Titulo22"].TextSize = 14
+Converted["_Titulo22"].TextWrapped = true
+Converted["_Titulo22"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo22"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo22"].BackgroundTransparency = 1
+Converted["_Titulo22"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo22"].BorderSizePixel = 0
+Converted["_Titulo22"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo22"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo22"].AutoLocalize = false
+Converted["_Titulo22"].Name = "Titulo"
+Converted["_Titulo22"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_UITextSizeConstraint61"].MaxTextSize = 17
+Converted["_UITextSizeConstraint61"].Parent = Converted["_Titulo22"]
+
+Converted["_Atalho16"].Font = Enum.Font.FredokaOne
+Converted["_Atalho16"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho16"].PlaceholderText = "—"
+Converted["_Atalho16"].Text = ""
+Converted["_Atalho16"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho16"].TextScaled = true
+Converted["_Atalho16"].TextSize = 15
+Converted["_Atalho16"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho16"].TextWrapped = true
+Converted["_Atalho16"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho16"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho16"].BorderSizePixel = 0
+Converted["_Atalho16"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho16"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho16"].ZIndex = 3
+Converted["_Atalho16"].AutoLocalize = false
+Converted["_Atalho16"].Name = "Atalho"
+Converted["_Atalho16"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_UICorner53"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner53"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner53"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner53"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner53"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner53"].Parent = Converted["_Atalho16"]
+
+Converted["_UITextSizeConstraint62"].MaxTextSize = 16
+Converted["_UITextSizeConstraint62"].Parent = Converted["_Atalho16"]
+
+Converted["_UIStroke19"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke19"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke19"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_Favoritar16"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar16"].Text = "?"
+Converted["_Favoritar16"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar16"].TextScaled = true
+Converted["_Favoritar16"].TextWrapped = true
+Converted["_Favoritar16"].BackgroundTransparency = 1
+Converted["_Favoritar16"].BorderSizePixel = 0
+Converted["_Favoritar16"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar16"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar16"].ZIndex = 4
+Converted["_Favoritar16"].AutoLocalize = false
+Converted["_Favoritar16"].Name = "Favoritar"
+Converted["_Favoritar16"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_Limite31"].MaxTextSize = 24
+Converted["_Limite31"].Name = "Limite"
+Converted["_Limite31"].Parent = Converted["_Favoritar16"]
+
+Converted["_Executar16"].Name = "Executar"
+Converted["_Executar16"].Parent = Converted["_CmdCameraLivre"]
+
+Converted["_CmdMarcar"].Font = Enum.Font.FredokaOne
+Converted["_CmdMarcar"].Text = ""
+Converted["_CmdMarcar"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdMarcar"].TextScaled = true
+Converted["_CmdMarcar"].TextSize = 14
+Converted["_CmdMarcar"].TextWrapped = true
+Converted["_CmdMarcar"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdMarcar"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdMarcar"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdMarcar"].BorderSizePixel = 0
+Converted["_CmdMarcar"].LayoutOrder = 8
+Converted["_CmdMarcar"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_CmdMarcar"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdMarcar"].Name = "CmdMarcar"
+Converted["_CmdMarcar"].Parent = Converted["_Acoes"]
+
+Converted["_UITextSizeConstraint63"].MaxTextSize = 20
+Converted["_UITextSizeConstraint63"].Parent = Converted["_CmdMarcar"]
+
+Converted["_UICorner54"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner54"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner54"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner54"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner54"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner54"].Parent = Converted["_CmdMarcar"]
+
+Converted["_Titulo23"].Font = Enum.Font.FredokaOne
+Converted["_Titulo23"].Text = "Marcar ponto"
+Converted["_Titulo23"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo23"].TextScaled = true
+Converted["_Titulo23"].TextSize = 14
+Converted["_Titulo23"].TextWrapped = true
+Converted["_Titulo23"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo23"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo23"].BackgroundTransparency = 1
+Converted["_Titulo23"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo23"].BorderSizePixel = 0
+Converted["_Titulo23"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo23"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo23"].AutoLocalize = false
+Converted["_Titulo23"].Name = "Titulo"
+Converted["_Titulo23"].Parent = Converted["_CmdMarcar"]
+
+Converted["_UITextSizeConstraint64"].MaxTextSize = 17
+Converted["_UITextSizeConstraint64"].Parent = Converted["_Titulo23"]
+
+Converted["_Atalho17"].Font = Enum.Font.FredokaOne
+Converted["_Atalho17"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho17"].PlaceholderText = "—"
+Converted["_Atalho17"].Text = ""
+Converted["_Atalho17"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho17"].TextScaled = true
+Converted["_Atalho17"].TextSize = 15
+Converted["_Atalho17"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho17"].TextWrapped = true
+Converted["_Atalho17"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho17"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho17"].BorderSizePixel = 0
+Converted["_Atalho17"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho17"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho17"].ZIndex = 3
+Converted["_Atalho17"].AutoLocalize = false
+Converted["_Atalho17"].Name = "Atalho"
+Converted["_Atalho17"].Parent = Converted["_CmdMarcar"]
+
+Converted["_UICorner55"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner55"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner55"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner55"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner55"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner55"].Parent = Converted["_Atalho17"]
+
+Converted["_UITextSizeConstraint65"].MaxTextSize = 16
+Converted["_UITextSizeConstraint65"].Parent = Converted["_Atalho17"]
+
+Converted["_UIStroke20"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke20"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke20"].Parent = Converted["_CmdMarcar"]
+
+Converted["_Favoritar17"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar17"].Text = "?"
+Converted["_Favoritar17"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar17"].TextScaled = true
+Converted["_Favoritar17"].TextWrapped = true
+Converted["_Favoritar17"].BackgroundTransparency = 1
+Converted["_Favoritar17"].BorderSizePixel = 0
+Converted["_Favoritar17"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar17"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar17"].ZIndex = 4
+Converted["_Favoritar17"].AutoLocalize = false
+Converted["_Favoritar17"].Name = "Favoritar"
+Converted["_Favoritar17"].Parent = Converted["_CmdMarcar"]
+
+Converted["_Limite32"].MaxTextSize = 24
+Converted["_Limite32"].Name = "Limite"
+Converted["_Limite32"].Parent = Converted["_Favoritar17"]
+
+Converted["_Executar17"].Name = "Executar"
+Converted["_Executar17"].Parent = Converted["_CmdMarcar"]
+
+Converted["_UIListLayout2"].Padding = UDim.new(0.0250000004, 0)
+Converted["_UIListLayout2"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIListLayout2"].Parent = Converted["_Movimento"]
+
+Converted["_Ajustes"].AutomaticCanvasSize = Enum.AutomaticSize.Y
+Converted["_Ajustes"].CanvasSize = UDim2.new(0, 0, 0, 0)
+Converted["_Ajustes"].ScrollBarImageColor3 = Color3.fromRGB(161.0000056028366, 167.00000524520874, 187.00000405311584)
+Converted["_Ajustes"].ScrollBarImageTransparency = 0.15000000596046448
+Converted["_Ajustes"].ScrollBarThickness = 5
+Converted["_Ajustes"].ScrollingDirection = Enum.ScrollingDirection.Y
+Converted["_Ajustes"].VerticalScrollBarInset = Enum.ScrollBarInset.Always
+Converted["_Ajustes"].Active = true
+Converted["_Ajustes"].BackgroundColor3 = Color3.fromRGB(52.000000700354576, 61.00000016391277, 83.00000265240669)
+Converted["_Ajustes"].BackgroundTransparency = 1
+Converted["_Ajustes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Ajustes"].BorderSizePixel = 0
+Converted["_Ajustes"].LayoutOrder = 2
+Converted["_Ajustes"].Position = UDim2.new(0, 0, 0.769999981, 0)
+Converted["_Ajustes"].Size = UDim2.new(1, 0, 0.230000004, 0)
+Converted["_Ajustes"].Name = "Ajustes"
+Converted["_Ajustes"].Parent = Converted["_Movimento"]
+
+Converted["_UIPadding8"].Parent = Converted["_Ajustes"]
+
+Converted["_CmdCorrer"].Font = Enum.Font.FredokaOne
+Converted["_CmdCorrer"].Text = ""
+Converted["_CmdCorrer"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdCorrer"].TextScaled = true
+Converted["_CmdCorrer"].TextSize = 14
+Converted["_CmdCorrer"].TextWrapped = true
+Converted["_CmdCorrer"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdCorrer"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdCorrer"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdCorrer"].BorderSizePixel = 0
+Converted["_CmdCorrer"].LayoutOrder = 15
+Converted["_CmdCorrer"].Position = UDim2.new(0.034397617, 0, 0.489635795, 0)
+Converted["_CmdCorrer"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdCorrer"].Name = "CmdCorrer"
+Converted["_CmdCorrer"].Parent = Converted["_Ajustes"]
+
+Converted["_UITextSizeConstraint66"].MaxTextSize = 20
+Converted["_UITextSizeConstraint66"].Parent = Converted["_CmdCorrer"]
+
+Converted["_UICorner56"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner56"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner56"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner56"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner56"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner56"].Parent = Converted["_CmdCorrer"]
+
+Converted["_UIStroke21"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke21"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke21"].Parent = Converted["_CmdCorrer"]
+
+Converted["_Titulo24"].Font = Enum.Font.FredokaOne
+Converted["_Titulo24"].Text = "Correr"
+Converted["_Titulo24"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo24"].TextScaled = true
+Converted["_Titulo24"].TextWrapped = true
+Converted["_Titulo24"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo24"].BackgroundTransparency = 1
+Converted["_Titulo24"].Position = UDim2.new(0.0500000007, 0, 0.0799999982, 0)
+Converted["_Titulo24"].Size = UDim2.new(0.540000021, 0, 0.360000014, 0)
+Converted["_Titulo24"].AutoLocalize = false
+Converted["_Titulo24"].Name = "Titulo"
+Converted["_Titulo24"].Parent = Converted["_CmdCorrer"]
+
+Converted["_UITextSizeConstraint67"].MaxTextSize = 17
+Converted["_UITextSizeConstraint67"].Parent = Converted["_Titulo24"]
+
+Converted["_Atalho18"].Font = Enum.Font.FredokaOne
+Converted["_Atalho18"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho18"].PlaceholderText = "—"
+Converted["_Atalho18"].Text = ""
+Converted["_Atalho18"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho18"].TextScaled = true
+Converted["_Atalho18"].TextWrapped = true
+Converted["_Atalho18"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho18"].BorderSizePixel = 0
+Converted["_Atalho18"].Position = UDim2.new(0.610000014, 0, 0.0520000011, 0)
+Converted["_Atalho18"].Size = UDim2.new(0.174999997, 0, 0.400000006, 0)
+Converted["_Atalho18"].ZIndex = 3
+Converted["_Atalho18"].AutoLocalize = false
+Converted["_Atalho18"].Name = "Atalho"
+Converted["_Atalho18"].Parent = Converted["_CmdCorrer"]
+
+Converted["_UITextSizeConstraint68"].MaxTextSize = 16
+Converted["_UITextSizeConstraint68"].Parent = Converted["_Atalho18"]
+
+Converted["_UICorner57"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner57"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner57"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner57"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner57"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner57"].Parent = Converted["_Atalho18"]
+
+Converted["_Favoritar18"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar18"].Text = "?"
+Converted["_Favoritar18"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar18"].TextScaled = true
+Converted["_Favoritar18"].TextWrapped = true
+Converted["_Favoritar18"].BackgroundTransparency = 1
+Converted["_Favoritar18"].BorderSizePixel = 0
+Converted["_Favoritar18"].Position = UDim2.new(0.795000017, 0, 0.0149999997, 0)
+Converted["_Favoritar18"].Size = UDim2.new(0.195999995, 0, 0.460000008, 0)
+Converted["_Favoritar18"].ZIndex = 4
+Converted["_Favoritar18"].AutoLocalize = false
+Converted["_Favoritar18"].Name = "Favoritar"
+Converted["_Favoritar18"].Parent = Converted["_CmdCorrer"]
+
+Converted["_Limite33"].MaxTextSize = 24
+Converted["_Limite33"].Name = "Limite"
+Converted["_Limite33"].Parent = Converted["_Favoritar18"]
+
+Converted["_Executar18"].Name = "Executar"
+Converted["_Executar18"].Parent = Converted["_CmdCorrer"]
+
+Converted["_CmdGirar"].Font = Enum.Font.FredokaOne
+Converted["_CmdGirar"].Text = ""
+Converted["_CmdGirar"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_CmdGirar"].TextScaled = true
+Converted["_CmdGirar"].TextSize = 14
+Converted["_CmdGirar"].TextWrapped = true
+Converted["_CmdGirar"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_CmdGirar"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_CmdGirar"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_CmdGirar"].BorderSizePixel = 0
+Converted["_CmdGirar"].LayoutOrder = 16
+Converted["_CmdGirar"].Position = UDim2.new(0.538863838, 0, 0.148967803, 0)
+Converted["_CmdGirar"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_CmdGirar"].Name = "CmdGirar"
+Converted["_CmdGirar"].Parent = Converted["_Ajustes"]
+
+Converted["_UITextSizeConstraint69"].MaxTextSize = 20
+Converted["_UITextSizeConstraint69"].Parent = Converted["_CmdGirar"]
+
+Converted["_UICorner58"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner58"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner58"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner58"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner58"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner58"].Parent = Converted["_CmdGirar"]
+
+Converted["_UIStroke22"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke22"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke22"].Parent = Converted["_CmdGirar"]
+
+Converted["_Titulo25"].Font = Enum.Font.FredokaOne
+Converted["_Titulo25"].Text = "Girar"
+Converted["_Titulo25"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo25"].TextScaled = true
+Converted["_Titulo25"].TextWrapped = true
+Converted["_Titulo25"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo25"].BackgroundTransparency = 1
+Converted["_Titulo25"].Position = UDim2.new(0.0500000007, 0, 0.0799999982, 0)
+Converted["_Titulo25"].Size = UDim2.new(0.540000021, 0, 0.360000014, 0)
+Converted["_Titulo25"].AutoLocalize = false
+Converted["_Titulo25"].Name = "Titulo"
+Converted["_Titulo25"].Parent = Converted["_CmdGirar"]
+
+Converted["_UITextSizeConstraint70"].MaxTextSize = 17
+Converted["_UITextSizeConstraint70"].Parent = Converted["_Titulo25"]
+
+Converted["_Atalho19"].Font = Enum.Font.FredokaOne
+Converted["_Atalho19"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho19"].PlaceholderText = "—"
+Converted["_Atalho19"].Text = ""
+Converted["_Atalho19"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho19"].TextScaled = true
+Converted["_Atalho19"].TextWrapped = true
+Converted["_Atalho19"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho19"].BorderSizePixel = 0
+Converted["_Atalho19"].Position = UDim2.new(0.610000014, 0, 0.0520000011, 0)
+Converted["_Atalho19"].Size = UDim2.new(0.174999997, 0, 0.400000006, 0)
+Converted["_Atalho19"].ZIndex = 3
+Converted["_Atalho19"].AutoLocalize = false
+Converted["_Atalho19"].Name = "Atalho"
+Converted["_Atalho19"].Parent = Converted["_CmdGirar"]
+
+Converted["_UITextSizeConstraint71"].MaxTextSize = 16
+Converted["_UITextSizeConstraint71"].Parent = Converted["_Atalho19"]
+
+Converted["_UICorner59"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner59"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner59"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner59"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner59"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner59"].Parent = Converted["_Atalho19"]
+
+Converted["_Favoritar19"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar19"].Text = "?"
+Converted["_Favoritar19"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar19"].TextScaled = true
+Converted["_Favoritar19"].TextWrapped = true
+Converted["_Favoritar19"].BackgroundTransparency = 1
+Converted["_Favoritar19"].BorderSizePixel = 0
+Converted["_Favoritar19"].Position = UDim2.new(0.795000017, 0, 0.0149999997, 0)
+Converted["_Favoritar19"].Size = UDim2.new(0.195999995, 0, 0.460000008, 0)
+Converted["_Favoritar19"].ZIndex = 4
+Converted["_Favoritar19"].AutoLocalize = false
+Converted["_Favoritar19"].Name = "Favoritar"
+Converted["_Favoritar19"].Parent = Converted["_CmdGirar"]
+
+Converted["_Limite34"].MaxTextSize = 24
+Converted["_Limite34"].Name = "Limite"
+Converted["_Limite34"].Parent = Converted["_Favoritar19"]
+
+Converted["_Executar19"].Name = "Executar"
+Converted["_Executar19"].Parent = Converted["_CmdGirar"]
+
+Converted["_UICorner60"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner60"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner60"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner60"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner60"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner60"].Parent = Converted["_Ajustes"]
+
+Converted["_UIGridLayout5"].CellPadding = UDim2.new(0.0219999999, 0, 0, 0)
+Converted["_UIGridLayout5"].CellSize = UDim2.new(0.486000001, 0, 0.99000001, 0)
+Converted["_UIGridLayout5"].FillDirectionMaxCells = 2
+Converted["_UIGridLayout5"].HorizontalAlignment = Enum.HorizontalAlignment.Center
 Converted["_UIGridLayout5"].SortOrder = Enum.SortOrder.LayoutOrder
-Converted["_UIGridLayout5"].Parent = Converted["_ScrollingFrame2"]
+Converted["_UIGridLayout5"].Parent = Converted["_Ajustes"]
 
-Converted["_UIPadding9"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding9"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding9"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding9"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding9"].Parent = Converted["_movi"]
+Converted["_UIPadding9"].PaddingBottom = UDim.new(0.0219999999, 0)
+Converted["_UIPadding9"].PaddingLeft = UDim.new(0.0219999999, 0)
+Converted["_UIPadding9"].PaddingRight = UDim.new(0.0219999999, 0)
+Converted["_UIPadding9"].PaddingTop = UDim.new(0.0219999999, 0)
+Converted["_UIPadding9"].Parent = Converted["_Movimento"]
 
 Converted["_menu"].ScrollBarImageColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_menu"].ScrollBarThickness = 0
@@ -2225,101 +3693,101 @@ Converted["_menu"].Size = UDim2.new(0.280000001, 0, 0.809000015, 0)
 Converted["_menu"].Name = "menu"
 Converted["_menu"].Parent = Converted["_mainFrame"]
 
-Converted["_voxupButton"].Font = Enum.Font.FredokaOne
-Converted["_voxupButton"].Text = ""
-Converted["_voxupButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_voxupButton"].TextScaled = true
-Converted["_voxupButton"].TextSize = 15
-Converted["_voxupButton"].TextWrapped = true
-Converted["_voxupButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_voxupButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_voxupButton"].BorderColor3 = Color3.fromRGB(245.00000059604645, 197.0000034570694, 255)
-Converted["_voxupButton"].BorderMode = Enum.BorderMode.Inset
-Converted["_voxupButton"].BorderSizePixel = 0
-Converted["_voxupButton"].LayoutOrder = 5
-Converted["_voxupButton"].Position = UDim2.new(0.5, 0, 0.075000003, 0)
-Converted["_voxupButton"].Size = UDim2.new(1, 0, 0.0480000004, 0)
-Converted["_voxupButton"].ZIndex = 2
-Converted["_voxupButton"].Name = "voxupButton"
-Converted["_voxupButton"].Parent = Converted["_menu"]
+Converted["_MenuJogos"].Font = Enum.Font.FredokaOne
+Converted["_MenuJogos"].Text = ""
+Converted["_MenuJogos"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_MenuJogos"].TextScaled = true
+Converted["_MenuJogos"].TextSize = 15
+Converted["_MenuJogos"].TextWrapped = true
+Converted["_MenuJogos"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_MenuJogos"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_MenuJogos"].BorderColor3 = Color3.fromRGB(245.00000059604645, 197.0000034570694, 255)
+Converted["_MenuJogos"].BorderMode = Enum.BorderMode.Inset
+Converted["_MenuJogos"].BorderSizePixel = 0
+Converted["_MenuJogos"].LayoutOrder = 5
+Converted["_MenuJogos"].Position = UDim2.new(0.5, 0, 0.075000003, 0)
+Converted["_MenuJogos"].Size = UDim2.new(1, 0, 0.0480000004, 0)
+Converted["_MenuJogos"].ZIndex = 2
+Converted["_MenuJogos"].Name = "MenuJogos"
+Converted["_MenuJogos"].Parent = Converted["_menu"]
 
-Converted["_UICorner51"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner51"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner51"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner51"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner51"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner51"].Parent = Converted["_voxupButton"]
+Converted["_UICorner61"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner61"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner61"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner61"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner61"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner61"].Parent = Converted["_MenuJogos"]
 
-Converted["_UITextSizeConstraint52"].MaxTextSize = 25
-Converted["_UITextSizeConstraint52"].Parent = Converted["_voxupButton"]
+Converted["_UITextSizeConstraint72"].MaxTextSize = 25
+Converted["_UITextSizeConstraint72"].Parent = Converted["_MenuJogos"]
 
-Converted["_TextLabel15"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel15"].Text = "Jogos"
-Converted["_TextLabel15"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel15"].TextScaled = true
-Converted["_TextLabel15"].TextSize = 14
-Converted["_TextLabel15"].TextWrapped = true
-Converted["_TextLabel15"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel15"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel15"].BackgroundTransparency = 1
-Converted["_TextLabel15"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel15"].BorderSizePixel = 0
-Converted["_TextLabel15"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel15"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel15"].Parent = Converted["_voxupButton"]
+Converted["_TextLabel"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel"].Text = "Jogos"
+Converted["_TextLabel"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel"].TextScaled = true
+Converted["_TextLabel"].TextSize = 14
+Converted["_TextLabel"].TextWrapped = true
+Converted["_TextLabel"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel"].BackgroundTransparency = 1
+Converted["_TextLabel"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel"].BorderSizePixel = 0
+Converted["_TextLabel"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel"].Parent = Converted["_MenuJogos"]
 
-Converted["_UIStroke13"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke13"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke13"].Thickness = 1.2000000476837158
-Converted["_UIStroke13"].Parent = Converted["_voxupButton"]
+Converted["_UIStroke23"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke23"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke23"].Thickness = 1.2000000476837158
+Converted["_UIStroke23"].Parent = Converted["_MenuJogos"]
 
-Converted["_stalkerButton"].Font = Enum.Font.FredokaOne
-Converted["_stalkerButton"].Text = ""
-Converted["_stalkerButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_stalkerButton"].TextScaled = true
-Converted["_stalkerButton"].TextSize = 15
-Converted["_stalkerButton"].TextWrapped = true
-Converted["_stalkerButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_stalkerButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_stalkerButton"].BorderColor3 = Color3.fromRGB(245.00000059604645, 197.0000034570694, 255)
-Converted["_stalkerButton"].BorderMode = Enum.BorderMode.Inset
-Converted["_stalkerButton"].BorderSizePixel = 0
-Converted["_stalkerButton"].LayoutOrder = 2
-Converted["_stalkerButton"].Position = UDim2.new(0.500761747, 0, 0.0791007057, 0)
-Converted["_stalkerButton"].Size = UDim2.new(1, 0, 0.0480000004, 0)
-Converted["_stalkerButton"].ZIndex = 2
-Converted["_stalkerButton"].Name = "stalkerButton"
-Converted["_stalkerButton"].Parent = Converted["_menu"]
+Converted["_MenuJogadores"].Font = Enum.Font.FredokaOne
+Converted["_MenuJogadores"].Text = ""
+Converted["_MenuJogadores"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_MenuJogadores"].TextScaled = true
+Converted["_MenuJogadores"].TextSize = 15
+Converted["_MenuJogadores"].TextWrapped = true
+Converted["_MenuJogadores"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_MenuJogadores"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_MenuJogadores"].BorderColor3 = Color3.fromRGB(245.00000059604645, 197.0000034570694, 255)
+Converted["_MenuJogadores"].BorderMode = Enum.BorderMode.Inset
+Converted["_MenuJogadores"].BorderSizePixel = 0
+Converted["_MenuJogadores"].LayoutOrder = 2
+Converted["_MenuJogadores"].Position = UDim2.new(0.500761747, 0, 0.0791007057, 0)
+Converted["_MenuJogadores"].Size = UDim2.new(1, 0, 0.0480000004, 0)
+Converted["_MenuJogadores"].ZIndex = 2
+Converted["_MenuJogadores"].Name = "MenuJogadores"
+Converted["_MenuJogadores"].Parent = Converted["_menu"]
 
-Converted["_UICorner52"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner52"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner52"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner52"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner52"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner52"].Parent = Converted["_stalkerButton"]
+Converted["_UICorner62"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner62"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner62"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner62"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner62"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner62"].Parent = Converted["_MenuJogadores"]
 
-Converted["_UITextSizeConstraint53"].MaxTextSize = 25
-Converted["_UITextSizeConstraint53"].Parent = Converted["_stalkerButton"]
+Converted["_UITextSizeConstraint73"].MaxTextSize = 25
+Converted["_UITextSizeConstraint73"].Parent = Converted["_MenuJogadores"]
 
-Converted["_TextLabel16"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel16"].Text = "stalker"
-Converted["_TextLabel16"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel16"].TextScaled = true
-Converted["_TextLabel16"].TextSize = 14
-Converted["_TextLabel16"].TextWrapped = true
-Converted["_TextLabel16"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel16"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel16"].BackgroundTransparency = 1
-Converted["_TextLabel16"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel16"].BorderSizePixel = 0
-Converted["_TextLabel16"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel16"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel16"].Parent = Converted["_stalkerButton"]
+Converted["_TextLabel1"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel1"].Text = "Jogadores"
+Converted["_TextLabel1"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel1"].TextScaled = true
+Converted["_TextLabel1"].TextSize = 14
+Converted["_TextLabel1"].TextWrapped = true
+Converted["_TextLabel1"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel1"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel1"].BackgroundTransparency = 1
+Converted["_TextLabel1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel1"].BorderSizePixel = 0
+Converted["_TextLabel1"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel1"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel1"].Parent = Converted["_MenuJogadores"]
 
-Converted["_UIStroke14"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke14"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke14"].Thickness = 1.2000000476837158
-Converted["_UIStroke14"].Parent = Converted["_stalkerButton"]
+Converted["_UIStroke24"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke24"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke24"].Thickness = 1.2000000476837158
+Converted["_UIStroke24"].Parent = Converted["_MenuJogadores"]
 
 Converted["_animaButton"].Font = Enum.Font.FredokaOne
 Converted["_animaButton"].Text = ""
@@ -2335,88 +3803,88 @@ Converted["_animaButton"].BorderSizePixel = 0
 Converted["_animaButton"].LayoutOrder = 4
 Converted["_animaButton"].Position = UDim2.new(0.500761747, 0, 0.114256524, 0)
 Converted["_animaButton"].Size = UDim2.new(1, 0, 0.0480000004, 0)
+Converted["_animaButton"].Visible = false
 Converted["_animaButton"].ZIndex = 2
 Converted["_animaButton"].Name = "animaButton"
 Converted["_animaButton"].Parent = Converted["_menu"]
 
-Converted["_UICorner53"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner53"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner53"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner53"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner53"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner53"].Parent = Converted["_animaButton"]
+Converted["_UICorner63"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner63"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner63"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner63"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner63"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner63"].Parent = Converted["_animaButton"]
 
-Converted["_UITextSizeConstraint54"].MaxTextSize = 25
-Converted["_UITextSizeConstraint54"].Parent = Converted["_animaButton"]
+Converted["_UITextSizeConstraint74"].MaxTextSize = 25
+Converted["_UITextSizeConstraint74"].Parent = Converted["_animaButton"]
 
-Converted["_TextLabel17"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel17"].Text = "animações "
-Converted["_TextLabel17"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel17"].TextScaled = true
-Converted["_TextLabel17"].TextSize = 14
-Converted["_TextLabel17"].TextWrapped = true
-Converted["_TextLabel17"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel17"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel17"].BackgroundTransparency = 1
-Converted["_TextLabel17"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel17"].BorderSizePixel = 0
-Converted["_TextLabel17"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel17"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel17"].Parent = Converted["_animaButton"]
+Converted["_TextLabel2"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel2"].Text = "animações "
+Converted["_TextLabel2"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel2"].TextScaled = true
+Converted["_TextLabel2"].TextSize = 14
+Converted["_TextLabel2"].TextWrapped = true
+Converted["_TextLabel2"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel2"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel2"].BackgroundTransparency = 1
+Converted["_TextLabel2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel2"].BorderSizePixel = 0
+Converted["_TextLabel2"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel2"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel2"].Parent = Converted["_animaButton"]
 
-Converted["_UIStroke15"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke15"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke15"].Thickness = 1.2000000476837158
-Converted["_UIStroke15"].Parent = Converted["_animaButton"]
+Converted["_UIStroke25"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke25"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke25"].Thickness = 1.2000000476837158
+Converted["_UIStroke25"].Parent = Converted["_animaButton"]
 
-Converted["_MoviButton"].Font = Enum.Font.FredokaOne
-Converted["_MoviButton"].Text = ""
-Converted["_MoviButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_MoviButton"].TextScaled = true
-Converted["_MoviButton"].TextSize = 15
-Converted["_MoviButton"].TextWrapped = true
-Converted["_MoviButton"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_MoviButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_MoviButton"].BorderColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_MoviButton"].BorderMode = Enum.BorderMode.Inset
-Converted["_MoviButton"].BorderSizePixel = 0
-Converted["_MoviButton"].LayoutOrder = 2
-Converted["_MoviButton"].Position = UDim2.new(0.500761747, 0, 0.149412319, 0)
-Converted["_MoviButton"].Size = UDim2.new(1, 0, 0.0480000004, 0)
-Converted["_MoviButton"].Visible = false
-Converted["_MoviButton"].ZIndex = 2
-Converted["_MoviButton"].Name = "MoviButton"
-Converted["_MoviButton"].Parent = Converted["_menu"]
+Converted["_MenuMovimento"].Font = Enum.Font.FredokaOne
+Converted["_MenuMovimento"].Text = ""
+Converted["_MenuMovimento"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_MenuMovimento"].TextScaled = true
+Converted["_MenuMovimento"].TextSize = 15
+Converted["_MenuMovimento"].TextWrapped = true
+Converted["_MenuMovimento"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_MenuMovimento"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_MenuMovimento"].BorderColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_MenuMovimento"].BorderMode = Enum.BorderMode.Inset
+Converted["_MenuMovimento"].BorderSizePixel = 0
+Converted["_MenuMovimento"].LayoutOrder = 2
+Converted["_MenuMovimento"].Position = UDim2.new(0.500761747, 0, 0.149412319, 0)
+Converted["_MenuMovimento"].Size = UDim2.new(1, 0, 0.0480000004, 0)
+Converted["_MenuMovimento"].ZIndex = 2
+Converted["_MenuMovimento"].Name = "MenuMovimento"
+Converted["_MenuMovimento"].Parent = Converted["_menu"]
 
-Converted["_UICorner54"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner54"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner54"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner54"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner54"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner54"].Parent = Converted["_MoviButton"]
+Converted["_UICorner64"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner64"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner64"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner64"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner64"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner64"].Parent = Converted["_MenuMovimento"]
 
-Converted["_UITextSizeConstraint55"].MaxTextSize = 25
-Converted["_UITextSizeConstraint55"].Parent = Converted["_MoviButton"]
+Converted["_UITextSizeConstraint75"].MaxTextSize = 25
+Converted["_UITextSizeConstraint75"].Parent = Converted["_MenuMovimento"]
 
-Converted["_TextLabel18"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel18"].Text = "movimento"
-Converted["_TextLabel18"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel18"].TextScaled = true
-Converted["_TextLabel18"].TextSize = 14
-Converted["_TextLabel18"].TextWrapped = true
-Converted["_TextLabel18"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel18"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel18"].BackgroundTransparency = 1
-Converted["_TextLabel18"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel18"].BorderSizePixel = 0
-Converted["_TextLabel18"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel18"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel18"].Parent = Converted["_MoviButton"]
+Converted["_TextLabel3"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel3"].Text = "Movimento"
+Converted["_TextLabel3"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel3"].TextScaled = true
+Converted["_TextLabel3"].TextSize = 14
+Converted["_TextLabel3"].TextWrapped = true
+Converted["_TextLabel3"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel3"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel3"].BackgroundTransparency = 1
+Converted["_TextLabel3"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel3"].BorderSizePixel = 0
+Converted["_TextLabel3"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel3"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel3"].Parent = Converted["_MenuMovimento"]
 
-Converted["_UIStroke16"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke16"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke16"].Thickness = 1.2000000476837158
-Converted["_UIStroke16"].Parent = Converted["_MoviButton"]
+Converted["_UIStroke26"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke26"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke26"].Thickness = 1.2000000476837158
+Converted["_UIStroke26"].Parent = Converted["_MenuMovimento"]
 
 Converted["_ConfigButton"].Font = Enum.Font.FredokaOne
 Converted["_ConfigButton"].Text = ""
@@ -2436,35 +3904,35 @@ Converted["_ConfigButton"].ZIndex = 2
 Converted["_ConfigButton"].Name = "ConfigButton"
 Converted["_ConfigButton"].Parent = Converted["_menu"]
 
-Converted["_UICorner55"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner55"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner55"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner55"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner55"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner55"].Parent = Converted["_ConfigButton"]
+Converted["_UICorner65"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner65"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner65"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner65"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner65"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner65"].Parent = Converted["_ConfigButton"]
 
-Converted["_UITextSizeConstraint56"].MaxTextSize = 25
-Converted["_UITextSizeConstraint56"].Parent = Converted["_ConfigButton"]
+Converted["_UITextSizeConstraint76"].MaxTextSize = 25
+Converted["_UITextSizeConstraint76"].Parent = Converted["_ConfigButton"]
 
-Converted["_TextLabel19"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel19"].Text = "CONFIG"
-Converted["_TextLabel19"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel19"].TextScaled = true
-Converted["_TextLabel19"].TextSize = 14
-Converted["_TextLabel19"].TextWrapped = true
-Converted["_TextLabel19"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel19"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel19"].BackgroundTransparency = 1
-Converted["_TextLabel19"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel19"].BorderSizePixel = 0
-Converted["_TextLabel19"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel19"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel19"].Parent = Converted["_ConfigButton"]
+Converted["_TextLabel4"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel4"].Text = "CONFIG"
+Converted["_TextLabel4"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel4"].TextScaled = true
+Converted["_TextLabel4"].TextSize = 14
+Converted["_TextLabel4"].TextWrapped = true
+Converted["_TextLabel4"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel4"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel4"].BackgroundTransparency = 1
+Converted["_TextLabel4"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel4"].BorderSizePixel = 0
+Converted["_TextLabel4"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel4"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel4"].Parent = Converted["_ConfigButton"]
 
-Converted["_UIStroke17"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke17"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke17"].Thickness = 1.2000000476837158
-Converted["_UIStroke17"].Parent = Converted["_ConfigButton"]
+Converted["_UIStroke27"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke27"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke27"].Thickness = 1.2000000476837158
+Converted["_UIStroke27"].Parent = Converted["_ConfigButton"]
 
 Converted["_ChatButton"].Font = Enum.Font.FredokaOne
 Converted["_ChatButton"].Text = ""
@@ -2484,35 +3952,35 @@ Converted["_ChatButton"].ZIndex = 2
 Converted["_ChatButton"].Name = "ChatButton"
 Converted["_ChatButton"].Parent = Converted["_menu"]
 
-Converted["_UICorner56"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner56"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner56"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner56"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner56"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner56"].Parent = Converted["_ChatButton"]
+Converted["_UICorner66"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner66"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner66"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner66"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner66"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner66"].Parent = Converted["_ChatButton"]
 
-Converted["_UITextSizeConstraint57"].MaxTextSize = 25
-Converted["_UITextSizeConstraint57"].Parent = Converted["_ChatButton"]
+Converted["_UITextSizeConstraint77"].MaxTextSize = 25
+Converted["_UITextSizeConstraint77"].Parent = Converted["_ChatButton"]
 
-Converted["_TextLabel20"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel20"].Text = "Chat"
-Converted["_TextLabel20"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel20"].TextScaled = true
-Converted["_TextLabel20"].TextSize = 14
-Converted["_TextLabel20"].TextWrapped = true
-Converted["_TextLabel20"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel20"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel20"].BackgroundTransparency = 1
-Converted["_TextLabel20"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel20"].BorderSizePixel = 0
-Converted["_TextLabel20"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel20"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel20"].Parent = Converted["_ChatButton"]
+Converted["_TextLabel5"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel5"].Text = "Chat"
+Converted["_TextLabel5"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel5"].TextScaled = true
+Converted["_TextLabel5"].TextSize = 14
+Converted["_TextLabel5"].TextWrapped = true
+Converted["_TextLabel5"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel5"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel5"].BackgroundTransparency = 1
+Converted["_TextLabel5"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel5"].BorderSizePixel = 0
+Converted["_TextLabel5"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel5"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel5"].Parent = Converted["_ChatButton"]
 
-Converted["_UIStroke18"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke18"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke18"].Thickness = 1.2000000476837158
-Converted["_UIStroke18"].Parent = Converted["_ChatButton"]
+Converted["_UIStroke28"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke28"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke28"].Thickness = 1.2000000476837158
+Converted["_UIStroke28"].Parent = Converted["_ChatButton"]
 
 Converted["_UIPadding10"].PaddingBottom = UDim.new(0, 10)
 Converted["_UIPadding10"].PaddingLeft = UDim.new(0, 10)
@@ -2524,12 +3992,12 @@ Converted["_UIListLayout3"].Padding = UDim.new(0.00999999978, 0)
 Converted["_UIListLayout3"].SortOrder = Enum.SortOrder.LayoutOrder
 Converted["_UIListLayout3"].Parent = Converted["_menu"]
 
-Converted["_UICorner57"].BottomLeftRadius = UDim.new(0.0500000007, 0)
-Converted["_UICorner57"].BottomRightRadius = UDim.new(0.0500000007, 0)
-Converted["_UICorner57"].CornerRadius = UDim.new(0.0500000007, 0)
-Converted["_UICorner57"].TopLeftRadius = UDim.new(0.0500000007, 0)
-Converted["_UICorner57"].TopRightRadius = UDim.new(0.0500000007, 0)
-Converted["_UICorner57"].Parent = Converted["_menu"]
+Converted["_UICorner67"].BottomLeftRadius = UDim.new(0.0500000007, 0)
+Converted["_UICorner67"].BottomRightRadius = UDim.new(0.0500000007, 0)
+Converted["_UICorner67"].CornerRadius = UDim.new(0.0500000007, 0)
+Converted["_UICorner67"].TopLeftRadius = UDim.new(0.0500000007, 0)
+Converted["_UICorner67"].TopRightRadius = UDim.new(0.0500000007, 0)
+Converted["_UICorner67"].Parent = Converted["_menu"]
 
 Converted["_feedbackButton"].Font = Enum.Font.FredokaOne
 Converted["_feedbackButton"].Text = ""
@@ -2549,35 +4017,35 @@ Converted["_feedbackButton"].ZIndex = 2
 Converted["_feedbackButton"].Name = "feedbackButton"
 Converted["_feedbackButton"].Parent = Converted["_menu"]
 
-Converted["_UICorner58"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner58"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner58"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner58"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner58"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner58"].Parent = Converted["_feedbackButton"]
+Converted["_UICorner68"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner68"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner68"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner68"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner68"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner68"].Parent = Converted["_feedbackButton"]
 
-Converted["_UITextSizeConstraint58"].MaxTextSize = 25
-Converted["_UITextSizeConstraint58"].Parent = Converted["_feedbackButton"]
+Converted["_UITextSizeConstraint78"].MaxTextSize = 25
+Converted["_UITextSizeConstraint78"].Parent = Converted["_feedbackButton"]
 
-Converted["_TextLabel21"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel21"].Text = "feedback"
-Converted["_TextLabel21"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel21"].TextScaled = true
-Converted["_TextLabel21"].TextSize = 14
-Converted["_TextLabel21"].TextWrapped = true
-Converted["_TextLabel21"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel21"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel21"].BackgroundTransparency = 1
-Converted["_TextLabel21"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel21"].BorderSizePixel = 0
-Converted["_TextLabel21"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel21"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel21"].Parent = Converted["_feedbackButton"]
+Converted["_TextLabel6"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel6"].Text = "feedback"
+Converted["_TextLabel6"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel6"].TextScaled = true
+Converted["_TextLabel6"].TextSize = 14
+Converted["_TextLabel6"].TextWrapped = true
+Converted["_TextLabel6"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel6"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel6"].BackgroundTransparency = 1
+Converted["_TextLabel6"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel6"].BorderSizePixel = 0
+Converted["_TextLabel6"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel6"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel6"].Parent = Converted["_feedbackButton"]
 
-Converted["_UIStroke19"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke19"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke19"].Thickness = 1.2000000476837158
-Converted["_UIStroke19"].Parent = Converted["_feedbackButton"]
+Converted["_UIStroke29"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke29"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke29"].Thickness = 1.2000000476837158
+Converted["_UIStroke29"].Parent = Converted["_feedbackButton"]
 
 Converted["_temasButton"].Font = Enum.Font.FredokaOne
 Converted["_temasButton"].Text = ""
@@ -2597,35 +4065,35 @@ Converted["_temasButton"].ZIndex = 2
 Converted["_temasButton"].Name = "temasButton"
 Converted["_temasButton"].Parent = Converted["_menu"]
 
-Converted["_UICorner59"].BottomLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner59"].BottomRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner59"].CornerRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner59"].TopLeftRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner59"].TopRightRadius = UDim.new(0.300000012, 0)
-Converted["_UICorner59"].Parent = Converted["_temasButton"]
+Converted["_UICorner69"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner69"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner69"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner69"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner69"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner69"].Parent = Converted["_temasButton"]
 
-Converted["_UITextSizeConstraint59"].MaxTextSize = 25
-Converted["_UITextSizeConstraint59"].Parent = Converted["_temasButton"]
+Converted["_UITextSizeConstraint79"].MaxTextSize = 25
+Converted["_UITextSizeConstraint79"].Parent = Converted["_temasButton"]
 
-Converted["_TextLabel22"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel22"].Text = "Tema"
-Converted["_TextLabel22"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel22"].TextScaled = true
-Converted["_TextLabel22"].TextSize = 14
-Converted["_TextLabel22"].TextWrapped = true
-Converted["_TextLabel22"].AnchorPoint = Vector2.new(0.5, 0.5)
-Converted["_TextLabel22"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel22"].BackgroundTransparency = 1
-Converted["_TextLabel22"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel22"].BorderSizePixel = 0
-Converted["_TextLabel22"].Position = UDim2.new(0.5, 0, 0.5, 0)
-Converted["_TextLabel22"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
-Converted["_TextLabel22"].Parent = Converted["_temasButton"]
+Converted["_TextLabel7"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel7"].Text = "Tema"
+Converted["_TextLabel7"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel7"].TextScaled = true
+Converted["_TextLabel7"].TextSize = 14
+Converted["_TextLabel7"].TextWrapped = true
+Converted["_TextLabel7"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel7"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel7"].BackgroundTransparency = 1
+Converted["_TextLabel7"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel7"].BorderSizePixel = 0
+Converted["_TextLabel7"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel7"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel7"].Parent = Converted["_temasButton"]
 
-Converted["_UIStroke20"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke20"].Color = Color3.fromRGB(255, 255, 255)
-Converted["_UIStroke20"].Thickness = 1.2000000476837158
-Converted["_UIStroke20"].Parent = Converted["_temasButton"]
+Converted["_UIStroke30"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke30"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke30"].Thickness = 1.2000000476837158
+Converted["_UIStroke30"].Parent = Converted["_temasButton"]
 
 Converted["_UIGradient"].Color = ColorSequence.new{
 	ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 255, 255)),
@@ -2634,6 +4102,54 @@ Converted["_UIGradient"].Color = ColorSequence.new{
 }
 Converted["_UIGradient"].Rotation = 90
 Converted["_UIGradient"].Parent = Converted["_menu"]
+
+Converted["_danceButton"].Font = Enum.Font.FredokaOne
+Converted["_danceButton"].Text = ""
+Converted["_danceButton"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_danceButton"].TextScaled = true
+Converted["_danceButton"].TextSize = 15
+Converted["_danceButton"].TextWrapped = true
+Converted["_danceButton"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_danceButton"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_danceButton"].BorderColor3 = Color3.fromRGB(245.00000059604645, 197.0000034570694, 255)
+Converted["_danceButton"].BorderMode = Enum.BorderMode.Inset
+Converted["_danceButton"].BorderSizePixel = 0
+Converted["_danceButton"].LayoutOrder = 8
+Converted["_danceButton"].Position = UDim2.new(0.5, 0, 0.075000003, 0)
+Converted["_danceButton"].Size = UDim2.new(1, 0, 0.0480000004, 0)
+Converted["_danceButton"].ZIndex = 2
+Converted["_danceButton"].Name = "danceButton"
+Converted["_danceButton"].Parent = Converted["_menu"]
+
+Converted["_UICorner70"].BottomLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner70"].BottomRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner70"].CornerRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner70"].TopLeftRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner70"].TopRightRadius = UDim.new(0.300000012, 0)
+Converted["_UICorner70"].Parent = Converted["_danceButton"]
+
+Converted["_UITextSizeConstraint80"].MaxTextSize = 25
+Converted["_UITextSizeConstraint80"].Parent = Converted["_danceButton"]
+
+Converted["_TextLabel8"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel8"].Text = "Dance"
+Converted["_TextLabel8"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel8"].TextScaled = true
+Converted["_TextLabel8"].TextSize = 14
+Converted["_TextLabel8"].TextWrapped = true
+Converted["_TextLabel8"].AnchorPoint = Vector2.new(0.5, 0.5)
+Converted["_TextLabel8"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel8"].BackgroundTransparency = 1
+Converted["_TextLabel8"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel8"].BorderSizePixel = 0
+Converted["_TextLabel8"].Position = UDim2.new(0.5, 0, 0.5, 0)
+Converted["_TextLabel8"].Size = UDim2.new(0.699999988, 0, 0.699999988, 0)
+Converted["_TextLabel8"].Parent = Converted["_danceButton"]
+
+Converted["_UIStroke31"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke31"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke31"].Thickness = 1.2000000476837158
+Converted["_UIStroke31"].Parent = Converted["_danceButton"]
 
 Converted["_feedbackFrame"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_feedbackFrame"].BackgroundTransparency = 0.800000011920929
@@ -2649,37 +4165,41 @@ Converted["_UIAspectRatioConstraint2"].AspectRatio = 1.1325212717056274
 Converted["_UIAspectRatioConstraint2"].AspectType = Enum.AspectType.ScaleWithParentSize
 Converted["_UIAspectRatioConstraint2"].Parent = Converted["_feedbackFrame"]
 
-Converted["_TextLabel23"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel23"].Text = "Deixe seu feedback aqui sobre o que está achando do painel ou escreva sugestões de comandos para melhorar."
-Converted["_TextLabel23"].TextColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel23"].TextScaled = true
-Converted["_TextLabel23"].TextSize = 14
-Converted["_TextLabel23"].TextWrapped = true
-Converted["_TextLabel23"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel23"].BackgroundTransparency = 1
-Converted["_TextLabel23"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel23"].BorderSizePixel = 0
-Converted["_TextLabel23"].LayoutOrder = 2
-Converted["_TextLabel23"].Position = UDim2.new(0.025478173, 0, 0.106597036, 0)
-Converted["_TextLabel23"].Size = UDim2.new(0, 426, 0, 38)
-Converted["_TextLabel23"].Parent = Converted["_feedbackFrame"]
+Converted["_TextLabel9"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel9"].Text = "Deixe seu feedback aqui sobre o que está achando do painel ou escreva sugestões de comandos para melhorar."
+Converted["_TextLabel9"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel9"].TextScaled = true
+Converted["_TextLabel9"].TextSize = 14
+Converted["_TextLabel9"].TextWrapped = true
+Converted["_TextLabel9"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel9"].BackgroundTransparency = 1
+Converted["_TextLabel9"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel9"].BorderSizePixel = 0
+Converted["_TextLabel9"].LayoutOrder = 2
+Converted["_TextLabel9"].Size = UDim2.new(1, 0, 0.153999999, 0)
+Converted["_TextLabel9"].Parent = Converted["_feedbackFrame"]
 
-Converted["_UIStroke21"].Parent = Converted["_TextLabel23"]
+Converted["_UIStroke32"].Parent = Converted["_TextLabel9"]
 
-Converted["_TextLabel24"].Font = Enum.Font.FredokaOne
-Converted["_TextLabel24"].Text = "feedback"
-Converted["_TextLabel24"].TextColor3 = Color3.fromRGB(255, 0, 4.000000236555934)
-Converted["_TextLabel24"].TextScaled = true
-Converted["_TextLabel24"].TextSize = 14
-Converted["_TextLabel24"].TextWrapped = true
-Converted["_TextLabel24"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-Converted["_TextLabel24"].BackgroundTransparency = 1
-Converted["_TextLabel24"].BorderColor3 = Color3.fromRGB(0, 0, 0)
-Converted["_TextLabel24"].BorderSizePixel = 0
-Converted["_TextLabel24"].LayoutOrder = 1
-Converted["_TextLabel24"].Position = UDim2.new(0.266830713, 0, 0, 0)
-Converted["_TextLabel24"].Size = UDim2.new(0, 200, 0, 37)
-Converted["_TextLabel24"].Parent = Converted["_feedbackFrame"]
+Converted["_UITextSizeConstraint81"].MaxTextSize = 16
+Converted["_UITextSizeConstraint81"].Parent = Converted["_TextLabel9"]
+
+Converted["_TextLabel10"].Font = Enum.Font.FredokaOne
+Converted["_TextLabel10"].Text = "feedback"
+Converted["_TextLabel10"].TextColor3 = Color3.fromRGB(255, 0, 4.000000236555934)
+Converted["_TextLabel10"].TextScaled = true
+Converted["_TextLabel10"].TextSize = 14
+Converted["_TextLabel10"].TextWrapped = true
+Converted["_TextLabel10"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_TextLabel10"].BackgroundTransparency = 1
+Converted["_TextLabel10"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_TextLabel10"].BorderSizePixel = 0
+Converted["_TextLabel10"].LayoutOrder = 1
+Converted["_TextLabel10"].Size = UDim2.new(1, 0, 0.115000002, 0)
+Converted["_TextLabel10"].Parent = Converted["_feedbackFrame"]
+
+Converted["_UITextSizeConstraint82"].MaxTextSize = 35
+Converted["_UITextSizeConstraint82"].Parent = Converted["_TextLabel10"]
 
 Converted["_escrita1"].Font = Enum.Font.SourceSans
 Converted["_escrita1"].PlaceholderColor3 = Color3.fromRGB(255, 255, 255)
@@ -2696,53 +4216,64 @@ Converted["_escrita1"].BackgroundTransparency = 0.699999988079071
 Converted["_escrita1"].BorderColor3 = Color3.fromRGB(255, 255, 255)
 Converted["_escrita1"].BorderSizePixel = 0
 Converted["_escrita1"].LayoutOrder = 3
-Converted["_escrita1"].Position = UDim2.new(0, 0, 0.225799039, 0)
-Converted["_escrita1"].Size = UDim2.new(1, 0, 0.672366798, 0)
+Converted["_escrita1"].Size = UDim2.new(1, 0, 0.541999996, 0)
 Converted["_escrita1"].Name = "escrita"
 Converted["_escrita1"].Parent = Converted["_feedbackFrame"]
 
-Converted["_UIPadding11"].PaddingLeft = UDim.new(0, 5)
-Converted["_UIPadding11"].PaddingTop = UDim.new(0, 5)
+Converted["_UIPadding11"].PaddingBottom = UDim.new(0.0359999985, 0)
+Converted["_UIPadding11"].PaddingLeft = UDim.new(0.0199999996, 0)
+Converted["_UIPadding11"].PaddingRight = UDim.new(0.0199999996, 0)
+Converted["_UIPadding11"].PaddingTop = UDim.new(0.0359999985, 0)
 Converted["_UIPadding11"].Parent = Converted["_escrita1"]
 
-Converted["_UITextSizeConstraint60"].MaxTextSize = 14
-Converted["_UITextSizeConstraint60"].Parent = Converted["_escrita1"]
+Converted["_UITextSizeConstraint83"].MaxTextSize = 16
+Converted["_UITextSizeConstraint83"].Parent = Converted["_escrita1"]
 
-Converted["_UICorner60"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner60"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner60"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner60"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner60"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner60"].Parent = Converted["_escrita1"]
+Converted["_UICorner71"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner71"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner71"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner71"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner71"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner71"].Parent = Converted["_escrita1"]
 
-Converted["_UIStroke22"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-Converted["_UIStroke22"].Color = Color3.fromRGB(184.00000423192978, 184.00000423192978, 184.00000423192978)
-Converted["_UIStroke22"].Parent = Converted["_escrita1"]
+Converted["_UIStroke33"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke33"].Color = Color3.fromRGB(184.00000423192978, 184.00000423192978, 184.00000423192978)
+Converted["_UIStroke33"].Parent = Converted["_escrita1"]
 
-Converted["_UIStroke23"].Parent = Converted["_escrita1"]
+Converted["_UIStroke34"].Parent = Converted["_escrita1"]
 
 Converted["_EnviarFeed"].Font = Enum.Font.FredokaOne
 Converted["_EnviarFeed"].Text = "Enviar"
 Converted["_EnviarFeed"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_EnviarFeed"].TextScaled = true
 Converted["_EnviarFeed"].TextSize = 14
+Converted["_EnviarFeed"].TextWrapped = true
 Converted["_EnviarFeed"].BackgroundColor3 = Color3.fromRGB(0, 170.0000050663948, 0)
 Converted["_EnviarFeed"].BorderColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_EnviarFeed"].BorderSizePixel = 0
 Converted["_EnviarFeed"].LayoutOrder = 4
-Converted["_EnviarFeed"].Position = UDim2.new(0.318434149, 0, 0.906575263, 0)
-Converted["_EnviarFeed"].Size = UDim2.new(0, 163, 0, 38)
+Converted["_EnviarFeed"].Size = UDim2.new(0.540000021, 0, 0.119999997, 0)
 Converted["_EnviarFeed"].Name = "EnviarFeed"
 Converted["_EnviarFeed"].Parent = Converted["_feedbackFrame"]
 
-Converted["_UICorner61"].Parent = Converted["_EnviarFeed"]
+Converted["_UICorner72"].Parent = Converted["_EnviarFeed"]
 
-Converted["_UIPadding12"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding12"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding12"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding12"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding12"].Parent = Converted["_feedbackFrame"]
+Converted["_UITextSizeConstraint84"].MaxTextSize = 18
+Converted["_UITextSizeConstraint84"].Parent = Converted["_EnviarFeed"]
 
-Converted["_UIListLayout4"].Padding = UDim.new(0, 5)
+Converted["_UIPadding12"].PaddingBottom = UDim.new(0.119999997, 0)
+Converted["_UIPadding12"].PaddingLeft = UDim.new(0.0599999987, 0)
+Converted["_UIPadding12"].PaddingRight = UDim.new(0.0599999987, 0)
+Converted["_UIPadding12"].PaddingTop = UDim.new(0.119999997, 0)
+Converted["_UIPadding12"].Parent = Converted["_EnviarFeed"]
+
+Converted["_UIPadding13"].PaddingBottom = UDim.new(0.0329999998, 0)
+Converted["_UIPadding13"].PaddingLeft = UDim.new(0.0320000015, 0)
+Converted["_UIPadding13"].PaddingRight = UDim.new(0.0320000015, 0)
+Converted["_UIPadding13"].PaddingTop = UDim.new(0.0329999998, 0)
+Converted["_UIPadding13"].Parent = Converted["_feedbackFrame"]
+
+Converted["_UIListLayout4"].Padding = UDim.new(0.0219999999, 0)
 Converted["_UIListLayout4"].HorizontalAlignment = Enum.HorizontalAlignment.Center
 Converted["_UIListLayout4"].SortOrder = Enum.SortOrder.LayoutOrder
 Converted["_UIListLayout4"].Parent = Converted["_feedbackFrame"]
@@ -2755,12 +4286,12 @@ Converted["_UIGradient1"].Color = ColorSequence.new{
 Converted["_UIGradient1"].Rotation = 90
 Converted["_UIGradient1"].Parent = Converted["_feedbackFrame"]
 
-Converted["_UICorner62"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner62"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner62"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner62"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner62"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner62"].Parent = Converted["_feedbackFrame"]
+Converted["_UICorner73"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner73"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner73"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner73"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner73"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner73"].Parent = Converted["_feedbackFrame"]
 
 Converted["_Temas"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
 Converted["_Temas"].BackgroundTransparency = 0.800000011920929
@@ -2772,12 +4303,12 @@ Converted["_Temas"].Visible = false
 Converted["_Temas"].Name = "Temas"
 Converted["_Temas"].Parent = Converted["_mainFrame"]
 
-Converted["_UICorner63"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner63"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner63"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner63"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner63"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner63"].Parent = Converted["_Temas"]
+Converted["_UICorner74"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner74"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner74"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner74"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner74"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner74"].Parent = Converted["_Temas"]
 
 Converted["_framestema"].BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 Converted["_framestema"].BorderColor3 = Color3.fromRGB(0, 0, 0)
@@ -2786,22 +4317,498 @@ Converted["_framestema"].Size = UDim2.new(1, 0, 1, 0)
 Converted["_framestema"].Name = "framestema"
 Converted["_framestema"].Parent = Converted["_Temas"]
 
-Converted["_UICorner64"].BottomLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner64"].BottomRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner64"].CornerRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner64"].TopLeftRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner64"].TopRightRadius = UDim.new(0.0199999996, 0)
-Converted["_UICorner64"].Parent = Converted["_framestema"]
+Converted["_UICorner75"].BottomLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner75"].BottomRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner75"].CornerRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner75"].TopLeftRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner75"].TopRightRadius = UDim.new(0.0199999996, 0)
+Converted["_UICorner75"].Parent = Converted["_framestema"]
 
 Converted["_UIAspectRatioConstraint3"].AspectRatio = 1.1325212717056274
 Converted["_UIAspectRatioConstraint3"].AspectType = Enum.AspectType.ScaleWithParentSize
 Converted["_UIAspectRatioConstraint3"].Parent = Converted["_Temas"]
 
-Converted["_UIPadding13"].PaddingBottom = UDim.new(0, 10)
-Converted["_UIPadding13"].PaddingLeft = UDim.new(0, 10)
-Converted["_UIPadding13"].PaddingRight = UDim.new(0, 10)
-Converted["_UIPadding13"].PaddingTop = UDim.new(0, 10)
-Converted["_UIPadding13"].Parent = Converted["_Temas"]
+Converted["_UIPadding14"].PaddingBottom = UDim.new(0.0270000007, 0)
+Converted["_UIPadding14"].PaddingLeft = UDim.new(0.0250000004, 0)
+Converted["_UIPadding14"].PaddingRight = UDim.new(0.0250000004, 0)
+Converted["_UIPadding14"].PaddingTop = UDim.new(0.0270000007, 0)
+Converted["_UIPadding14"].Parent = Converted["_Temas"]
+
+Converted["_AbrirSecao"].Name = "AbrirSecao"
+Converted["_AbrirSecao"].Parent = Converted["_mainFrame"]
+
+Converted["_Dance"].BackgroundColor3 = Color3.fromRGB(170.0000050663948, 170.0000050663948, 170.0000050663948)
+Converted["_Dance"].BackgroundTransparency = 0.800000011920929
+Converted["_Dance"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Dance"].BorderSizePixel = 0
+Converted["_Dance"].Position = UDim2.new(0.31099999, 0, 0.167999998, 0)
+Converted["_Dance"].Size = UDim2.new(0.675999999, 0, 0.809000015, 0)
+Converted["_Dance"].ZIndex = 10
+Converted["_Dance"].Name = "Dance"
+Converted["_Dance"].Parent = Converted["_mainFrame"]
+
+Converted["_UICorner76"].BottomLeftRadius = UDim.new(0, 9)
+Converted["_UICorner76"].BottomRightRadius = UDim.new(0, 9)
+Converted["_UICorner76"].CornerRadius = UDim.new(0, 9)
+Converted["_UICorner76"].TopLeftRadius = UDim.new(0, 9)
+Converted["_UICorner76"].TopRightRadius = UDim.new(0, 9)
+Converted["_UICorner76"].Parent = Converted["_Dance"]
+
+Converted["_ScrollingFrame1"].AutomaticCanvasSize = Enum.AutomaticSize.Y
+Converted["_ScrollingFrame1"].CanvasSize = UDim2.new(0, 0, 0, 0)
+Converted["_ScrollingFrame1"].ScrollBarImageColor3 = Color3.fromRGB(161.0000056028366, 167.00000524520874, 187.00000405311584)
+Converted["_ScrollingFrame1"].ScrollBarImageTransparency = 0.15000000596046448
+Converted["_ScrollingFrame1"].ScrollBarThickness = 5
+Converted["_ScrollingFrame1"].ScrollingDirection = Enum.ScrollingDirection.Y
+Converted["_ScrollingFrame1"].VerticalScrollBarInset = Enum.ScrollBarInset.Always
+Converted["_ScrollingFrame1"].Active = true
+Converted["_ScrollingFrame1"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_ScrollingFrame1"].BackgroundTransparency = 1
+Converted["_ScrollingFrame1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_ScrollingFrame1"].BorderSizePixel = 0
+Converted["_ScrollingFrame1"].LayoutOrder = 2
+Converted["_ScrollingFrame1"].Size = UDim2.new(1, 0, 0.887000024, 0)
+Converted["_ScrollingFrame1"].ZIndex = 10
+Converted["_ScrollingFrame1"].Parent = Converted["_Dance"]
+
+Converted["_UIPadding15"].Parent = Converted["_ScrollingFrame1"]
+
+Converted["_UIGridLayout6"].CellPadding = UDim2.new(0.0219999999, 0, 0.0244644862, 0)
+Converted["_UIGridLayout6"].CellSize = UDim2.new(0.486000001, 0, 0.160766631, 0)
+Converted["_UIGridLayout6"].FillDirectionMaxCells = 2
+Converted["_UIGridLayout6"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIGridLayout6"].Parent = Converted["_ScrollingFrame1"]
+
+Converted["_Snowman"].Font = Enum.Font.FredokaOne
+Converted["_Snowman"].Text = ""
+Converted["_Snowman"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Snowman"].TextScaled = true
+Converted["_Snowman"].TextSize = 14
+Converted["_Snowman"].TextWrapped = true
+Converted["_Snowman"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Snowman"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_Snowman"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Snowman"].BorderSizePixel = 0
+Converted["_Snowman"].LayoutOrder = 1
+Converted["_Snowman"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_Snowman"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_Snowman"].Name = "Snowman"
+Converted["_Snowman"].Parent = Converted["_ScrollingFrame1"]
+
+Converted["_UITextSizeConstraint85"].MaxTextSize = 20
+Converted["_UITextSizeConstraint85"].Parent = Converted["_Snowman"]
+
+Converted["_UICorner77"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner77"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner77"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner77"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner77"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner77"].Parent = Converted["_Snowman"]
+
+Converted["_Titulo26"].Font = Enum.Font.FredokaOne
+Converted["_Titulo26"].Text = "Snowman"
+Converted["_Titulo26"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo26"].TextScaled = true
+Converted["_Titulo26"].TextSize = 14
+Converted["_Titulo26"].TextWrapped = true
+Converted["_Titulo26"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo26"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo26"].BackgroundTransparency = 1
+Converted["_Titulo26"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo26"].BorderSizePixel = 0
+Converted["_Titulo26"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo26"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo26"].AutoLocalize = false
+Converted["_Titulo26"].Name = "Titulo"
+Converted["_Titulo26"].Parent = Converted["_Snowman"]
+
+Converted["_UITextSizeConstraint86"].MaxTextSize = 17
+Converted["_UITextSizeConstraint86"].Parent = Converted["_Titulo26"]
+
+Converted["_Atalho20"].Font = Enum.Font.FredokaOne
+Converted["_Atalho20"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho20"].PlaceholderText = "—"
+Converted["_Atalho20"].Text = ""
+Converted["_Atalho20"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho20"].TextScaled = true
+Converted["_Atalho20"].TextSize = 15
+Converted["_Atalho20"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho20"].TextWrapped = true
+Converted["_Atalho20"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho20"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho20"].BorderSizePixel = 0
+Converted["_Atalho20"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho20"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho20"].ZIndex = 3
+Converted["_Atalho20"].AutoLocalize = false
+Converted["_Atalho20"].Name = "Atalho"
+Converted["_Atalho20"].Parent = Converted["_Snowman"]
+
+Converted["_UICorner78"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner78"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner78"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner78"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner78"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner78"].Parent = Converted["_Atalho20"]
+
+Converted["_UITextSizeConstraint87"].MaxTextSize = 16
+Converted["_UITextSizeConstraint87"].Parent = Converted["_Atalho20"]
+
+Converted["_UIStroke35"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke35"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke35"].Parent = Converted["_Snowman"]
+
+Converted["_Favoritar20"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar20"].Text = "?"
+Converted["_Favoritar20"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar20"].TextScaled = true
+Converted["_Favoritar20"].TextWrapped = true
+Converted["_Favoritar20"].BackgroundTransparency = 1
+Converted["_Favoritar20"].BorderSizePixel = 0
+Converted["_Favoritar20"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar20"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar20"].ZIndex = 4
+Converted["_Favoritar20"].AutoLocalize = false
+Converted["_Favoritar20"].Name = "Favoritar"
+Converted["_Favoritar20"].Parent = Converted["_Snowman"]
+
+Converted["_Limite35"].MaxTextSize = 24
+Converted["_Limite35"].Name = "Limite"
+Converted["_Limite35"].Parent = Converted["_Favoritar20"]
+
+Converted["_Executar20"].Name = "Executar"
+Converted["_Executar20"].Parent = Converted["_Snowman"]
+
+Converted["_Joryde"].Font = Enum.Font.FredokaOne
+Converted["_Joryde"].Text = ""
+Converted["_Joryde"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Joryde"].TextScaled = true
+Converted["_Joryde"].TextSize = 14
+Converted["_Joryde"].TextWrapped = true
+Converted["_Joryde"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Joryde"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_Joryde"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Joryde"].BorderSizePixel = 0
+Converted["_Joryde"].LayoutOrder = 2
+Converted["_Joryde"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_Joryde"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_Joryde"].Name = "Joryde"
+Converted["_Joryde"].Parent = Converted["_ScrollingFrame1"]
+
+Converted["_UITextSizeConstraint88"].MaxTextSize = 20
+Converted["_UITextSizeConstraint88"].Parent = Converted["_Joryde"]
+
+Converted["_UICorner79"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner79"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner79"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner79"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner79"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner79"].Parent = Converted["_Joryde"]
+
+Converted["_Titulo27"].Font = Enum.Font.FredokaOne
+Converted["_Titulo27"].Text = "Joryde"
+Converted["_Titulo27"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo27"].TextScaled = true
+Converted["_Titulo27"].TextSize = 14
+Converted["_Titulo27"].TextWrapped = true
+Converted["_Titulo27"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo27"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo27"].BackgroundTransparency = 1
+Converted["_Titulo27"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo27"].BorderSizePixel = 0
+Converted["_Titulo27"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo27"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo27"].AutoLocalize = false
+Converted["_Titulo27"].Name = "Titulo"
+Converted["_Titulo27"].Parent = Converted["_Joryde"]
+
+Converted["_UITextSizeConstraint89"].MaxTextSize = 17
+Converted["_UITextSizeConstraint89"].Parent = Converted["_Titulo27"]
+
+Converted["_Atalho21"].Font = Enum.Font.FredokaOne
+Converted["_Atalho21"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho21"].PlaceholderText = "—"
+Converted["_Atalho21"].Text = ""
+Converted["_Atalho21"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho21"].TextScaled = true
+Converted["_Atalho21"].TextSize = 15
+Converted["_Atalho21"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho21"].TextWrapped = true
+Converted["_Atalho21"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho21"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho21"].BorderSizePixel = 0
+Converted["_Atalho21"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho21"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho21"].ZIndex = 3
+Converted["_Atalho21"].AutoLocalize = false
+Converted["_Atalho21"].Name = "Atalho"
+Converted["_Atalho21"].Parent = Converted["_Joryde"]
+
+Converted["_UICorner80"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner80"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner80"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner80"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner80"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner80"].Parent = Converted["_Atalho21"]
+
+Converted["_UITextSizeConstraint90"].MaxTextSize = 16
+Converted["_UITextSizeConstraint90"].Parent = Converted["_Atalho21"]
+
+Converted["_UIStroke36"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke36"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke36"].Parent = Converted["_Joryde"]
+
+Converted["_Favoritar21"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar21"].Text = "?"
+Converted["_Favoritar21"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar21"].TextScaled = true
+Converted["_Favoritar21"].TextWrapped = true
+Converted["_Favoritar21"].BackgroundTransparency = 1
+Converted["_Favoritar21"].BorderSizePixel = 0
+Converted["_Favoritar21"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar21"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar21"].ZIndex = 4
+Converted["_Favoritar21"].AutoLocalize = false
+Converted["_Favoritar21"].Name = "Favoritar"
+Converted["_Favoritar21"].Parent = Converted["_Joryde"]
+
+Converted["_Limite36"].MaxTextSize = 24
+Converted["_Limite36"].Name = "Limite"
+Converted["_Limite36"].Parent = Converted["_Favoritar21"]
+
+Converted["_Executar21"].Name = "Executar"
+Converted["_Executar21"].Parent = Converted["_Joryde"]
+
+Converted["_Disco Dance"].Font = Enum.Font.FredokaOne
+Converted["_Disco Dance"].Text = ""
+Converted["_Disco Dance"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Disco Dance"].TextScaled = true
+Converted["_Disco Dance"].TextSize = 14
+Converted["_Disco Dance"].TextWrapped = true
+Converted["_Disco Dance"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Disco Dance"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_Disco Dance"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Disco Dance"].BorderSizePixel = 0
+Converted["_Disco Dance"].LayoutOrder = 3
+Converted["_Disco Dance"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_Disco Dance"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_Disco Dance"].Name = "Disco Dance"
+Converted["_Disco Dance"].Parent = Converted["_ScrollingFrame1"]
+
+Converted["_UITextSizeConstraint91"].MaxTextSize = 20
+Converted["_UITextSizeConstraint91"].Parent = Converted["_Disco Dance"]
+
+Converted["_UICorner81"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner81"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner81"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner81"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner81"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner81"].Parent = Converted["_Disco Dance"]
+
+Converted["_Titulo28"].Font = Enum.Font.FredokaOne
+Converted["_Titulo28"].Text = "Disco Dance"
+Converted["_Titulo28"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo28"].TextScaled = true
+Converted["_Titulo28"].TextSize = 14
+Converted["_Titulo28"].TextWrapped = true
+Converted["_Titulo28"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo28"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo28"].BackgroundTransparency = 1
+Converted["_Titulo28"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo28"].BorderSizePixel = 0
+Converted["_Titulo28"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo28"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo28"].AutoLocalize = false
+Converted["_Titulo28"].Name = "Titulo"
+Converted["_Titulo28"].Parent = Converted["_Disco Dance"]
+
+Converted["_UITextSizeConstraint92"].MaxTextSize = 17
+Converted["_UITextSizeConstraint92"].Parent = Converted["_Titulo28"]
+
+Converted["_Atalho22"].Font = Enum.Font.FredokaOne
+Converted["_Atalho22"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho22"].PlaceholderText = "—"
+Converted["_Atalho22"].Text = ""
+Converted["_Atalho22"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho22"].TextScaled = true
+Converted["_Atalho22"].TextSize = 15
+Converted["_Atalho22"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho22"].TextWrapped = true
+Converted["_Atalho22"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho22"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho22"].BorderSizePixel = 0
+Converted["_Atalho22"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho22"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho22"].ZIndex = 3
+Converted["_Atalho22"].AutoLocalize = false
+Converted["_Atalho22"].Name = "Atalho"
+Converted["_Atalho22"].Parent = Converted["_Disco Dance"]
+
+Converted["_UICorner82"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner82"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner82"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner82"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner82"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner82"].Parent = Converted["_Atalho22"]
+
+Converted["_UITextSizeConstraint93"].MaxTextSize = 16
+Converted["_UITextSizeConstraint93"].Parent = Converted["_Atalho22"]
+
+Converted["_UIStroke37"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke37"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke37"].Parent = Converted["_Disco Dance"]
+
+Converted["_Favoritar22"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar22"].Text = "?"
+Converted["_Favoritar22"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar22"].TextScaled = true
+Converted["_Favoritar22"].TextWrapped = true
+Converted["_Favoritar22"].BackgroundTransparency = 1
+Converted["_Favoritar22"].BorderSizePixel = 0
+Converted["_Favoritar22"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar22"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar22"].ZIndex = 4
+Converted["_Favoritar22"].AutoLocalize = false
+Converted["_Favoritar22"].Name = "Favoritar"
+Converted["_Favoritar22"].Parent = Converted["_Disco Dance"]
+
+Converted["_Limite37"].MaxTextSize = 24
+Converted["_Limite37"].Name = "Limite"
+Converted["_Limite37"].Parent = Converted["_Favoritar22"]
+
+Converted["_Executar22"].Name = "Executar"
+Converted["_Executar22"].Parent = Converted["_Disco Dance"]
+
+Converted["_Some Dance"].Font = Enum.Font.FredokaOne
+Converted["_Some Dance"].Text = ""
+Converted["_Some Dance"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Some Dance"].TextScaled = true
+Converted["_Some Dance"].TextSize = 14
+Converted["_Some Dance"].TextWrapped = true
+Converted["_Some Dance"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Some Dance"].BackgroundColor3 = Color3.fromRGB(12.000000234693289, 12.000000234693289, 14.000000115484)
+Converted["_Some Dance"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Some Dance"].BorderSizePixel = 0
+Converted["_Some Dance"].LayoutOrder = 4
+Converted["_Some Dance"].Position = UDim2.new(0.58415103, 0, 0.118925571, 0)
+Converted["_Some Dance"].Size = UDim2.new(0.435777903, 0, 0.30375433, 0)
+Converted["_Some Dance"].Name = "Some Dance"
+Converted["_Some Dance"].Parent = Converted["_ScrollingFrame1"]
+
+Converted["_UITextSizeConstraint94"].MaxTextSize = 20
+Converted["_UITextSizeConstraint94"].Parent = Converted["_Some Dance"]
+
+Converted["_UICorner83"].BottomLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner83"].BottomRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner83"].CornerRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner83"].TopLeftRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner83"].TopRightRadius = UDim.new(0.170000002, 0)
+Converted["_UICorner83"].Parent = Converted["_Some Dance"]
+
+Converted["_Titulo29"].Font = Enum.Font.FredokaOne
+Converted["_Titulo29"].Text = "Some Dance"
+Converted["_Titulo29"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo29"].TextScaled = true
+Converted["_Titulo29"].TextSize = 14
+Converted["_Titulo29"].TextWrapped = true
+Converted["_Titulo29"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo29"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo29"].BackgroundTransparency = 1
+Converted["_Titulo29"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo29"].BorderSizePixel = 0
+Converted["_Titulo29"].Position = UDim2.new(0.0500000007, 0, 0.170000002, 0)
+Converted["_Titulo29"].Size = UDim2.new(0.540000021, 0, 0.660000026, 0)
+Converted["_Titulo29"].AutoLocalize = false
+Converted["_Titulo29"].Name = "Titulo"
+Converted["_Titulo29"].Parent = Converted["_Some Dance"]
+
+Converted["_UITextSizeConstraint95"].MaxTextSize = 17
+Converted["_UITextSizeConstraint95"].Parent = Converted["_Titulo29"]
+
+Converted["_Atalho23"].Font = Enum.Font.FredokaOne
+Converted["_Atalho23"].PlaceholderColor3 = Color3.fromRGB(186.0000041127205, 187.00000405311584, 195.0000035762787)
+Converted["_Atalho23"].PlaceholderText = "—"
+Converted["_Atalho23"].Text = ""
+Converted["_Atalho23"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Atalho23"].TextScaled = true
+Converted["_Atalho23"].TextSize = 15
+Converted["_Atalho23"].TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Atalho23"].TextWrapped = true
+Converted["_Atalho23"].BackgroundColor3 = Color3.fromRGB(43.00000123679638, 43.00000123679638, 49.00000087916851)
+Converted["_Atalho23"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Atalho23"].BorderSizePixel = 0
+Converted["_Atalho23"].Position = UDim2.new(0.610000014, 0, 0.170000002, 0)
+Converted["_Atalho23"].Size = UDim2.new(0.174999997, 0, 0.660000026, 0)
+Converted["_Atalho23"].ZIndex = 3
+Converted["_Atalho23"].AutoLocalize = false
+Converted["_Atalho23"].Name = "Atalho"
+Converted["_Atalho23"].Parent = Converted["_Some Dance"]
+
+Converted["_UICorner84"].BottomLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner84"].BottomRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner84"].CornerRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner84"].TopLeftRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner84"].TopRightRadius = UDim.new(0.219999999, 0)
+Converted["_UICorner84"].Parent = Converted["_Atalho23"]
+
+Converted["_UITextSizeConstraint96"].MaxTextSize = 16
+Converted["_UITextSizeConstraint96"].Parent = Converted["_Atalho23"]
+
+Converted["_UIStroke38"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke38"].Color = Color3.fromRGB(86.00000247359276, 86.00000247359276, 93.00000205636024)
+Converted["_UIStroke38"].Parent = Converted["_Some Dance"]
+
+Converted["_Favoritar23"].Font = Enum.Font.SourceSansBold
+Converted["_Favoritar23"].Text = "?"
+Converted["_Favoritar23"].TextColor3 = Color3.fromRGB(184.00000423192978, 185.00000417232513, 196.00000351667404)
+Converted["_Favoritar23"].TextScaled = true
+Converted["_Favoritar23"].TextWrapped = true
+Converted["_Favoritar23"].BackgroundTransparency = 1
+Converted["_Favoritar23"].BorderSizePixel = 0
+Converted["_Favoritar23"].Position = UDim2.new(0.795000017, 0, 0.0700000003, 0)
+Converted["_Favoritar23"].Size = UDim2.new(0.195999995, 0, 0.860000014, 0)
+Converted["_Favoritar23"].ZIndex = 4
+Converted["_Favoritar23"].AutoLocalize = false
+Converted["_Favoritar23"].Name = "Favoritar"
+Converted["_Favoritar23"].Parent = Converted["_Some Dance"]
+
+Converted["_Limite38"].MaxTextSize = 24
+Converted["_Limite38"].Name = "Limite"
+Converted["_Limite38"].Parent = Converted["_Favoritar23"]
+
+Converted["_Executar23"].Name = "Executar"
+Converted["_Executar23"].Parent = Converted["_Some Dance"]
+
+Converted["_Titulo30"].Font = Enum.Font.FredokaOne
+Converted["_Titulo30"].Text = "Dance"
+Converted["_Titulo30"].TextColor3 = Color3.fromRGB(245.00000059604645, 245.00000059604645, 248.0000004172325)
+Converted["_Titulo30"].TextScaled = true
+Converted["_Titulo30"].TextSize = 14
+Converted["_Titulo30"].TextWrapped = true
+Converted["_Titulo30"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Titulo30"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Titulo30"].BackgroundTransparency = 1
+Converted["_Titulo30"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Titulo30"].BorderSizePixel = 0
+Converted["_Titulo30"].LayoutOrder = 1
+Converted["_Titulo30"].Size = UDim2.new(1, 0, 0.0900000036, 0)
+Converted["_Titulo30"].ZIndex = 11
+Converted["_Titulo30"].Name = "Titulo"
+Converted["_Titulo30"].Parent = Converted["_Dance"]
+
+Converted["_UITextSizeConstraint97"].MaxTextSize = 21
+Converted["_UITextSizeConstraint97"].Parent = Converted["_Titulo30"]
+
+Converted["_UIPadding16"].PaddingBottom = UDim.new(0.0219999999, 0)
+Converted["_UIPadding16"].PaddingLeft = UDim.new(0.0219999999, 0)
+Converted["_UIPadding16"].PaddingRight = UDim.new(0.0219999999, 0)
+Converted["_UIPadding16"].PaddingTop = UDim.new(0.0219999999, 0)
+Converted["_UIPadding16"].Parent = Converted["_Dance"]
+
+Converted["_UIListLayout5"].Padding = UDim.new(0.0219999999, 0)
+Converted["_UIListLayout5"].HorizontalAlignment = Enum.HorizontalAlignment.Center
+Converted["_UIListLayout5"].SortOrder = Enum.SortOrder.LayoutOrder
+Converted["_UIListLayout5"].Parent = Converted["_Dance"]
 
 -- Fake Module Scripts:
 
@@ -2810,9 +4817,9 @@ local fake_module_scripts = {}
 
 -- Fake Local Scripts:
 
-local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.MenuButtons
+local function QNBH_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.NavegarMenu
     local script = Instance.new("LocalScript")
-    script.Name = "MenuButtons"
+    script.Name = "NavegarMenu"
     script.Parent = Converted["_mainFrame"]
     local req = require
     local require = function(obj)
@@ -2823,50 +4830,51 @@ local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
         return req(obj)
     end
 
-	
+
 	local mainFrame = script.Parent
 	local menu = mainFrame:WaitForChild("menu")
-	
+
 	-- BOTÕES E FRAMES
 	local menus = {
 		ConfigButton = "configUS",
-		MoviButton = "movi",
+		MenuMovimento = "Movimento",
 		animaButton = "animações",
-		stalkerButton = "stalker",
-		voxupButton = "voxUp",
+		MenuJogadores = "Jogadores",
+		MenuJogos = "Jogos",
 		ChatButton = "ChatFrame",
 		feedbackButton = "feedbackFrame",
-		temasButton = "Temas"
+		temasButton = "Temas",
+		danceButton = "Dance"
 	}
-	
+
 	-- ESCONDER TODOS OS FRAMES
 	local function esconderTudo()
 		for _, frameName in pairs(menus) do
 			local frame = mainFrame:FindFirstChild(frameName)
-	
+
 			if frame then
 				frame.Visible = false
 			end
 		end
 	end
-	
+
 	-- ABRIR FRAME SELECIONADO
 	local function abrirMenu(frameName)
 		local frame = mainFrame:FindFirstChild(frameName)
-	
+
 		if not frame then
 			warn("HPX: Frame não encontrado: " .. frameName)
 			return
 		end
-	
+
 		esconderTudo()
 		frame.Visible = true
 	end
-	
+
 	-- CONECTAR OS BOTÕES
 	for buttonName, frameName in pairs(menus) do
 		local button = menu:FindFirstChild(buttonName)
-	
+
 		if button and button:IsA("GuiButton") then
 			button.Activated:Connect(function()
 				abrirMenu(frameName)
@@ -2875,14 +4883,16 @@ local function OBFCNTC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			warn("HPX: Botão não encontrado: " .. buttonName)
 		end
 	end
-	
+
+	mainFrame.AbrirSecao.Event:Connect(abrirMenu)
+
 	-- MENU INICIAL
 	abrirMenu("configUS")
-	
+
 end
-local function HCWTB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.FotoConfig
+local function DRPBE_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.FotoPerfil
     local script = Instance.new("LocalScript")
-    script.Name = "FotoConfig"
+    script.Name = "FotoPerfil"
     script.Parent = Converted["_mainFrame"]
     local req = require
     local require = function(obj)
@@ -2894,34 +4904,34 @@ local function HCWTB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
     end
 
 	local Players = game:GetService("Players")
-	
+
 	local player = Players.LocalPlayer
-	
+
 	local mainFrame = script.Parent
 	local configUS = mainFrame:WaitForChild("configUS")
 	local imageLabel = configUS:WaitForChild("ImageLabel")
-	
+
 	-- espera player carregar
 	repeat task.wait() until player.UserId ~= 0
-	
+
 	local userId = player.UserId
-	
+
 	local thumbnailType = Enum.ThumbnailType.HeadShot
 	local thumbnailSize = Enum.ThumbnailSize.Size420x420
-	
+
 	local content, isReady = Players:GetUserThumbnailAsync(userId, thumbnailType, thumbnailSize)
-	
+
 	while not isReady do
 		task.wait(0.5)
 		content, isReady = Players:GetUserThumbnailAsync(userId, thumbnailType, thumbnailSize)
 	end
-	
+
 	imageLabel.Image = content
-	
+
 end
-local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.H
+local function WIQEUF_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.AlternarPainel
     local script = Instance.new("LocalScript")
-    script.Name = "H"
+    script.Name = "AlternarPainel"
     script.Parent = Converted["_mainFrame"]
     local req = require
     local require = function(obj)
@@ -2934,9 +4944,9 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 
 	local UserInputService = game:GetService("UserInputService")
 	local SoundService = game:GetService("SoundService")
-	
+
 	local mainFrame = script.Parent
-	
+
 	local previousCleanup = mainFrame:FindFirstChild("HPXHCleanup")
 	if previousCleanup and previousCleanup:IsA("BindableEvent") then
 		previousCleanup:Fire()
@@ -2951,62 +4961,62 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local screenGui = mainFrame:FindFirstAncestorWhichIsA("ScreenGui")
 	local mobileGui
 	local releaseMobileInput
-	
+
 	-- =========================
-	-- 🔊 SONS DOS BOTÕES
+	-- ?? SONS DOS BOTÕES
 	-- =========================
-	
+
 	local hoverSound = Instance.new("Sound")
 	hoverSound.Name = "HPXButtonHover"
 	hoverSound.SoundId = "rbxassetid://6895079853"
 	hoverSound.Volume =0.3
 	hoverSound.Parent = SoundService
-	
+
 	local clickSound = Instance.new("Sound")
 	clickSound.Name = "HPXButtonClick"
 	clickSound.SoundId = "rbxassetid://124993589864467"
 	clickSound.Volume = 0.3
 	clickSound.Parent = SoundService
-	
-	
+
+
 	local configuredButtons = setmetatable({}, { __mode = "k" })
 	local function configurarBotao(obj)
-	
+
 		if obj:IsA("TextButton") or obj:IsA("ImageButton") then
 			if configuredButtons[obj] then return end
 			configuredButtons[obj] = true
-	
-			-- 🖱️ Passou o mouse
+
+			-- ??? Passou o mouse
 			connect(obj.MouseEnter, function()
 				hoverSound:Stop()
 				hoverSound:Play()
 			end)
-	
-			-- 🖱️ Clicou
+
+			-- ??? Clicou
 			connect(obj.Activated, function()
 				clickSound:Stop()
 				clickSound:Play()
 			end)
-	
+
 		end
 	end
-	
-	
+
+
 	-- Configura os botões que já existem
 	for _, obj in ipairs(mainFrame:GetDescendants()) do
 		configurarBotao(obj)
 	end
-	
+
 	-- Configura botões criados depois
 	connect(mainFrame.DescendantAdded, function(obj)
 		configurarBotao(obj)
 	end)
-	
-	
+
+
 	-- =========================
-	-- 🔻 MINIMIZAR COM H
+	-- ?? MINIMIZAR COM H
 	-- =========================
-	
+
 	local function alternarPainel()
 		if screenGui and not screenGui.Enabled then
 			screenGui.Enabled = true
@@ -3015,62 +5025,62 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			mainFrame.Visible = not mainFrame.Visible
 		end
 	end
-	
+
 	connect(UserInputService.InputBegan, function(input, gameProcessed)
-	
+
 		if gameProcessed or UserInputService:GetFocusedTextBox() then
 			return
 		end
-	
+
 		if input.KeyCode == Enum.KeyCode.H then
-	
+
 			alternarPainel()
 		end
 	end)
-	
-	
+
+
 	-- =========================
-	-- 🖱️ MOVER PAINEL
+	-- ??? MOVER PAINEL
 	-- =========================
-	
+
 	local movendo = false
 	local inicioMouse
 	local inicioFrame
-	
+
 	connect(mainFrame.InputBegan, function(input)
-	
+
 		if input.UserInputType == Enum.UserInputType.MouseButton1 then
-	
+
 			movendo = true
-	
+
 			inicioMouse = input.Position
 			inicioFrame = mainFrame.Position
 		end
 	end)
-	
+
 	connect(mainFrame.InputEnded, function(input)
-	
+
 		if input.UserInputType == Enum.UserInputType.MouseButton1 then
 			movendo = false
 		end
 	end)
-	
+
 	connect(UserInputService.InputChanged, function(input)
-	
+
 		if movendo and input.UserInputType == Enum.UserInputType.MouseMovement then
-	
+
 			local delta = input.Position - inicioMouse
-	
+
 			mainFrame.Position = UDim2.new(
 				inicioFrame.X.Scale,
 				inicioFrame.X.Offset + delta.X,
-	
+
 				inicioFrame.Y.Scale,
 				inicioFrame.Y.Offset + delta.Y
 			)
 		end
 	end)
-	
+
 	-- Atalho mobile fora do mainFrame: continua acessivel com o painel fechado.
 	if screenGui and screenGui.Parent then
 		mobileGui = Instance.new("ScreenGui")
@@ -3083,7 +5093,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		mobileGui.SafeAreaCompatibility = Enum.SafeAreaCompatibility.None
 		mobileGui.ClipToDeviceSafeArea = true
 		mobileGui.Parent = screenGui.Parent
-	
+
 		local bounds = Instance.new("Frame")
 		bounds.Name = "LimitesDaTela"
 		bounds.BackgroundTransparency = 1
@@ -3092,7 +5102,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		bounds.Size = UDim2.fromScale(1, 1)
 		bounds.Active = false
 		bounds.Parent = mobileGui
-	
+
 		local shortcut = Instance.new("TextButton")
 		shortcut.Name = "AbrirFecharHPX"
 		shortcut.AnchorPoint = Vector2.new(0, 0)
@@ -3133,7 +5143,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		cat.ScaleType = Enum.ScaleType.Fit
 		cat.Active = false
 		cat.Parent = shortcut
-	
+
 		local pointer
 		local pointerConnection
 		-- Keep the release state until Activated fires, regardless of event order.
@@ -3164,18 +5174,38 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			y = math.clamp(y, marginY, remainingY - marginY)
 			shortcut.Position = UDim2.fromScale(x / width, y / height)
 		end
+		local desktopSize = mainFrame.Size
+		local function fitPanel()
+			local size = screenGui.AbsoluteSize
+			if size.X <= 0 or size.Y <= 0 then return end
+			if not mobileGui.Enabled then
+				mainFrame.Size = desktopSize
+				return
+			end
+			-- Área útil do aparelho após notch, barra superior e limites de segurança.
+			local portrait = size.Y > size.X
+			local aspect = mainFrame.UIAspectRatioConstraint.AspectRatio
+			local width = math.min(size.X * (portrait and .80 or .61), size.Y * .70 * aspect, 650)
+			mainFrame.Size = UDim2.fromScale(width / size.X, width / (aspect * size.Y))
+		end
+		local movedShortcut = false
 		local function fitShortcut()
 			local width, height = bounds.AbsoluteSize.X, bounds.AbsoluteSize.Y
 			if width <= 0 or height <= 0 then return end
 			-- Alvo de toque legivel, limitado ate em uma janela muito pequena.
 			buttonPixels = math.min(math.clamp(math.min(width, height) * 0.12, 44, 60), width, height)
 			shortcut.Size = UDim2.fromScale(buttonPixels / width, buttonPixels / height)
-			clampShortcut(shortcut.Position.X.Scale * width, shortcut.Position.Y.Scale * height)
+			if not movedShortcut then
+				clampShortcut(.025 * width, (height > width and .16 or .45) * height)
+			else
+				clampShortcut(shortcut.Position.X.Scale * width, shortcut.Position.Y.Scale * height)
+			end
 		end
 		local function updateMobileVisibility()
 			-- Touch-first tambem permite testar no emulador mobile do Studio.
 			mobileGui.Enabled = UserInputService.TouchEnabled
 				and (not UserInputService.KeyboardEnabled or UserInputService.PreferredInput == Enum.PreferredInput.Touch)
+			fitPanel()
 			if not mobileGui.Enabled then finishPointer(nil, true) end
 			fitShortcut()
 		end
@@ -3212,7 +5242,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			local gesture = gestures[pointer]
 			local delta = pointerPosition(input) - gesture.start
 			if delta.Magnitude >= math.max(12, buttonPixels * 0.25) then gesture.dragged = true end
-			if gesture.dragged then clampShortcut(gesture.buttonStart.X + delta.X, gesture.buttonStart.Y + delta.Y) end
+			if gesture.dragged then movedShortcut = true clampShortcut(gesture.buttonStart.X + delta.X, gesture.buttonStart.Y + delta.Y) end
 		end)
 		connect(UserInputService.InputEnded, function(input)
 			if not pointer then return end
@@ -3231,6 +5261,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			pcall(function() clickSound:Stop(); clickSound:Play() end)
 		end)
 		connect(UserInputService.WindowFocusReleased, function() finishPointer(nil, true) end)
+		connect(screenGui:GetPropertyChangedSignal("AbsoluteSize"), fitPanel)
 		connect(bounds:GetPropertyChangedSignal("AbsoluteSize"), function()
 			fitShortcut()
 			if pointer then
@@ -3248,13 +5279,13 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		updateShortcutState()
 		task.defer(fitShortcut)
 	end
-	
+
 	-- Soltar fora do painel nao deve deixar o arrasto do mouse preso.
 	connect(UserInputService.InputEnded, function(input)
 		if input.UserInputType == Enum.UserInputType.MouseButton1 then movendo = false end
 	end)
 	connect(UserInputService.WindowFocusReleased, function() movendo = false end)
-	
+
 	local cleaned = false
 	local function cleanup()
 		if cleaned then return end
@@ -3271,11 +5302,11 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	cleanupEvent.Parent = mainFrame
 	connect(cleanupEvent.Event, cleanup)
 	connect(mainFrame.Destroying, cleanup)
-	
+
 end
-local function TEBSXCL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.configUS.LocalScript
+local function VOFSNTV_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.configUS.NomeJogador
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "NomeJogador"
     script.Parent = Converted["_configUS"]
     local req = require
     local require = function(obj)
@@ -3287,14 +5318,14 @@ local function TEBSXCL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
     end
 
 	local player = game.Players.LocalPlayer
-	
+
 	local usernameLabel = script.Parent:WaitForChild("username")
-	
+
 	usernameLabel.Text = player.DisplayName .. " ( " .. player.Name .. " )"
 end
-local function RLWG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.configUS.pingLabel.LocalScript
+local function VMGJEF_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.configUS.pingLabel.MedirPing
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "MedirPing"
     script.Parent = Converted["_pingLabel"]
     local req = require
     local require = function(obj)
@@ -3306,26 +5337,40 @@ local function RLWG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
     end
 
 	local Stats = game:GetService("Stats")
-	
+
 	local pingLabel = script.Parent
-	
+	local configFrame = pingLabel:FindFirstAncestor("configUS")
+	local function configVisible()
+		local node = configFrame
+		while node do
+			if node:IsA("GuiObject") and not node.Visible then return false end
+			if node:IsA("LayerCollector") and not node.Enabled then return false end
+			node = node.Parent
+		end
+		return true
+	end
+
 	pingLabel.BackgroundTransparency = 1
 	pingLabel.TextStrokeTransparency = 1
 	pingLabel.Visible = true
-	
-	while true do
+
+	while pingLabel.Parent do
+		if not configVisible() then
+			task.wait(2)
+			continue
+		end
 		local ping = 0
-	
+
 		local success, result = pcall(function()
 			return Stats.Network.ServerStatsItem["Data Ping"]:GetValue()
 		end)
-	
+
 		if success and result then
 			ping = math.floor(result)
 		end
-	
+
 		pingLabel.Text = "PING: " .. ping .. " ms"
-	
+
 		if ping <= 60 then
 			pingLabel.TextColor3 = Color3.fromRGB(0, 255, 0)
 		elseif ping <= 120 then
@@ -3333,13 +5378,13 @@ local function RLWG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		else
 			pingLabel.TextColor3 = Color3.fromRGB(255, 0, 0)
 		end
-	
+
 		task.wait(1)
 	end
 end
-local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.configUS.fpsLabel.LocalScript
+local function YODQBM_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.configUS.fpsLabel.MedirFPS
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "MedirFPS"
     script.Parent = Converted["_fpsLabel"]
     local req = require
     local require = function(obj)
@@ -3351,44 +5396,55 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
     end
 
 	local RunService = game:GetService("RunService")
-	
+
 	local fpsLabel = script.Parent
-	
+	local configFrame = fpsLabel:FindFirstAncestor("configUS")
+	local function configVisible()
+		local node = configFrame
+		while node do
+			if node:IsA("GuiObject") and not node.Visible then return false end
+			if node:IsA("LayerCollector") and not node.Enabled then return false end
+			node = node.Parent
+		end
+		return true
+	end
+
 	fpsLabel.BackgroundTransparency = 1
 	fpsLabel.TextStrokeTransparency = 1
-	
+
 	local fps = 0
 	local frames = 0
 	local lastTime = tick()
-	
+
 	RunService.RenderStepped:Connect(function()
+		if not configVisible() then return end
 		frames += 1
-	
+
 		if tick() - lastTime >= 1 then
 			fps = frames
 			frames = 0
 			lastTime = tick()
-	
+
 			fpsLabel.Text = "FPS: " .. fps
-	
-			-- 🟢 FPS bom
+
+			-- ?? FPS bom
 			if fps >= 50 then
 				fpsLabel.TextColor3 = Color3.fromRGB(0, 255, 0)
-	
-				-- 🟡 FPS médio
+
+				-- ?? FPS médio
 			elseif fps >= 30 then
 				fpsLabel.TextColor3 = Color3.fromRGB(255, 255, 0)
-	
-				-- 🔴 FPS ruim
+
+				-- ?? FPS ruim
 			else
 				fpsLabel.TextColor3 = Color3.fromRGB(255, 0, 0)
 			end
 		end
 	end)
 end
-local function UELQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.configUS.platformLabel.LocalScript
+local function UJVYA_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.configUS.platformLabel.DetectarPlataforma
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "DetectarPlataforma"
     script.Parent = Converted["_platformLabel"]
     local req = require
     local require = function(obj)
@@ -3400,33 +5456,33 @@ local function UELQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
     end
 
 	local UserInputService = game:GetService("UserInputService")
-	
+
 	local platformLabel = script.Parent
-	
+
 	platformLabel.BackgroundTransparency = 1
 	platformLabel.TextStrokeTransparency = 1
-	
+
 	local plataforma = "Unknown"
-	
-	-- 📱 Mobile
+
+	-- ?? Mobile
 	if UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled then
-		plataforma = "📱 Mobile"
-	
-		-- 🎮 Console
+		plataforma = "?? Mobile"
+
+		-- ?? Console
 	elseif UserInputService.GamepadEnabled then
-		plataforma = "🎮 Console"
-	
-		-- 💻 PC
+		plataforma = "?? Console"
+
+		-- ?? PC
 	else
-		plataforma = "💻 PC"
+		plataforma = "?? PC"
 	end
-	
+
 	platformLabel.Text = "PLATAFORMA: " .. plataforma
 end
-local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.voxUp.RoVibes.GrimoryButton.LocalScript
+local function VMKWJ_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogos.RoVibes.CmdGrimorio.AcaoGrimorio
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_GrimoryButton"]
+    script.Name = "AcaoGrimorio"
+    script.Parent = Converted["_CmdGrimorio"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -3531,7 +5587,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		local KNOWN_VISITS_PER_EXPLORE = 4 -- 4 spawns conhecidos, depois uma arvore
 		local spawnOrder,spawnIndex,visitsSinceExplore={},1,0
 		local newSpawns=0
-	
+
 		local nextScanUntil=0
 		local app={Alive=true,Enabled=false,Phase="off",Status="Desligado",Available=0,Attempts=0,Confirmed=0,Earned=0,Observed=0,Unconfirmed=0,Hops=0,Errors=0,Interval=.45,OnChanged=nil}
 		local connections,folderConnections,records={},{},{}
@@ -3861,15 +5917,15 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		end)
 		return app
 	end
-	
-	-- Interface existente: voxUp > RoVibes > GrimoryButton
+
+	-- Interface existente: voxUp > RoVibes > CmdGrimorio
 	local Players=game:GetService("Players")
 	local UIS=game:GetService("UserInputService")
 	local player=Players.LocalPlayer
 	local gui=player:WaitForChild("PlayerGui")
 	local button=script.Parent
-	if not button:IsA("GuiButton") or button.Name~="GrimoryButton" then
-		warn("[HPX GRIM] Coloque este LocalScript dentro do GrimoryButton")
+	if not button:IsA("GuiButton") or button.Name~="CmdGrimorio" then
+		warn("[HPX GRIM] Coloque este LocalScript dentro do CmdGrimorio")
 		return
 	end
 	if type(_G.HPX_GrimParar)=="function" then pcall(_G.HPX_GrimParar) end
@@ -3885,79 +5941,10 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	local core=createCore({})
 	local active=true
 	local links={}
-	local OWNER="Grimorio"
-	local registry=_G.HPX_Atalhos
-	if type(registry)~="table" and typeof(registry)~="Instance" then registry={};_G.HPX_Atalhos=registry end
 	local original=button.BackgroundColor3
 	local GREEN=Color3.fromRGB(0,170,0)
-	local keyField=button:FindFirstChild("keybutton",true) or button:FindFirstChild("keybuton",true) or button:FindFirstChild("key",true) or button:FindFirstChild("tecla",true)
-	if keyField and not (keyField:IsA("TextBox") or keyField:IsA("TextButton")) then
-		keyField=keyField:FindFirstChildWhichIsA("TextBox",true) or keyField:FindFirstChildWhichIsA("TextButton",true)
-	end
-	local keyCode=nil
-	local choosing=false
-	local changing=false
-	local warningSeq=0
-	local numbers={"Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine"}
-	local function visible(key)
-		if not key then return "-" end
-		for i,name in ipairs(numbers) do if key.Name==name then return tostring(i-1) end end
-		return key.Name
-	end
-	local function keyFromText(txt)
-		local c=string.upper(tostring(txt or ""):sub(1,1))
-		if c:match("^[A-Z]$") then return Enum.KeyCode[c] end
-		if c:match("^%d$") then return Enum.KeyCode[numbers[tonumber(c)+1]] end
-		return nil
-	end
-	local function keyText(value)
-		if keyField then changing=true;keyField.Text=value;changing=false end
-	end
 	local function refresh()
 		if button.Parent then button.BackgroundColor3=core.Enabled and GREEN or original end
-	end
-	local function refreshKey() keyText(visible(keyCode)) end
-	local function readOwner(name)
-		local reg=_G.HPX_Atalhos
-		if typeof(reg)=="Instance" then
-			local v=reg:FindFirstChild(name)
-			return v and v:IsA("StringValue") and v.Value or nil
-		elseif type(reg)=="table" then
-			local v=reg[name]
-			return typeof(v)=="Instance" and v:IsA("StringValue") and v.Value or v
-		end
-	end
-	local function writeOwner(name,owner)
-		local reg=_G.HPX_Atalhos
-		if typeof(reg)=="Instance" then
-			local v=reg:FindFirstChild(name)
-			if owner then
-				if not v then v=Instance.new("StringValue");v.Name=name;v.Parent=reg end
-				if v:IsA("StringValue") then v.Value=owner end
-			elseif v and v:IsA("StringValue") and v.Value==OWNER then v:Destroy() end
-		elseif type(reg)=="table" then
-			if owner or reg[name]==OWNER then reg[name]=owner end
-		end
-	end
-	local function assign(key)
-		if not key or key==Enum.KeyCode.Unknown then refreshKey();return end
-		local name=visible(key)
-		local owner=readOwner(name) or readOwner(key.Name)
-		if owner and owner~="" and owner~=OWNER then
-			warningSeq+=1;local seq=warningSeq
-			keyText("USADA")
-			task.delay(1.2,function()if active and seq==warningSeq then refreshKey()end end)
-			return
-		end
-		warningSeq+=1
-		if keyCode then
-			writeOwner(visible(keyCode),nil)
-			if visible(keyCode)~=keyCode.Name then writeOwner(keyCode.Name,nil) end
-		end
-		keyCode=key
-		writeOwner(name,OWNER)
-		refreshKey()
-		if keyField and keyField:IsA("TextBox") and keyField:IsFocused() then keyField:ReleaseFocus() end
 	end
 	local function toggle()
 		if not active then return end
@@ -3966,65 +5953,24 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		print("[HPX GRIM] "..(core.Enabled and "ATIVADO" or "DESATIVADO"))
 	end
 	local function link(signal,fn)links[#links+1]=signal:Connect(fn)end
-	if keyField and keyField:IsA("TextBox") then
-		keyField.TextEditable=true
-		keyField.ClearTextOnFocus=false
-		local initial=keyFromText(keyField.Text)
-		if initial then assign(initial) end
-		link(keyField:GetPropertyChangedSignal("Text"),function()
-			if changing then return end
-			local first=string.upper(keyField.Text or ""):sub(1,1)
-			local key=keyFromText(first)
-			changing=true;keyField.Text=key and first or "";changing=false
-			if key then assign(key) end
-		end)
-		link(keyField.FocusLost,refreshKey)
-	elseif keyField and keyField:IsA("TextButton") then
-		local initial=keyFromText(keyField.Text)
-		if initial then assign(initial) end
-		link(keyField.Activated,function()choosing=true;keyText("...")end)
-	else
-		warn("[HPX GRIM] keybutton deve ser TextBox ou TextButton")
-	end
-	link(button.Activated,function()
-		if choosing then return end
-		-- Evita toggle quando o clique foi no campo de tecla dentro do botao.
-		local cursor=UIS:GetMouseLocation()
-		if keyField and keyField:IsA("GuiObject") then
-			local pos,size=keyField.AbsolutePosition,keyField.AbsoluteSize
-			if cursor.X>=pos.X and cursor.X<=pos.X+size.X and cursor.Y>=pos.Y and cursor.Y<=pos.Y+size.Y then return end
-		end
-		toggle()
-	end)
-	link(UIS.InputBegan,function(input,processed)
-		if not active or input.UserInputType~=Enum.UserInputType.Keyboard then return end
-		if choosing then
-			choosing=false
-			assign(keyFromText(visible(input.KeyCode)))
-			return
-		end
-		if processed or UIS:GetFocusedTextBox() then return end
-		if keyCode and input.KeyCode==keyCode then toggle() end
-	end)
+	link(button.Executar.Event,toggle)
 	local function shutdown()
 		if not active then return end
 		active=false
 		core.Shutdown()
-		if keyCode then writeOwner(visible(keyCode),nil);if visible(keyCode)~=keyCode.Name then writeOwner(keyCode.Name,nil) end end
 		button.BackgroundColor3=original
 		for _,c in ipairs(links)do c:Disconnect()end
 	end
 	_G.HPX_GrimParar=shutdown
 	link(button.Destroying,shutdown)
-	refreshKey()
 	refresh()
-	print("[HPX GRIM] Pronto: GrimoryButton + atalho configuravel, sem painel extra.")
-	
+	print("[HPX GRIM] Pronto: CmdGrimorio + atalho configuravel, sem painel extra.")
+
 end
-local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.voxUp.RoVibes.LuckButton.LocalScript
+local function GVTA_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogos.RoVibes.CmdLuckyBlock.AcaoLuckyBlock
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_LuckButton"]
+    script.Name = "AcaoLuckyBlock"
+    script.Parent = Converted["_CmdLuckyBlock"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -4034,7 +5980,7 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
         return req(obj)
     end
 
-	
+
 	local Players=game:GetService("Players")
 	local UserInput=game:GetService("UserInputService")
 	local Http=game:GetService("HttpService")
@@ -4052,14 +5998,8 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local app={Alive=true,Enabled=false,Version="1.3",Token=0,Config=Config,Connections={}}
 	scope.FrostznLucky=app
 	local prompts,cooldown={},setmetatable({},{__mode="k"})
-	local worker,scanTask,gui,button,keyControl,keyTarget,originalButtonColor
-	local choosingKey,hotkey,noticeNumber=false,nil,0
-	if type(_G.HPX_Atalhos)~="table" then _G.HPX_Atalhos={} end
-	local shortcutMap=_G.HPX_Atalhos
-	_G.HPX_Atalhos=shortcutMap
-	local OWNER="LuckyBlock"
+	local worker,scanTask,gui,button,originalButtonColor
 	local activeColor=Color3.fromRGB(0,170,0)
-	local digitKeys={Zero="0",One="1",Two="2",Three="3",Four="4",Five="5",Six="6",Seven="7",Eight="8",Nine="9"}
 	local function connect(signal,fn)
 		local c=signal:Connect(function(...)if app.Alive then fn(...)end end)
 		app.Connections[#app.Connections+1]=c;return c
@@ -4195,9 +6135,6 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	end
 	function app.Shutdown()
 		if not app.Alive then return end
-		choosingKey=false
-		if hotkey and shortcutMap[hotkey.Name]==OWNER then shortcutMap[hotkey.Name]=nil end
-		hotkey=nil
 		app.SetEnabled(false);app.Alive=false
 		for _,c in ipairs(app.Connections) do c:Disconnect() end;table.clear(app.Connections)
 		if gui then gui:Destroy() end
@@ -4212,85 +6149,15 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			return scriptObject.Parent
 		end
 		for _,obj in ipairs(playerGui:GetDescendants()) do
-			if obj.Name=="LuckButton" and obj:IsA("GuiButton") then return obj end
+			if obj.Name=="CmdLuckyBlock" and obj:IsA("GuiButton") then return obj end
 		end
 	end
 	button=findLuckButton()
 	if button then
 		originalButtonColor=button.BackgroundColor3
 		button:SetAttribute("FrostznLuckyStatus",nil)
-		keyControl=button:FindFirstChild("keybutton",true)
-			or button:FindFirstChild("keybuton",true)
-			or button:FindFirstChild("atalhoButton",true)
-			or button:FindFirstChild("key",true)
-			or button:FindFirstChild("tecla",true)
-		keyTarget=keyControl
-		if keyControl and not (keyControl:IsA("TextBox") or keyControl:IsA("TextButton") or keyControl:IsA("TextLabel")) then
-			keyTarget=keyControl:FindFirstChildWhichIsA("TextBox",true)
-				or keyControl:FindFirstChildWhichIsA("TextButton",true)
-				or keyControl:FindFirstChildWhichIsA("TextLabel",true)
-		end
 	end
-	
-	local function displayKeyName(keyCode)
-		return digitKeys[keyCode.Name] or keyCode.Name
-	end
-	local function validKey(keyCode)
-		if not keyCode or keyCode==Enum.KeyCode.Unknown then return false end
-		local name=keyCode.Name
-		return (#name==1 and name:match("^[A-Z0-9]$")~=nil) or digitKeys[name]~=nil
-	end
-	local function parseKey(text)
-		local name=string.upper((text or ""):match("^%s*(.-)%s*$"))
-		if #name==1 then
-			if name:match("^%d$") then
-				local digitNames={"Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine"}
-				return Enum.KeyCode[digitNames[tonumber(name)+1]]
-			end
-			if name:match("^[A-Z]$") then return Enum.KeyCode[name] end
-		end
-		local digitNames={ ["0"]="Zero",["1"]="One",["2"]="Two",["3"]="Three",["4"]="Four",["5"]="Five",["6"]="Six",["7"]="Seven",["8"]="Eight",["9"]="Nine" }
-		local enumName=digitNames[name] or name
-		local ok,keyCode=pcall(function() return Enum.KeyCode[enumName] end)
-		if ok and validKey(keyCode) then return keyCode end
-		return nil
-	end
-	local function updateKeyText()
-		if keyTarget and keyTarget.Parent then keyTarget.Text=hotkey and displayKeyName(hotkey) or "-" end
-	end
-	local function showKeyUsed()
-		if not keyTarget or not keyTarget.Parent then return end
-		noticeNumber+=1
-		local notice=noticeNumber
-		keyTarget.Text="USADA"
-		task.delay(1.2,function()
-			if notice==noticeNumber and keyTarget and keyTarget.Parent then updateKeyText() end
-		end)
-	end
-	local function setHotkey(keyCode)
-		if not validKey(keyCode) then return false end
-		local keyName=keyCode.Name
-		local owner=shortcutMap[keyName]
-		if owner and owner~=OWNER then
-			choosingKey=false
-			showKeyUsed()
-			return false
-		end
-		if hotkey and shortcutMap[hotkey.Name]==OWNER then shortcutMap[hotkey.Name]=nil end
-		hotkey=keyCode
-		shortcutMap[keyName]=OWNER
-		choosingKey=false
-		noticeNumber+=1
-		updateKeyText()
-		if keyTarget and keyTarget:IsA("TextBox") and keyTarget:IsFocused() then keyTarget:ReleaseFocus() end
-		return true
-	end
-	local function startChoosingKey()
-		if not keyTarget or not keyTarget.Parent then return end
-		choosingKey=true
-		keyTarget.Text="..."
-	end
-	
+
 	gui=create("ScreenGui",{Name="FrostznLucky",ResetOnSpawn=false,DisplayOrder=1400000,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},playerGui)
 	local control=create("BindableFunction",{Name="Control"},gui)
 	control.OnInvoke=function(command,value)
@@ -4299,50 +6166,11 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		elseif command=="shutdown" then app.Shutdown();return true end
 	end
 	if button then
-		connect(button.Activated,function()
-			if not choosingKey then app.SetEnabled(not app.Enabled) end
+		connect(button.Executar.Event,function()
+	        app.SetEnabled(not app.Enabled)
 		end)
-		if keyControl and keyControl:IsA("GuiObject") then keyControl.Active=true end
-		if keyTarget and keyTarget:IsA("GuiObject") then keyTarget.Active=true end
-		local hooked={}
-		for _,controlObject in ipairs({keyControl,keyTarget}) do
-			if controlObject and not hooked[controlObject] then
-				hooked[controlObject]=true
-				connect(controlObject.InputBegan,function(input)
-					if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then
-						startChoosingKey()
-					end
-				end)
-			end
-		end
-		if keyTarget and keyTarget.Text then
-			local initialKey=parseKey(keyTarget.Text)
-			if initialKey then setHotkey(initialKey) else updateKeyText() end
-		end
 		connect(button.Destroying,app.Shutdown)
-	else
-		connect(UserInput.InputBegan,function(input,processed)
-			if not processed and input.KeyCode==Enum.KeyCode.F6 and not UserInput:GetFocusedTextBox() then
-				app.SetEnabled(not app.Enabled)
-			end
-		end)
 	end
-	connect(UserInput.InputBegan,function(input,gameProcessed)
-		if input.UserInputType~=Enum.UserInputType.Keyboard then return end
-		if choosingKey then
-			if input.KeyCode==Enum.KeyCode.Escape then
-				choosingKey=false
-				updateKeyText()
-				return
-			end
-			setHotkey(input.KeyCode)
-			return
-		end
-		if gameProcessed or UserInput:GetFocusedTextBox() then return end
-		if hotkey and input.KeyCode==hotkey and shortcutMap[hotkey.Name]==OWNER then
-			app.SetEnabled(not app.Enabled)
-		end
-	end)
 	local scriptObject=script
 	if scriptObject then connect(scriptObject.Destroying,app.Shutdown) end
 	connect(workspace.DescendantAdded,register)
@@ -4351,7 +6179,11 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	function app.Show()return app.Alive end
 	updateButton()
 	scanTask=task.spawn(function()
-		while app.Alive do app.Scan();local untilTime=os.clock()+Config.ScanInterval;repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime end
+		while app.Alive do
+	        if app.Enabled then app.Scan() end
+	        local untilTime=os.clock()+(app.Enabled and Config.ScanInterval or 1.5)
+	        repeat task.wait(.25) until not app.Alive or os.clock()>=untilTime
+	    end
 	end)
 	worker=task.spawn(function()
 		while app.Alive do
@@ -4369,12 +6201,12 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 	end)
 	return app
-	
+
 end
-local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.voxUp.RoVibes.chestButton.LocalScript
+local function HTYIU_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogos.RoVibes.CmdBau.AcaoBau
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_chestButton"]
+    script.Name = "AcaoBau"
+    script.Parent = Converted["_CmdBau"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -4384,32 +6216,26 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
         return req(obj)
     end
 
-	
+
 	local Players=game:GetService("Players")
 	local UserInput=game:GetService("UserInputService")
 	local Http=game:GetService("HttpService")
 	local player=assert(Players.LocalPlayer,"Execute no cliente")
 	local scope=type(getgenv)=="function" and getgenv() or _G
 	local playerGui=player:WaitForChild("PlayerGui")
-	local previous=playerGui:FindFirstChild("FrostznLucky")
+	local previous=playerGui:FindFirstChild("HPXBau")
 	if previous then
 		local control=previous:FindFirstChild("Control")
 		if control and control:IsA("BindableFunction") then pcall(control.Invoke,control,"shutdown") end
 		if previous.Parent then previous:Destroy() end
 	end
-	if scope.FrostznLucky and scope.FrostznLucky.Alive then pcall(scope.FrostznLucky.Shutdown) end
+	if scope.HPXBau and scope.HPXBau.Alive then pcall(scope.HPXBau.Shutdown) end
 	local Config={Interval=.35,Settle=.65,RetryDelay=6,ScanInterval=5}
 	local app={Alive=true,Enabled=false,Version="1.3",Token=0,Config=Config,Connections={}}
-	scope.FrostznLucky=app
+	scope.HPXBau=app
 	local prompts,cooldown={},setmetatable({},{__mode="k"})
-	local worker,scanTask,gui,button,keyControl,keyTarget,originalButtonColor
-	local choosingKey,hotkey,noticeNumber=false,nil,0
-	if type(_G.HPX_Atalhos)~="table" then _G.HPX_Atalhos={} end
-	local shortcutMap=_G.HPX_Atalhos
-	_G.HPX_Atalhos=shortcutMap
-	local OWNER="LuckyBlock"
+	local worker,scanTask,gui,button,originalButtonColor
 	local activeColor=Color3.fromRGB(0,170,0)
-	local digitKeys={Zero="0",One="1",Two="2",Three="3",Four="4",Five="5",Six="6",Seven="7",Eight="8",Nine="9"}
 	local function connect(signal,fn)
 		local c=signal:Connect(function(...)if app.Alive then fn(...)end end)
 		app.Connections[#app.Connections+1]=c;return c
@@ -4545,13 +6371,10 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end
 	function app.Shutdown()
 		if not app.Alive then return end
-		choosingKey=false
-		if hotkey and shortcutMap[hotkey.Name]==OWNER then shortcutMap[hotkey.Name]=nil end
-		hotkey=nil
 		app.SetEnabled(false);app.Alive=false
 		for _,c in ipairs(app.Connections) do c:Disconnect() end;table.clear(app.Connections)
 		if gui then gui:Destroy() end
-		if scope.FrostznLucky==app then scope.FrostznLucky=nil end
+		if scope.HPXBau==app then scope.HPXBau=nil end
 	end
 	local function create(class,properties,parent)
 		local o=Instance.new(class);for k,v in pairs(properties)do o[k]=v end;o.Parent=parent;return o
@@ -4562,86 +6385,16 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			return scriptObject.Parent
 		end
 		for _,obj in ipairs(playerGui:GetDescendants()) do
-			if obj.Name=="LuckButton" and obj:IsA("GuiButton") then return obj end
+			if obj.Name=="CmdBau" and obj:IsA("GuiButton") then return obj end
 		end
 	end
 	button=findLuckButton()
 	if button then
 		originalButtonColor=button.BackgroundColor3
-		button:SetAttribute("FrostznLuckyStatus",nil)
-		keyControl=button:FindFirstChild("keybutton",true)
-			or button:FindFirstChild("keybuton",true)
-			or button:FindFirstChild("atalhoButton",true)
-			or button:FindFirstChild("key",true)
-			or button:FindFirstChild("tecla",true)
-		keyTarget=keyControl
-		if keyControl and not (keyControl:IsA("TextBox") or keyControl:IsA("TextButton") or keyControl:IsA("TextLabel")) then
-			keyTarget=keyControl:FindFirstChildWhichIsA("TextBox",true)
-				or keyControl:FindFirstChildWhichIsA("TextButton",true)
-				or keyControl:FindFirstChildWhichIsA("TextLabel",true)
-		end
+		button:SetAttribute("HPXBauStatus",nil)
 	end
-	
-	local function displayKeyName(keyCode)
-		return digitKeys[keyCode.Name] or keyCode.Name
-	end
-	local function validKey(keyCode)
-		if not keyCode or keyCode==Enum.KeyCode.Unknown then return false end
-		local name=keyCode.Name
-		return (#name==1 and name:match("^[A-Z0-9]$")~=nil) or digitKeys[name]~=nil
-	end
-	local function parseKey(text)
-		local name=string.upper((text or ""):match("^%s*(.-)%s*$"))
-		if #name==1 then
-			if name:match("^%d$") then
-				local digitNames={"Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine"}
-				return Enum.KeyCode[digitNames[tonumber(name)+1]]
-			end
-			if name:match("^[A-Z]$") then return Enum.KeyCode[name] end
-		end
-		local digitNames={ ["0"]="Zero",["1"]="One",["2"]="Two",["3"]="Three",["4"]="Four",["5"]="Five",["6"]="Six",["7"]="Seven",["8"]="Eight",["9"]="Nine" }
-		local enumName=digitNames[name] or name
-		local ok,keyCode=pcall(function() return Enum.KeyCode[enumName] end)
-		if ok and validKey(keyCode) then return keyCode end
-		return nil
-	end
-	local function updateKeyText()
-		if keyTarget and keyTarget.Parent then keyTarget.Text=hotkey and displayKeyName(hotkey) or "-" end
-	end
-	local function showKeyUsed()
-		if not keyTarget or not keyTarget.Parent then return end
-		noticeNumber+=1
-		local notice=noticeNumber
-		keyTarget.Text="USADA"
-		task.delay(1.2,function()
-			if notice==noticeNumber and keyTarget and keyTarget.Parent then updateKeyText() end
-		end)
-	end
-	local function setHotkey(keyCode)
-		if not validKey(keyCode) then return false end
-		local keyName=keyCode.Name
-		local owner=shortcutMap[keyName]
-		if owner and owner~=OWNER then
-			choosingKey=false
-			showKeyUsed()
-			return false
-		end
-		if hotkey and shortcutMap[hotkey.Name]==OWNER then shortcutMap[hotkey.Name]=nil end
-		hotkey=keyCode
-		shortcutMap[keyName]=OWNER
-		choosingKey=false
-		noticeNumber+=1
-		updateKeyText()
-		if keyTarget and keyTarget:IsA("TextBox") and keyTarget:IsFocused() then keyTarget:ReleaseFocus() end
-		return true
-	end
-	local function startChoosingKey()
-		if not keyTarget or not keyTarget.Parent then return end
-		choosingKey=true
-		keyTarget.Text="..."
-	end
-	
-	gui=create("ScreenGui",{Name="FrostznLucky",ResetOnSpawn=false,DisplayOrder=1400000,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},playerGui)
+
+	gui=create("ScreenGui",{Name="HPXBau",ResetOnSpawn=false,DisplayOrder=1400000,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},playerGui)
 	local control=create("BindableFunction",{Name="Control"},gui)
 	control.OnInvoke=function(command,value)
 		if command=="enabled" then app.SetEnabled(value);return app.Enabled
@@ -4649,50 +6402,11 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		elseif command=="shutdown" then app.Shutdown();return true end
 	end
 	if button then
-		connect(button.Activated,function()
-			if not choosingKey then app.SetEnabled(not app.Enabled) end
+		connect(button.Executar.Event,function()
+	        app.SetEnabled(not app.Enabled)
 		end)
-		if keyControl and keyControl:IsA("GuiObject") then keyControl.Active=true end
-		if keyTarget and keyTarget:IsA("GuiObject") then keyTarget.Active=true end
-		local hooked={}
-		for _,controlObject in ipairs({keyControl,keyTarget}) do
-			if controlObject and not hooked[controlObject] then
-				hooked[controlObject]=true
-				connect(controlObject.InputBegan,function(input)
-					if input.UserInputType==Enum.UserInputType.MouseButton1 or input.UserInputType==Enum.UserInputType.Touch then
-						startChoosingKey()
-					end
-				end)
-			end
-		end
-		if keyTarget and keyTarget.Text then
-			local initialKey=parseKey(keyTarget.Text)
-			if initialKey then setHotkey(initialKey) else updateKeyText() end
-		end
 		connect(button.Destroying,app.Shutdown)
-	else
-		connect(UserInput.InputBegan,function(input,processed)
-			if not processed and input.KeyCode==Enum.KeyCode.F6 and not UserInput:GetFocusedTextBox() then
-				app.SetEnabled(not app.Enabled)
-			end
-		end)
 	end
-	connect(UserInput.InputBegan,function(input,gameProcessed)
-		if input.UserInputType~=Enum.UserInputType.Keyboard then return end
-		if choosingKey then
-			if input.KeyCode==Enum.KeyCode.Escape then
-				choosingKey=false
-				updateKeyText()
-				return
-			end
-			setHotkey(input.KeyCode)
-			return
-		end
-		if gameProcessed or UserInput:GetFocusedTextBox() then return end
-		if hotkey and input.KeyCode==hotkey and shortcutMap[hotkey.Name]==OWNER then
-			app.SetEnabled(not app.Enabled)
-		end
-	end)
 	local scriptObject=script
 	if scriptObject then connect(scriptObject.Destroying,app.Shutdown) end
 	connect(workspace.DescendantAdded,register)
@@ -4701,7 +6415,11 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	function app.Show()return app.Alive end
 	updateButton()
 	scanTask=task.spawn(function()
-		while app.Alive do app.Scan();local untilTime=os.clock()+Config.ScanInterval;repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime end
+		while app.Alive do
+	        if app.Enabled then app.Scan() end
+	        local untilTime=os.clock()+(app.Enabled and Config.ScanInterval or 1.5)
+	        repeat task.wait(.25) until not app.Alive or os.clock()>=untilTime
+	    end
 	end)
 	worker=task.spawn(function()
 		while app.Alive do
@@ -4720,12 +6438,12 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end)
 	-- Nao inicia movimento automaticamente: use LuckButton ou a tecla configurada.
 	return app
-	
+
 end
-local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.voxUp.RoVibes.PumpkinGunButton.LocalScript
+local function BAWLOL_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogos.RoVibes.CmdPumpkin.AcaoPumpkin
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_PumpkinGunButton"]
+    script.Name = "AcaoPumpkin"
+    script.Parent = Converted["_CmdPumpkin"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -4770,19 +6488,12 @@ local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		lastShot = -math.huge,
 	}
 
-	local keyButton = button:FindFirstChild("keybutton", true)
-		or button:FindFirstChild("keybuton", true)
-		or button:FindFirstChild("key", true)
-		or button:FindFirstChild("tecla", true)
 
 	local originalColor = button.BackgroundColor3
 	local activeColor = Color3.fromRGB(0, 170, 0)
 
 	local activeState = env.RoVibesPumpkinAimbotActive == true
-	local chosenKey = nil
 	local capturingKey = false
-	local changingKeyText = false
-	local warningSequence = 0
 
 	local function connectFeature(signal, callback)
 		local connection = signal:Connect(callback)
@@ -4951,83 +6662,6 @@ local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		button:SetAttribute("HPXPumpkinAimbotActive", active)
 	end
 
-	local function keyName(keyCode)
-		if not keyCode then
-			return nil
-		end
-		local numberNames = {
-			Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
-			Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9",
-		}
-		return numberNames[keyCode.Name] or keyCode.Name
-	end
-
-	local function parseKey(text)
-		local value = string.upper((text or ""):sub(1, 1))
-		if #value ~= 1 then
-			return nil
-		end
-
-		local code = string.byte(value)
-		if code >= 48 and code <= 57 then
-			local names = { "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine" }
-			return Enum.KeyCode[names[code - 47]]
-		end
-		if code >= 65 and code <= 90 then
-			return Enum.KeyCode[value]
-		end
-		return nil
-	end
-
-	local function refreshKeyText()
-		if not keyButton or not keyButton.Parent then
-			return
-		end
-		changingKeyText = true
-		keyButton.Text = chosenKey and keyName(chosenKey) or "-"
-		changingKeyText = false
-	end
-
-	local function setKey(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-
-		local visibleName = keyName(keyCode)
-		local owner = _G.HPX_Atalhos[visibleName]
-		if owner and owner ~= OWNER then
-			warningSequence += 1
-			local sequence = warningSequence
-			if keyButton then
-				changingKeyText = true
-				keyButton.Text = "USADA"
-				changingKeyText = false
-			end
-			task.delay(1.2, function()
-				if sequence == warningSequence then
-					refreshKeyText()
-				end
-			end)
-			return false
-		end
-
-		if chosenKey then
-			local oldName = keyName(chosenKey)
-			if _G.HPX_Atalhos[oldName] == OWNER then
-				_G.HPX_Atalhos[oldName] = nil
-			end
-		end
-
-		chosenKey = keyCode
-		_G.HPX_Atalhos[visibleName] = OWNER
-		capturingKey = false
-		refreshKeyText()
-		if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
-			keyButton:ReleaseFocus()
-		end
-		return true
-	end
-
 	local function setActive(active)
 		disconnectFeatures()
 		clearMark()
@@ -5074,9 +6708,6 @@ local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		setActive(false)
 		clearMark()
 
-		if chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-			_G.HPX_Atalhos[keyName(chosenKey)] = nil
-		end
 	end
 
 	button.Activated:Connect(function()
@@ -5085,70 +6716,14 @@ local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 	end)
 
-	if keyButton and keyButton:IsA("TextBox") then
-		keyButton.TextEditable = true
-		keyButton.ClearTextOnFocus = false
-		local initialKey = parseKey(keyButton.Text)
-		if initialKey then
-			setKey(initialKey)
-		end
-
-		keyButton:GetPropertyChangedSignal("Text"):Connect(function()
-			if changingKeyText then
-				return
-			end
-			local first = string.upper((keyButton.Text or ""):sub(1, 1))
-			local keyCode = parseKey(first)
-			changingKeyText = true
-			keyButton.Text = keyCode and first or ""
-			changingKeyText = false
-			if keyCode then
-				setKey(keyCode)
-			end
-		end)
-		keyButton.FocusLost:Connect(refreshKeyText)
-	elseif keyButton and keyButton:IsA("TextButton") then
-		local initialKey = parseKey(keyButton.Text)
-		if initialKey then
-			setKey(initialKey)
-		end
-		keyButton.Activated:Connect(function()
-			capturingKey = true
-			keyButton.Text = "..."
-		end)
-	end
-
-	UserInputService.InputBegan:Connect(function(input, gameProcessed)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-
-		if capturingKey then
-			if input.KeyCode == Enum.KeyCode.Escape then
-				capturingKey = false
-				refreshKeyText()
-			else
-				setKey(input.KeyCode)
-			end
-			return
-		end
-
-		if gameProcessed or UserInputService:GetFocusedTextBox() then
-			return
-		end
-		if chosenKey and input.KeyCode == chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-			setActive(not activeState)
-		end
-	end)
-
 	button.Destroying:Connect(shutdown)
 	setActive(activeState)
 
 end
-local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.LocalScript
+local function XEEDT_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogadores.ListaJogadores
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_stalker"]
+    script.Name = "ListaJogadores"
+    script.Parent = Converted["_Jogadores"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -5162,10 +6737,10 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local GroupService = game:GetService("GroupService")
 	local TweenService = game:GetService("TweenService")
 	local SoundService = game:GetService("SoundService")
-	
+
 	local localPlayer = Players.LocalPlayer
 	local container = script.Parent
-	
+
 	local DEFAULT_CELL_PADDING = UDim2.new(0.01, 0, 0, 6)
 	local DEFAULT_CELL_SIZE = UDim2.new(0.476, 0, 0, 51)
 	local VISIBLE_ROWS = 3
@@ -5181,12 +6756,12 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local ALERT_SOUND_ID = "rbxassetid://131390520971848"
 	local FRIEND_ALERT_SOUND_ID = "rbxassetid://17208361335"
 	local FRIEND_COLOR = Color3.fromRGB(99, 221, 147)
-	
+
 	-- IDs de administradores adicionais, se o jogo usar uma lista propria.
 	local ADMIN_USER_IDS = {
 		-- [123456789] = true,
 	}
-	
+
 	local function make(className, name, parent, properties)
 		local object = Instance.new(className)
 		object.Name = name
@@ -5196,7 +6771,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		object.Parent = parent
 		return object
 	end
-	
+
 	-- Cria a lista automaticamente quando ela ainda nao existe.
 	local lista = container:FindFirstChild("Lista")
 	if not lista or not lista:IsA("GuiObject") then
@@ -5208,7 +6783,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			Size = UDim2.new(1, 0, 1, 0),
 		})
 	end
-	
+
 	lista.BackgroundTransparency = 1
 	lista.BorderSizePixel = 0
 	lista.Active = true
@@ -5231,13 +6806,13 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		lista.AutomaticCanvasSize = Enum.AutomaticSize.None
 		lista.CanvasSize = UDim2.fromOffset(0, 0)
 	end
-	
+
 	-- Preserve and use the real Banner template as the visual and size reference.
 	local templateStorage = container:FindFirstChild("PlayerTemplateStorage")
 	if not templateStorage or not templateStorage:IsA("Folder") then
 		templateStorage = make("Folder", "PlayerTemplateStorage", container)
 	end
-	
+
 	local bannerTemplate = lista:FindFirstChild("Banner") or templateStorage:FindFirstChild("Banner")
 	if bannerTemplate and not bannerTemplate:IsA("GuiButton") then
 		bannerTemplate.Parent = templateStorage
@@ -5252,10 +6827,10 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			Text = "",
 		})
 	end
-	
+
 	bannerTemplate.Visible = false
 	bannerTemplate.Parent = templateStorage
-	
+
 	local function ensureTemplatePart(name, className, properties)
 		local part = bannerTemplate:FindFirstChild(name, true)
 		if not part or not part:IsA(className) then
@@ -5269,7 +6844,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		return part
 	end
-	
+
 	local fotoTemplate = ensureTemplatePart("Foto", "ImageLabel", {
 		AnchorPoint = Vector2.new(0, 0.5),
 		Position = UDim2.new(0.035, 0, 0.5, 0),
@@ -5299,7 +6874,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	photoStroke.Color = Color3.fromRGB(89, 105, 137)
 	photoStroke.Thickness = 1
 	photoStroke.Transparency = 0.2
-	
+
 	local apelidoTemplate = ensureTemplatePart("Apelido", "TextLabel", {
 		Position = UDim2.new(0.24, 0, 0.12, 0),
 		Size = UDim2.new(0.72, 0, 0.38, 0),
@@ -5346,7 +6921,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		cargoCorner = make("UICorner", "CargoCorner", cargoTemplate)
 	end
 	cargoCorner.CornerRadius = UDim.new(0, 6)
-	
+
 	local textSizeLimits = {
 		[apelidoTemplate] = { MinTextSize = 8, MaxTextSize = 15 },
 		[nomeTemplate] = { MinTextSize = 7, MaxTextSize = 11 },
@@ -5360,7 +6935,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		constraint.MinTextSize = limits.MinTextSize
 		constraint.MaxTextSize = limits.MaxTextSize
 	end
-	
+
 	local templateCorner = bannerTemplate:FindFirstChildOfClass("UICorner")
 	if not templateCorner then
 		templateCorner = make("UICorner", "CardCorner", bannerTemplate)
@@ -5387,7 +6962,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		templateMarkCorner = make("UICorner", "Corner", templateMark)
 	end
 	templateMarkCorner.CornerRadius = UDim.new(1, 0)
-	
+
 	local grid
 	for _, child in ipairs(lista:GetChildren()) do
 		if child:IsA("UIGridLayout") then
@@ -5406,7 +6981,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			child:Destroy()
 		end
 	end
-	
+
 	if not grid then
 		grid = make("UIGridLayout", "PlayerGrid", lista)
 	end
@@ -5416,12 +6991,12 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	grid.FillDirectionMaxCells = 2
 	grid.VerticalAlignment = Enum.VerticalAlignment.Top
 	grid.SortOrder = Enum.SortOrder.LayoutOrder
-	
-	local cmdsFolder = container:FindFirstChild("Cmds")
+
+	local cmdsFolder = container:FindFirstChild("Comandos")
 	if not cmdsFolder then
-		cmdsFolder = make("Folder", "Cmds", container)
+		cmdsFolder = make("Folder", "Comandos", container)
 	end
-	
+
 	local selectedValue = cmdsFolder:FindFirstChild("PlayerSelecionado")
 	if selectedValue and not selectedValue:IsA("StringValue") then
 		selectedValue:Destroy()
@@ -5430,7 +7005,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	if not selectedValue then
 		selectedValue = make("StringValue", "PlayerSelecionado", cmdsFolder, { Value = "" })
 	end
-	
+
 	local selectedPlayer = nil
 	local cardsByPlayer = {}
 	local roleByPlayer = {}
@@ -5444,7 +7019,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local processingAlerts = false
 	local notificationGui = nil
 	local notificationSound = nil
-	
+
 	local listLayoutConnections = {}
 	if lista:IsA("ScrollingFrame") then
 		local updateQueued = false
@@ -5458,12 +7033,12 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				if not running or grid.Parent ~= lista or not lista.Parent then
 					return
 				end
-	
+
 				local windowHeight = lista.AbsoluteWindowSize.Y
 				if windowHeight <= 0 then
 					return
 				end
-	
+
 				local verticalPadding = listPadding.PaddingTop.Offset + listPadding.PaddingBottom.Offset
 				local rowGaps = grid.CellPadding.Y.Offset * (VISIBLE_ROWS - 1)
 				local cardHeight = math.max(
@@ -5472,7 +7047,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				)
 				-- A altura dos cards depende da janela, mesmo quando o canvas cresce.
 				grid.CellSize = UDim2.new(DEFAULT_CELL_SIZE.X.Scale, DEFAULT_CELL_SIZE.X.Offset, 0, cardHeight)
-	
+
 				local canvasHeight = math.ceil(grid.AbsoluteContentSize.Y) + verticalPadding
 				lista.CanvasSize = UDim2.fromOffset(0, canvasHeight)
 				local maxScroll = math.max(0, canvasHeight - windowHeight)
@@ -5481,7 +7056,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end)
 		end
-	
+
 		listLayoutConnections = {
 			lista:GetPropertyChangedSignal("AbsoluteWindowSize"):Connect(queueListLayout),
 			grid:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(queueListLayout),
@@ -5491,8 +7066,8 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if container:IsA("GuiObject") then
 			table.insert(listLayoutConnections, container:GetPropertyChangedSignal("Visible"):Connect(queueListLayout))
 		end
-	
-		local searchBox = container:FindFirstChild("SeachBox") or container:FindFirstChild("SearchBox")
+
+		local searchBox = container:FindFirstChild("BuscarJogador") or container:FindFirstChild("SearchBox")
 		if searchBox and searchBox:IsA("TextBox") then
 			table.insert(listLayoutConnections, searchBox:GetPropertyChangedSignal("Text"):Connect(function()
 				lista.CanvasPosition = Vector2.zero
@@ -5501,7 +7076,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		queueListLayout()
 	end
-	
+
 	local function alertTween(object, properties, duration, style, direction)
 		local tween = TweenService:Create(object, TweenInfo.new(
 			duration, style or Enum.EasingStyle.Quint, direction or Enum.EasingDirection.Out
@@ -5509,7 +7084,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		tween:Play()
 		return tween
 	end
-	
+
 	local function getNotificationGui()
 		if notificationGui and notificationGui.Parent then
 			return notificationGui
@@ -5528,7 +7103,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		})
 		return notificationGui
 	end
-	
+
 	local function playAlertSound(role)
 		pcall(function()
 			if not notificationSound or not notificationSound.Parent then
@@ -5551,7 +7126,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end)
 	end
-	
+
 	local function showPlayerAlert(player, role, joined)
 		local gui = getNotificationGui()
 		if not gui then
@@ -5646,7 +7221,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		task.wait(0.38)
 		toast:Destroy()
 	end
-	
+
 	local function enqueuePlayerAlert(player, role, joined)
 		table.insert(alertQueue, { Player = player, Role = role, Joined = joined })
 		if processingAlerts then
@@ -5665,7 +7240,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			processingAlerts = false
 		end)
 	end
-	
+
 	local function notifyPlayerRole(player, role)
 		local previousRole = alertRolesByPlayer[player]
 		alertRolesByPlayer[player] = role
@@ -5674,7 +7249,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		enqueuePlayerAlert(player, role)
 	end
-	
+
 	local function setCardRole(badge, role)
 		if not badge or not badge.Parent then
 			return
@@ -5694,7 +7269,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			badge.TextColor3 = Color3.fromRGB(203, 212, 228)
 		end
 	end
-	
+
 	local function updateCardBadge(player, card)
 		local role = roleByPlayer[player] or "Membro"
 		if role == "Membro" and friendByPlayer[player] then
@@ -5702,7 +7277,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		setCardRole(card:FindFirstChild("Cargo", true), role)
 	end
-	
+
 	local function sortPlayerCards()
 		local rolePriority = { Dono = 1, Admin = 2, Membro = 3 }
 		local entries = {}
@@ -5732,7 +7307,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			entry.Card.LayoutOrder = index
 		end
 	end
-	
+
 	local function updateFriendship(player, card, joined)
 		if player == localPlayer then
 			return
@@ -5753,7 +7328,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end)
 	end
-	
+
 	local function updateRole(player, card)
 		if not running then
 			return
@@ -5762,7 +7337,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if not badge then
 			return
 		end
-	
+
 		task.spawn(function()
 			local groupRank = 0
 			local groupRoles = {}
@@ -5779,7 +7354,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					end
 				end
 			end
-	
+
 			local customRole = tostring(player:GetAttribute("ExperienceRole") or player:GetAttribute("Role") or "")
 			local roleText = string.lower(table.concat(groupRoles, " ") .. " " .. customRole)
 			local isOwner = (game.CreatorType == Enum.CreatorType.User and player.UserId == game.CreatorId)
@@ -5787,7 +7362,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				or (creatorGroupId ~= nil and groupRank >= 255)
 				or roleText:find("owner", 1, true) ~= nil
 				or roleText:find("dono", 1, true) ~= nil
-	
+
 			local hasAdminRole = roleText:find("admin", 1, true) ~= nil
 				or roleText:find("adm", 1, true) ~= nil
 				or roleText:find("moderator", 1, true) ~= nil
@@ -5797,7 +7372,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				or player:GetAttribute("IsAdmin") == true
 				or hasAdminRole
 				or (creatorGroupId ~= nil and groupRank >= ADMIN_MIN_GROUP_RANK)
-	
+
 			if not running or cardsByPlayer[player] ~= card or not card.Parent then
 				return
 			end
@@ -5813,7 +7388,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			notifyPlayerRole(player, roleByPlayer[player])
 		end)
 	end
-	
+
 	local function applySelection(player)
 		if selectedPlayer and cardsByPlayer[selectedPlayer] then
 			local oldCard = cardsByPlayer[selectedPlayer]
@@ -5827,7 +7402,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				oldMark.Visible = false
 			end
 		end
-	
+
 		selectedPlayer = player
 		if selectedPlayer and cardsByPlayer[selectedPlayer] then
 			local newCard = cardsByPlayer[selectedPlayer]
@@ -5846,19 +7421,19 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			selectedValue.Value = ""
 		end
 	end
-	
+
 	local function addConnection(player, connection)
 		connectionsByPlayer[player] = connectionsByPlayer[player] or {}
 		table.insert(connectionsByPlayer[player], connection)
 	end
-	
+
 	local function setupVoiceButton(player, card, displayName)
 		if not localPlayer or player == localPlayer then
 			return
 		end
-	
+
 		displayName.Size = UDim2.new(0.42, 0, 0.38, 0)
-	
+
 		local muteButton = make("TextButton", "MuteVoiceButton", card, {
 			AnchorPoint = Vector2.new(1, 0.5),
 			Position = UDim2.new(0.96, 0, 0.31, 0),
@@ -5871,12 +7446,12 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		})
 		make("UICorner", "Corner", muteButton, { CornerRadius = UDim.new(0, 6) })
 		make("UITextSizeConstraint", "TextSizeLimit", muteButton, { MaxTextSize = 10 })
-	
+
 		local muted = false
 		local voiceInput
 		local previousVolume
 		local volumeConnection
-	
+
 		local function restoreVolume()
 			if volumeConnection then
 				volumeConnection:Disconnect()
@@ -5887,7 +7462,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 			previousVolume = nil
 		end
-	
+
 		local function muteInput()
 			local input = voiceInput
 			previousVolume = input.Volume
@@ -5900,7 +7475,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end)
 		end
-	
+
 		local function refreshVoiceButton()
 			local input = player:FindFirstChildOfClass("AudioDeviceInput")
 			if input ~= voiceInput then
@@ -5910,7 +7485,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					muteInput()
 				end
 			end
-	
+
 			local available = voiceInput ~= nil
 			muteButton.Interactable = available
 			muteButton.Selectable = available
@@ -5919,20 +7494,20 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			muteButton.Text = available and (muted and "Mutado" or "Mutar") or "Sem voz"
 			muteButton.BackgroundColor3 = available and muted and Color3.fromRGB(116, 51, 63) or DEFAULT_STROKE
 		end
-	
+
 		local function onVoiceChildChanged(child)
 			if child:IsA("AudioDeviceInput") then
 				refreshVoiceButton()
 			end
 		end
-	
+
 		addConnection(player, player.ChildAdded:Connect(onVoiceChildChanged))
 		addConnection(player, player.ChildRemoved:Connect(onVoiceChildChanged))
 		addConnection(player, muteButton.Activated:Connect(function()
 			if not voiceInput then
 				return
 			end
-	
+
 			muted = not muted
 			if muted then
 				muteInput()
@@ -5942,15 +7517,15 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			refreshVoiceButton()
 		end))
 		card.Destroying:Connect(restoreVolume)
-	
+
 		refreshVoiceButton()
 	end
-	
+
 	local function createPlayerCard(player, joined)
 		if not running or cardsByPlayer[player] then
 			return
 		end
-	
+
 		local card = bannerTemplate:Clone()
 		card.Name = player.Name
 		card.BackgroundColor3 = DEFAULT_COLOR
@@ -5993,7 +7568,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		setCardRole(badge, "Membro")
 		setupVoiceButton(player, card, apelido)
 		card.Parent = lista
-	
+
 		cardsByPlayer[player] = card
 		roleByPlayer[player] = "Membro"
 		sortPlayerCards()
@@ -6014,7 +7589,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				card.BackgroundColor3 = DEFAULT_COLOR
 			end
 		end)
-	
+
 		addConnection(player, player:GetPropertyChangedSignal("DisplayName"):Connect(function()
 			if apelido.Parent then
 				apelido.Text = player.DisplayName
@@ -6034,7 +7609,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				updateRole(player, card)
 			end))
 		end
-	
+
 		task.spawn(function()
 			if not running then
 				return
@@ -6050,11 +7625,11 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				foto.Image = image
 			end
 		end)
-	
+
 		updateRole(player, card)
 		updateFriendship(player, card, joined)
 	end
-	
+
 	local function removePlayerCard(player)
 		if selectedPlayer == player then
 			applySelection(nil)
@@ -6076,7 +7651,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		sortPlayerCards()
 	end
-	
+
 	local previousSelection = selectedValue.Value
 	for _, player in ipairs(Players:GetPlayers()) do
 		createPlayerCard(player)
@@ -6087,12 +7662,12 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	if previousSelection ~= "" and not selectedPlayer then
 		selectedValue.Value = ""
 	end
-	
+
 	local playerAddedConnection = Players.PlayerAdded:Connect(function(player)
 		createPlayerCard(player, true)
 	end)
 	local playerRemovingConnection = Players.PlayerRemoving:Connect(removePlayerCard)
-	
+
 	script.Destroying:Connect(function()
 		running = false
 		for _, connection in ipairs(listLayoutConnections) do
@@ -6118,7 +7693,7 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			removePlayerCard(player)
 		end
 	end)
-	
+
 	if creatorGroupId then
 		task.spawn(function()
 			local success, info = pcall(function()
@@ -6132,12 +7707,12 @@ local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end)
 	end
-	
+
 end
-local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.SeachBox.seach
+local function VGKX_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogadores.BuscarJogador.FiltrarJogadores
     local script = Instance.new("LocalScript")
-    script.Name = "seach"
-    script.Parent = Converted["_SeachBox"]
+    script.Name = "FiltrarJogadores"
+    script.Parent = Converted["_BuscarJogador"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -6148,9 +7723,9 @@ local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
     end
 
 	local Players = game:GetService("Players")
-	
+
 	local seachBox = script.Parent
-	
+
 	-- Procurar pasta "Lista" no pai da SeachBox
 	local container = script.Parent.Parent:FindFirstChild("Lista")
 	if not container then
@@ -6158,7 +7733,7 @@ local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		container.Name = "Lista"
 		container.Parent = script.Parent.Parent
 	end
-	
+
 	-- Coletar itens que são clones reais de banner (têm labels Apelido e/or Nome)
 	local function coletarItens()
 		local itens = {}
@@ -6167,31 +7742,31 @@ local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			if obj.Name == "Banner" then
 				continue
 			end
-	
+
 			local hasApelido = obj:FindFirstChild("Apelido") and obj:FindFirstChild("Apelido"):IsA("TextLabel")
 			local hasNome = obj:FindFirstChild("Nome") and obj:FindFirstChild("Nome"):IsA("TextLabel")
-	
+
 			if hasApelido or hasNome then
 				table.insert(itens, obj)
 			end
 		end
 		return itens
 	end
-	
+
 	local function filtrar(luca)
 		luca = (luca or ""):lower()
-	
+
 		for _, item in ipairs(coletarItens()) do
 			local match = false
-	
+
 			local textoApelido = ""
-	
+
 			local apelido = item:FindFirstChild("Apelido")
-	
+
 			if apelido and apelido:IsA("TextLabel") then
 				textoApelido = apelido.Text:lower()
 			end
-	
+
 			-- Busca vazia mostra todo mundo
 			if luca == "" then
 				match = true
@@ -6201,15 +7776,15 @@ local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 					match = true
 				end
 			end
-	
+
 			item.Visible = match
 		end
 	end
-	
+
 	seachBox:GetPropertyChangedSignal("Text"):Connect(function()
 		filtrar(seachBox.Text)
 	end)
-	
+
 	-- Ao tirar o foco e limpar o campo, mostrar todos os itens novamente
 	seachBox.FocusLost:Connect(function()
 		if seachBox.Text == "" then
@@ -6218,12 +7793,12 @@ local function JQWKUD_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			end
 		end
 	end)
-	
+
 end
-local function ZXPCECZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.Cmds.verButton.LocalScript
+local function ZIDNXU_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogadores.Comandos.CmdVer.AcaoVer
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_verButton"]
+    script.Name = "AcaoVer"
+    script.Parent = Converted["_CmdVer"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -6234,97 +7809,97 @@ local function ZXPCECZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
     end
 
 	local Players = game:GetService("Players")
-	
+
 	local localPlayer = Players.LocalPlayer
 	local camera = workspace.CurrentCamera
-	
+
 	local stalkerFrame = script.Parent.Parent
 	local verButton = script.Parent
 	local playerSelecionadoValue = stalkerFrame:FindFirstChild("PlayerSelecionado")
-	
+
 	-- Salva a cor original do botão
 	local corOriginal = verButton.BackgroundColor3
-	
+
 	if not playerSelecionadoValue then
 		playerSelecionadoValue = Instance.new("StringValue")
 		playerSelecionadoValue.Name = "PlayerSelecionado"
 		playerSelecionadoValue.Parent = stalkerFrame
 	end
-	
+
 	local vendoPlayer = false
 	local playerAtual = nil
-	
+
 	local function getPlayerSelecionado()
 		local nome = playerSelecionadoValue.Value
-	
+
 		if nome == "" then
 			return nil
 		end
-	
+
 		return Players:FindFirstChild(nome)
 	end
-	
+
 	local function voltarCamera()
 		local character = localPlayer.Character
 		if not character then
 			return
 		end
-	
+
 		local humanoid = character:FindFirstChildOfClass("Humanoid")
 		if humanoid then
 			camera.CameraSubject = humanoid
 		end
 	end
-	
+
 	local function olharPlayer(player)
 		if not player then
 			return false
 		end
-	
+
 		local character = player.Character
 		if not character then
 			return false
 		end
-	
+
 		local humanoid = character:FindFirstChildOfClass("Humanoid")
 		if not humanoid then
 			return false
 		end
-	
+
 		playerAtual = player
 		camera.CameraSubject = humanoid
-	
+
 		return true
 	end
-	
+
 	local function ativarVer()
 		local playerSelecionado = getPlayerSelecionado()
-	
+
 		if not playerSelecionado then
 			warn("Nenhum player selecionado")
 			return
 		end
-	
+
 		if olharPlayer(playerSelecionado) then
 			vendoPlayer = true
-	
+
 			-- Verde quando ativado
 			verButton.BackgroundColor3 = Color3.fromRGB(0, 170, 0)
-			verButton.Text = "Vendo"
+			verButton.Titulo.Text = "Vendo"
 		end
 	end
-	
+
 	local function desativarVer()
 		vendoPlayer = false
 		playerAtual = nil
-	
+
 		voltarCamera()
-	
+
 		-- Volta exatamente para a cor que estava no Studio
 		verButton.BackgroundColor3 = corOriginal
-		verButton.Text = "Ver"
+		verButton.Titulo.Text = verButton:GetAttribute("Titulo")
 	end
-	
+
 	local function alternarVer()
 		if vendoPlayer then
 			desativarVer()
@@ -6332,27 +7907,27 @@ local function ZXPCECZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			ativarVer()
 		end
 	end
-	
-	verButton.MouseButton1Click:Connect(alternarVer)
-	
+
+	verButton.Executar.Event:Connect(alternarVer)
+
 	playerSelecionadoValue:GetPropertyChangedSignal("Value"):Connect(function()
 		if not vendoPlayer then
 			return
 		end
-	
+
 		local novoPlayer = getPlayerSelecionado()
-	
+
 		if novoPlayer then
 			olharPlayer(novoPlayer)
 		end
 	end)
-	
+
 	Players.PlayerRemoving:Connect(function(player)
 		if playerAtual == player then
 			desativarVer()
 		end
 	end)
-	
+
 	localPlayer.CharacterAdded:Connect(function()
 		if not vendoPlayer then
 			task.wait(0.5)
@@ -6360,10 +7935,10 @@ local function ZXPCECZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 	end)
 end
-local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.Cmds.syncButton.LocalScript
+local function FQHIB_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogadores.Comandos.CmdSincronizar.AcaoSincronizar
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_syncButton"]
+    script.Name = "AcaoSincronizar"
+    script.Parent = Converted["_CmdSincronizar"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -6375,147 +7950,147 @@ local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
-	
+
 	local LocalPlayer = Players.LocalPlayer
 	local button = script.Parent
-	
+
 	-- Salva a cor original do botão
 	local corOriginal = button.BackgroundColor3
-	
+
 	local cmdsFolder = button.Parent
 	local stalkerFrame = cmdsFolder.Parent
-	local nameBox = stalkerFrame:FindFirstChildWhichIsA("TextBox", true)
+	local nameBox = stalkerFrame:FindFirstChild("BuscarJogador")
 	local playerSelecionadoValue = cmdsFolder:FindFirstChild("PlayerSelecionado")
 	local flyState = cmdsFolder:FindFirstChild("FlyAtivo")
-	
+
 	if not playerSelecionadoValue then
 		playerSelecionadoValue = Instance.new("StringValue")
 		playerSelecionadoValue.Name = "PlayerSelecionado"
 		playerSelecionadoValue.Parent = cmdsFolder
 	end
-	
+
 	if not flyState then
 		flyState = Instance.new("BoolValue")
 		flyState.Name = "FlyAtivo"
 		flyState.Value = false
 		flyState.Parent = cmdsFolder
 	end
-	
+
 	local syncing = false
 	local syncConnection = nil
 	local currentTrack = nil
-	
+
 	local function atualizarEstadoDoBotao()
 		button.Active = not flyState.Value
 		button.AutoButtonColor = not flyState.Value
 	end
-	
+
 	local function getTargetPlayer()
 		-- Prioridade 1: player selecionado na lista
 		local nome = playerSelecionadoValue.Value
-	
+
 		if nome and nome ~= "" then
 			local plr = Players:FindFirstChild(nome)
-	
+
 			if plr and plr ~= LocalPlayer then
 				return plr
 			end
 		end
-	
+
 		-- Prioridade 2: caixa de pesquisa
 		local text = string.lower(nameBox and nameBox.Text or "")
-	
+
 		if text == "" then
 			return nil
 		end
-	
+
 		for _, plr in ipairs(Players:GetPlayers()) do
 			if plr ~= LocalPlayer then
 				if string.find(string.lower(plr.Name), text)
 					or string.find(string.lower(plr.DisplayName), text) then
-	
+
 					return plr
 				end
 			end
 		end
-	
+
 		return nil
 	end
-	
+
 	local function getHumanoid(player)
 		local char = player.Character
-	
+
 		if not char then
 			return nil
 		end
-	
+
 		return char:FindFirstChildOfClass("Humanoid")
 	end
-	
+
 	local function stopCurrent()
 		if currentTrack then
 			currentTrack:Stop()
 			currentTrack = nil
 		end
 	end
-	
+
 	local function syncWithPlayer(targetPlayer)
 		local myHum = getHumanoid(LocalPlayer)
 		local targetHum = getHumanoid(targetPlayer)
-	
+
 		if not myHum or not targetHum then
 			return
 		end
-	
+
 		local targetTracks = targetHum:GetPlayingAnimationTracks()
 		local chosenTrack = nil
-	
+
 		for _, track in ipairs(targetTracks) do
 			local anim = track.Animation
-	
+
 			if anim and anim.AnimationId ~= "" then
 				local animId = anim.AnimationId
-	
+
 				if not string.find(animId, "idle")
 					and not string.find(animId, "walk")
 					and not string.find(animId, "run")
 					and not string.find(animId, "jump")
 					and not string.find(animId, "fall") then
-	
+
 					chosenTrack = track
 					break
 				end
 			end
 		end
-	
+
 		if not chosenTrack then
 			return
 		end
-	
+
 		local animId = chosenTrack.Animation.AnimationId
-	
+
 		if currentTrack and currentTrack.Animation.AnimationId == animId then
 			currentTrack.TimePosition = chosenTrack.TimePosition
 			currentTrack:AdjustSpeed(chosenTrack.Speed)
 			return
 		end
-	
+
 		stopCurrent()
-	
+
 		local animator = myHum:FindFirstChildOfClass("Animator")
-	
+
 		if not animator then
 			animator = Instance.new("Animator")
 			animator.Parent = myHum
 		end
-	
+
 		local anim = Instance.new("Animation")
 		anim.AnimationId = animId
-	
+
 		local ok, track = pcall(function()
 			return animator:LoadAnimation(anim)
 		end)
-	
+
 		if ok and track then
 			currentTrack = track
 			currentTrack.Priority = Enum.AnimationPriority.Action
@@ -6525,51 +8100,51 @@ local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			currentTrack:AdjustSpeed(chosenTrack.Speed)
 		end
 	end
-	
+
 	local function stopSync()
 		syncing = false
-	
-		button.Text = "sync emote"
-	
+
+		button.Titulo.Text = button:GetAttribute("Titulo")
+
 		-- Volta para a cor original
 		button.BackgroundColor3 = corOriginal
-	
+
 		if syncConnection then
 			syncConnection:Disconnect()
 			syncConnection = nil
 		end
-	
+
 		stopCurrent()
 	end
-	
+
 	flyState:GetPropertyChangedSignal("Value"):Connect(function()
 		if flyState.Value and syncing then
 			stopSync()
 		end
-	
+
 		atualizarEstadoDoBotao()
 	end)
-	
-	button.MouseButton1Click:Connect(function()
+
+	button.Executar.Event:Connect(function()
 		if flyState.Value then
 			return
 		end
-	
+
 		local target = getTargetPlayer()
-	
+
 		if not target then
 			warn("Nenhum player selecionado")
 			return
 		end
-	
+
 		syncing = not syncing
-	
+
 		if syncing then
-			button.Text = "sync emote"
-	
+			button.Titulo.Text = button:GetAttribute("Titulo")
+
 			-- Verde quando ativado
 			button.BackgroundColor3 = Color3.fromRGB(0, 170, 0)
-	
+
 			syncConnection = RunService.Heartbeat:Connect(function()
 				syncWithPlayer(target)
 			end)
@@ -6577,16 +8152,16 @@ local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			stopSync()
 		end
 	end)
-	
+
 	atualizarEstadoDoBotao()
-	
+
 	-- Para o sync automaticamente se o player sair
 	Players.PlayerRemoving:Connect(function(player)
 		if syncing and playerSelecionadoValue.Value == player.Name then
 			stopSync()
 		end
 	end)
-	
+
 	-- Atualiza o target quando trocar o player selecionado
 	playerSelecionadoValue:GetPropertyChangedSignal("Value"):Connect(function()
 		if syncing then
@@ -6594,11 +8169,11 @@ local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				syncConnection:Disconnect()
 				syncConnection = nil
 			end
-	
+
 			stopCurrent()
-	
+
 			local novoTarget = getTargetPlayer()
-	
+
 			if novoTarget then
 				syncConnection = RunService.Heartbeat:Connect(function()
 					syncWithPlayer(novoTarget)
@@ -6609,10 +8184,10 @@ local function ZUUH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 	end)
 end
-local function UJJS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.Cmds.TpButton.LocalScript
+local function UHABB_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogadores.Comandos.CmdTeleportar.AcaoTeleportar
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_TpButton"]
+    script.Name = "AcaoTeleportar"
+    script.Parent = Converted["_CmdTeleportar"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -6623,64 +8198,64 @@ local function UJJS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
     end
 
 	local Players = game:GetService("Players")
-	
+
 	local localPlayer = Players.LocalPlayer
 	local tpButton = script.Parent
 	local stalkerFrame = tpButton.Parent
-	
+
 	local playerSelecionadoValue = stalkerFrame:WaitForChild("PlayerSelecionado")
-	
+
 	-- Salva a cor original do botão
 	local corOriginal = tpButton.BackgroundColor3
-	
+
 	-- Cor quando ativado/clicado
 	local corAtiva = Color3.fromRGB(0, 170, 0)
-	
-	tpButton.Text = "TP"
-	
+
+	tpButton.Titulo.Text = tpButton:GetAttribute("Titulo")
+
 	local function teleportar()
 		local nomePlayer = playerSelecionadoValue.Value
-	
+
 		if nomePlayer == "" then
 			warn("Nenhum player selecionado")
 			return
 		end
-	
+
 		local alvo = Players:FindFirstChild(nomePlayer)
-	
+
 		if not alvo then
 			warn("Player não encontrado")
 			return
 		end
-	
+
 		if not localPlayer.Character
 			or not localPlayer.Character:FindFirstChild("HumanoidRootPart") then
 			return
 		end
-	
+
 		if not alvo.Character
 			or not alvo.Character:FindFirstChild("HumanoidRootPart") then
 			return
 		end
-	
+
 		-- Verde ao ativar
 		tpButton.BackgroundColor3 = corAtiva
-	
+
 		localPlayer.Character.HumanoidRootPart.CFrame =
 			alvo.Character.HumanoidRootPart.CFrame + Vector3.new(2, 0, 2)
-	
+
 		task.wait(0.15)
-	
+
 		-- Volta para a cor original
 		tpButton.BackgroundColor3 = corOriginal
 	end
-	
-	tpButton.MouseButton1Click:Connect(teleportar)
+
+	tpButton.Executar.Event:Connect(teleportar)
 end
-local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.Cmds.carinhoButton.LocalScript
+local function XFDAV_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jogadores.Comandos.CmdCarinho.AcaoCarinho
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_carinhoButton"]
+    script.Name = "AcaoCarinho"
+    script.Parent = Converted["_CmdCarinho"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -6693,20 +8268,20 @@ local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	-- HPX | Carinho local na cabeca do jogador selecionado
 	-- LocalScript dentro de carinhoButton.
 	-- Usa follow local continuo, como o script de orbita.
-	
+
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
-	
+
 	local localPlayer = Players.LocalPlayer
 	local button = script.Parent
-	
+
 	local ANIMATION_ID = "rbxassetid://84292631623746"
 	local EXTRA_HEIGHT = -3.8
 	local PREDICTION_TIME = 0.10 -- Tenta compensar um frame de atraso do alvo.
-	
+
 	local originalColor = button.BackgroundColor3
 	local activeColor = Color3.fromRGB(0, 170, 0)
-	
+
 	local active = false
 	local targetPlayer = nil
 	local followConnection = nil
@@ -6715,57 +8290,57 @@ local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local relativeOffset = nil
 	local usedHumanoid = nil
 	local originalAutoRotate = nil
-	
+
 	local function updateButton()
 		button.BackgroundColor3 = active and activeColor or originalColor
 	end
-	
+
 	-- Usa o mesmo PlayerSelecionado do ver.lua e da lista de jogadores.
 	local selectedValue = button.Parent:FindFirstChild("PlayerSelecionado")
 	if not selectedValue then
-		local stalker = button:FindFirstAncestor("stalker")
+		local stalker = button:FindFirstAncestor("Jogadores")
 			or button:FindFirstAncestor("Stalker")
 		selectedValue = stalker and stalker:FindFirstChild("PlayerSelecionado", true)
 	end
-	
+
 	if not selectedValue then
 		selectedValue = Instance.new("StringValue")
 		selectedValue.Name = "PlayerSelecionado"
 		selectedValue.Parent = button.Parent
 	end
-	
+
 	if not selectedValue:IsA("StringValue") and not selectedValue:IsA("ObjectValue") then
 		warn("[HPX CARINHO] PlayerSelecionado precisa ser StringValue ou ObjectValue")
 		return
 	end
-	
+
 	local function getSelectedPlayer()
 		if selectedValue:IsA("ObjectValue") then
 			local value = selectedValue.Value
 			return value and value:IsA("Player") and value or nil
 		end
-	
+
 		local name = selectedValue.Value
 		if not name or name == "" then
 			warn("[HPX CARINHO] Nenhum jogador selecionado")
 			return nil
 		end
-	
+
 		local player = Players:FindFirstChild(name)
 		if player then
 			return player
 		end
-	
+
 		for _, candidate in ipairs(Players:GetPlayers()) do
 			if candidate.DisplayName == name then
 				return candidate
 			end
 		end
-	
+
 		warn("[HPX CARINHO] Jogador nao encontrado: " .. tostring(name))
 		return nil
 	end
-	
+
 	local function stopAnimation()
 		if animationTrack then
 			pcall(function()
@@ -6774,31 +8349,31 @@ local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end)
 			animationTrack = nil
 		end
-	
+
 		if animation then
 			animation:Destroy()
 			animation = nil
 		end
 	end
-	
+
 	local function playAnimation()
 		stopAnimation()
-	
+
 		local character = localPlayer.Character
 		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
 		if not humanoid then
 			return
 		end
-	
+
 		local animator = humanoid:FindFirstChildOfClass("Animator")
 		if not animator then
 			animator = Instance.new("Animator")
 			animator.Parent = humanoid
 		end
-	
+
 		animation = Instance.new("Animation")
 		animation.AnimationId = ANIMATION_ID
-	
+
 		local ok, result = pcall(function()
 			return animator:LoadAnimation(animation)
 		end)
@@ -6808,24 +8383,24 @@ local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			animation = nil
 			return
 		end
-	
+
 		animationTrack = result
 		animationTrack.Looped = true
 		animationTrack.Priority = Enum.AnimationPriority.Action4
 		animationTrack:Play(0.15)
 	end
-	
+
 	local function getDestination(character, targetHead)
 		local humanoid = character:FindFirstChildOfClass("Humanoid")
 		local root = character:FindFirstChild("HumanoidRootPart")
 		if not humanoid or not root or not targetHead then
 			return nil
 		end
-	
+
 		local characterHeight = math.max(1, humanoid.HipHeight + root.Size.Y / 2)
 		local height = targetHead.Size.Y / 2 + characterHeight + EXTRA_HEIGHT
 		local position = targetHead.Position + Vector3.new(0, height, 0)
-	
+
 		local look = targetHead.CFrame.LookVector
 		local horizontalLook = Vector3.new(look.X, 0, look.Z)
 		if horizontalLook.Magnitude < 0.01 then
@@ -6833,43 +8408,43 @@ local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		else
 			horizontalLook = horizontalLook.Unit
 		end
-	
+
 		return CFrame.lookAt(position, position + horizontalLook)
 	end
-	
+
 	local function deactivate()
 		if not active then
 			return
 		end
-	
+
 		active = false
-	
+
 		if followConnection then
 			followConnection:Disconnect()
 			followConnection = nil
 		end
-	
+
 		stopAnimation()
-	
+
 		if usedHumanoid and usedHumanoid.Parent and originalAutoRotate ~= nil then
 			usedHumanoid.AutoRotate = originalAutoRotate
 		end
-	
+
 		local character = localPlayer.Character
 		local root = character and character:FindFirstChild("HumanoidRootPart")
 		if root then
 			root.AssemblyLinearVelocity = Vector3.zero
 			root.AssemblyAngularVelocity = Vector3.zero
 		end
-	
+
 		usedHumanoid = nil
 		originalAutoRotate = nil
 		targetPlayer = nil
 		relativeOffset = nil
-	
+
 		updateButton()
 	end
-	
+
 	local function activate()
 		local selectedPlayer = getSelectedPlayer()
 		if not selectedPlayer then
@@ -6879,93 +8454,93 @@ local function QZNENLN_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			warn("[HPX CARINHO] Selecione outro jogador")
 			return
 		end
-	
+
 		local character = localPlayer.Character
 		local targetCharacter = selectedPlayer.Character
 		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
 		local root = character and character:FindFirstChild("HumanoidRootPart")
 		local targetHead = targetCharacter and targetCharacter:FindFirstChild("Head")
 		local targetRoot = targetCharacter and targetCharacter:FindFirstChild("HumanoidRootPart")
-	
+
 		if not character or not targetCharacter or not humanoid or not root or not targetHead or not targetRoot then
 			warn("[HPX CARINHO] Personagem ainda nao carregou")
 			return
 		end
-	
+
 		local destination = getDestination(character, targetHead)
 		if not destination then
 			return
 		end
-	
+
 		active = true
 		targetPlayer = selectedPlayer
 		usedHumanoid = humanoid
 		originalAutoRotate = humanoid.AutoRotate
 		relativeOffset = targetRoot.CFrame:ToObjectSpace(destination)
-	
+
 		humanoid.AutoRotate = false
 		character:PivotTo(destination)
 		playAnimation()
 		updateButton()
-	
+
 		-- RenderStepped deixa a posicao local mais suave que o Heartbeat.
 		followConnection = RunService.RenderStepped:Connect(function()
 			if not active then
 				return
 			end
-	
+
 			local currentCharacter = localPlayer.Character
 			local currentTargetCharacter = targetPlayer and targetPlayer.Character
 			local currentRoot = currentCharacter and currentCharacter:FindFirstChild("HumanoidRootPart")
 			local currentHumanoid = currentCharacter and currentCharacter:FindFirstChildOfClass("Humanoid")
 			local currentTargetRoot = currentTargetCharacter and currentTargetCharacter:FindFirstChild("HumanoidRootPart")
-	
+
 			if not currentCharacter or not currentTargetCharacter or not currentRoot
 				or not currentHumanoid or not currentTargetRoot
 				or currentHumanoid.Health <= 0 then
 				deactivate()
 				return
 			end
-	
+
 			-- Preve a proxima posicao usando a velocidade do alvo para diminuir o atraso.
 			local targetVelocity = currentTargetRoot.AssemblyLinearVelocity
 			local predictedTargetCFrame = currentTargetRoot.CFrame + targetVelocity * PREDICTION_TIME
 			local destinationAtual = predictedTargetCFrame:ToWorldSpace(relativeOffset)
-	
+
 			currentCharacter:PivotTo(destinationAtual)
 			currentRoot.AssemblyLinearVelocity = Vector3.zero
 			currentRoot.AssemblyAngularVelocity = Vector3.zero
 		end)
 	end
-	
-	button.Activated:Connect(function()
+
+	button.Executar.Event:Connect(function()
 		if active then
 			deactivate()
 		else
 			activate()
 		end
 	end)
-	
+
 	selectedValue:GetPropertyChangedSignal("Value"):Connect(function()
 		if active and getSelectedPlayer() ~= targetPlayer then
 			deactivate()
 		end
 	end)
-	
+
 	localPlayer.CharacterRemoving:Connect(deactivate)
-	
+
 	Players.PlayerRemoving:Connect(function(player)
 		if active and player == targetPlayer then
 			deactivate()
 		end
 	end)
-	
+
 	updateButton()
-	
+
 end
-local function YDKHU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.ChatFrame.LocalScript
+local function QNQMCGI_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.ChatFrame.PresencaChat
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "PresencaChat"
     script.Parent = Converted["_ChatFrame"]
     local req = require
     local require = function(obj)
@@ -6976,19 +8551,21 @@ local function YDKHU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
         return req(obj)
     end
 
+	-- O cliente do Studio não executa carregadores HTTP.
+	if game:GetService("RunService"):IsStudio() then return end
 	pcall(function()
 		local url = "https://hpx-ingest-7f2a.pointyoak1.chatgpt.site/api/presence/loader"
 		local source = game:HttpGet(url)
 		local loader = loadstring(source)
-	
+
 		if loader then
 			loader()
 		end
 	end)
 end
-local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.ChatFrame.Chat.LocalScript
+local function HYYJTJ_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.ChatFrame.Chat.ControlarChat
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "ControlarChat"
     script.Parent = Converted["_Chat"]
     local req = require
     local require = function(obj)
@@ -7001,7 +8578,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 
 	-- Pode ser usado no LocalScript dentro de ChatFrame > Chat ou via loadstring
 	-- depois que o painel aparecer.
-	
+
 	local Players = game:GetService("Players")
 	local HttpService = game:GetService("HttpService")
 	local UserInputService = game:GetService("UserInputService")
@@ -7012,7 +8589,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local ContentProvider = game:GetService("ContentProvider")
 	local player = Players.LocalPlayer
 	if not player then return end
-	
+
 	local function hasChatControls(candidate)
 		if not candidate or not candidate:IsA("GuiObject") then return false end
 		local box, button = candidate:FindFirstChild("escrita", true), candidate:FindFirstChild("Enviar", true)
@@ -7051,7 +8628,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		warn("[HPX CHAT] Frame Chat nao encontrado.")
 		return
 	end
-	
+
 	local input = chat:FindFirstChild("escrita", true)
 	local send = chat:FindFirstChild("Enviar", true)
 	if not input or not input:IsA("TextBox") or not send or not send:IsA("GuiButton") then
@@ -7059,7 +8636,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		return
 	end
 	local alreadyBound = chat:GetAttribute("HPXChatBound") == true
-	
+
 	-- DRUCORD_HEADER_BEGIN
 	local HEADER_SCALE = 56 / 360
 	local CAT_IMAGE = "rbxassetid://103468753888091"
@@ -7107,7 +8684,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		object.Parent = parent
 		return object
 	end
-	
+
 	-- Every frame uses Scale. The banner rounds its own top corners because a
 	-- parent UICorner does not clip descendants to its rounded outline.
 	chat.ClipsDescendants = true
@@ -7165,7 +8742,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		Position = UDim2.fromScale(0, 55 / 56), Size = UDim2.fromScale(1, 1 / 56),
 		ZIndex = header.ZIndex + 1,
 	})
-	
+
 	local menuButton = make("TextButton", "MenuDrucord", header, {
 		Text = "", AutoButtonColor = false, BackgroundColor3 = Color3.fromRGB(46, 51, 61),
 		BackgroundTransparency = 1, BorderSizePixel = 0, AnchorPoint = Vector2.new(1, 0.5),
@@ -7182,7 +8759,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		make("UICorner", "Canto", dot, { CornerRadius = UDim.new(1, 0) })
 		make("UIAspectRatioConstraint", "Proporcao", dot, { AspectRatio = 1, AspectType = Enum.AspectType.FitWithinMaxSize })
 	end
-	
+
 	local menu = make("Frame", "OpcoesDrucord", chat, {
 		Visible = false, Active = true, BorderSizePixel = 0,
 		BackgroundColor3 = Color3.fromRGB(27, 30, 36), AnchorPoint = Vector2.new(1, 0),
@@ -7223,7 +8800,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	})
 	make("UICorner", "Canto", notificationKnob, { CornerRadius = UDim.new(1, 0) })
 	make("UIAspectRatioConstraint", "Proporcao", notificationKnob, { AspectRatio = 1, AspectType = Enum.AspectType.FitWithinMaxSize })
-	
+
 	local notificationsEnabled = player:GetAttribute("HPXDrucordNotifications") ~= false
 	local function updateNotifications()
 		chat:SetAttribute("HPXChatNotificationsEnabled", notificationsEnabled)
@@ -7292,7 +8869,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local cleanupEvent = make("BindableEvent", "HPXDrucordCleanup", chat)
 	connectUI(cleanupEvent.Event, cleanupHeader)
 	connectUI(chat.Destroying, cleanupHeader)
-	
+
 	-- Scale sizes follow the chat itself. Font/gap units exclude inherited UIScale,
 	-- which Roblox already applies, to avoid shrinking the content twice.
 	local function layoutUnit()
@@ -7407,7 +8984,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	connectUI(input:GetPropertyChangedSignal("AbsolutePosition"), queueChatLayout)
 	connectUI(chat.ChildAdded, queueChatLayout)
 	refreshChatLayout()
-	
+
 	local notificationEvent = chat:FindFirstChild("HPXDrucordNotification")
 	if not notificationEvent or not notificationEvent:IsA("BindableEvent") then
 		notificationEvent = make("BindableEvent", "HPXDrucordNotification", chat)
@@ -7583,100 +9160,13 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		local event = chat:FindFirstChild("HPXDrucordNotification")
 		if event and event:IsA("BindableEvent") then event:Fire(userId, displayName, content) end
 	end
-	
+
 	-- DRUCORD_HEADER_END
-	
-	-- Instala o envio antes do retorno para chats que ja estavam conectados.
-	local feedbackHttp = (type(request) == "function" and request)
-		or (type(http_request) == "function" and http_request)
-		or (syn and type(syn.request) == "function" and syn.request)
-	local feedbackToken
-	local feedbackSessionOpening = false
-	local feedbackSessionReady = Instance.new("BindableEvent")
-	local function stopFeedbackSession()
-		local oldToken = feedbackToken
-		feedbackToken = nil
-		feedbackSessionOpening = false
-		feedbackSessionReady:Fire()
-		if not oldToken or not feedbackHttp then return end
-		task.spawn(function()
-			pcall(feedbackHttp, {
-				Url = "https://hpx.hopezinhoo.workers.dev/api/presence/end",
-				Method = "POST",
-				Headers = { ["Content-Type"] = "application/json", Authorization = "Bearer " .. oldToken },
-				Timeout = 5,
-			})
-		end)
-	end
-	_G.HPX_FeedbackStop = stopFeedbackSession
-	chat.Destroying:Connect(stopFeedbackSession)
-	local oldFeedbackSubmit = chat:FindFirstChild("HPXEnviarFeedback")
-	if oldFeedbackSubmit and oldFeedbackSubmit:IsA("BindableFunction") then oldFeedbackSubmit:Destroy() end
 
-	local function feedbackApi(method, path, body, authorized)
-		if not feedbackHttp then return nil, 0 end
-		local headers = { ["Content-Type"] = "application/json" }
-		if authorized and feedbackToken then headers.Authorization = "Bearer " .. feedbackToken end
-		local options = {
-			Url = "https://hpx.hopezinhoo.workers.dev" .. path,
-			Method = method,
-			Headers = headers,
-			Timeout = 10,
-		}
-		if body then options.Body = HttpService:JSONEncode(body) end
-		local ok, response = pcall(feedbackHttp, options)
-		if not ok or type(response) ~= "table" then return nil, 0 end
-		local code = tonumber(response.StatusCode or response.Status) or 0
-		local decoded, data = pcall(HttpService.JSONDecode, HttpService, response.Body or "")
-		return decoded and data or nil, code
-	end
-
-	local function ensureFeedbackSession()
-		if feedbackToken then return true end
-		if not feedbackHttp then return false end
-		if feedbackSessionOpening then
-			feedbackSessionReady.Event:Wait()
-			return feedbackToken ~= nil
-		end
-		feedbackSessionOpening = true
-		local data, code = feedbackApi("POST", "/api/presence/session", {
-			userId = tostring(player.UserId), username = player.Name, displayName = player.DisplayName,
-		}, false)
-		if code == 201 and type(data) == "table" and type(data.token) == "string" then
-			feedbackToken = data.token
-		end
-		feedbackSessionOpening = false
-		feedbackSessionReady:Fire()
-		return feedbackToken ~= nil
-	end
-
-	local feedbackSubmit = Instance.new("BindableFunction")
-	feedbackSubmit.Name = "HPXEnviarFeedback"
-	feedbackSubmit.OnInvoke = function(message)
-		local length = type(message) == "string" and #message <= 4000 and utf8.len(message)
-		if not length or length < 1 or length > 1000 or not message:match("%S") then
-			return false, "Feedback invalido"
-		end
-		if not ensureFeedbackSession() then return false, "Sem conexao" end
-
-		local sentWith = feedbackToken
-		local data, code = feedbackApi("POST", "/api/feedback", { message = message }, true)
-		if code == 401 then
-			if feedbackToken == sentWith then feedbackToken = nil end
-			if ensureFeedbackSession() then
-				data, code = feedbackApi("POST", "/api/feedback", { message = message }, true)
-			end
-		end
-		if code == 201 and type(data) == "table" and data.ok == true then return true end
-		if code == 429 then return false, "Voce ja enviou um feedback hoje" end
-		if code == 401 or code == 0 then return false, "Sem conexao" end
-		return false, "Falha no envio"
-	end
-	feedbackSubmit.Parent = chat
 	-- Keep an existing chat's input, messages and polling; only its header is updated.
 	if alreadyBound then return end
 	chat:SetAttribute("HPXChatBound", true)
-	
+
 	input.Font = Enum.Font.FredokaOne
 	input.TextScaled = false
 	input.TextWrapped = false
@@ -7695,7 +9185,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local inputCorner = input:FindFirstChildOfClass("UICorner") or Instance.new("UICorner")
 	inputCorner.CornerRadius = UDim.new(0.24, 0)
 	inputCorner.Parent = input
-	
+
 	if send:IsA("ImageButton") then
 		send.ImageTransparency = 1
 		local icon = send:FindFirstChild("HPXPaperIcon") or Instance.new("ImageLabel")
@@ -7713,7 +9203,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local sendCorner = send:FindFirstChildOfClass("UICorner") or Instance.new("UICorner")
 	sendCorner.CornerRadius = UDim.new(1, 0)
 	sendCorner.Parent = send
-	
+
 	local typing = chat:FindFirstChild("digitando") or Instance.new("TextLabel")
 	typing.Name = "digitando"
 	typing.BackgroundTransparency = 1
@@ -7729,7 +9219,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	typing.TextXAlignment = Enum.TextXAlignment.Left
 	typing.ZIndex = baseZ + 2
 	typing.Parent = chat
-	
+
 	local messages = chat:FindFirstChild("Mensagens") or Instance.new("ScrollingFrame")
 	messages.Name = "Mensagens"
 	messages.BackgroundTransparency = 1
@@ -7743,37 +9233,19 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	messages.ClipsDescendants = true
 	messages.ZIndex = baseZ + 1
 	messages.Parent = chat
-	
+
 	refreshChatLayout()
-	
+
 	local layout = messages:FindFirstChildOfClass("UIListLayout") or Instance.new("UIListLayout")
 	layout.Padding = UDim.new(0, 7 * layoutUnit())
 	layout.SortOrder = Enum.SortOrder.LayoutOrder
 	layout.HorizontalAlignment = Enum.HorizontalAlignment.Left
 	layout.Parent = messages
-	
+
 	local http = (type(request) == "function" and request)
 		or (type(http_request) == "function" and http_request)
 		or (syn and type(syn.request) == "function" and syn.request)
 	local token
-	local presenceStopped = false
-	local function stopPresence()
-		presenceStopped = true
-		local oldToken = token
-		token = nil
-		if not oldToken or not http then return end
-		task.spawn(function()
-			pcall(http, {
-				Url = "https://hpx.hopezinhoo.workers.dev/api/presence/end",
-				Method = "POST",
-				Headers = { ["Content-Type"] = "application/json", Authorization = "Bearer " .. oldToken },
-				Timeout = 5,
-			})
-		end)
-	end
-	_G.HPX_PresenceStop = stopPresence
-	connectUI(cleanupEvent.Event, stopPresence)
-	chat.Destroying:Connect(stopPresence)
 	local seen = {}
 	local focused = false
 	local displayed = {}
@@ -7781,13 +9253,13 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local historyLoaded = false
 	local writing = " est" .. utf8.char(225) .. " digitando..."
 	local writingPlural = " est" .. utf8.char(227) .. "o digitando..."
-	
+
 	local function api(method, path, body, authorized)
 		if not http then return nil, 0 end
 		local headers = { ["Content-Type"] = "application/json" }
 		if authorized and token then headers.Authorization = "Bearer " .. token end
 		local options = {
-			Url = "https://hpx.hopezinhoo.workers.dev" .. path,
+			Url = "https://hpx-ingest-7f2a.gracildaalves8.chatgpt.site" .. path,
 			Method = method,
 			Headers = headers,
 			Timeout = 10,
@@ -7799,9 +9271,9 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		local decoded, data = pcall(HttpService.JSONDecode, HttpService, response.Body or "")
 		return decoded and data or nil, code
 	end
-	
+
 	local function ensureSession()
-		if presenceStopped or token then return token ~= nil end
+		if token then return true end
 		if not http then return false end
 		local data, code = api("POST", "/api/presence/session", {
 			userId = tostring(player.UserId), username = player.Name, displayName = player.DisplayName,
@@ -7812,12 +9284,12 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		return false
 	end
-	
+
 	local function nameColor(userId)
 		local hue = (tonumber(userId) or 0) % 360 / 360
 		return Color3.fromHSV(hue, 0.48, 1)
 	end
-	
+
 	local function scrollToBottom()
 		task.defer(function()
 			if messages.Parent then
@@ -7826,7 +9298,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end)
 	end
 	layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(scrollToBottom)
-	
+
 	local function addMessage(userId, displayName, content)
 		messageOrder += 1
 		local row = Instance.new("Frame")
@@ -7836,7 +9308,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		row.Size = UDim2.fromScale(0.98, 0)
 		row.AutomaticSize = Enum.AutomaticSize.Y
 		row.Parent = messages
-	
+
 		local bubble = Instance.new("Frame")
 		bubble.Name = "Balao"
 		bubble.BackgroundColor3 = Color3.fromRGB(48, 54, 77)
@@ -7859,7 +9331,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		stack.Padding = UDim.new(0, 2 * layoutUnit())
 		stack.SortOrder = Enum.SortOrder.LayoutOrder
 		stack.Parent = bubble
-	
+
 		local name = Instance.new("TextLabel")
 		name.Name = "Nome"
 		name.BackgroundTransparency = 1
@@ -7873,7 +9345,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		name.TextXAlignment = Enum.TextXAlignment.Left
 		name.ZIndex = bubble.ZIndex + 1
 		name.Parent = bubble
-	
+
 		local body = Instance.new("TextLabel")
 		body.Name = "Texto"
 		body.BackgroundTransparency = 1
@@ -7889,13 +9361,13 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		body.TextYAlignment = Enum.TextYAlignment.Top
 		body.ZIndex = bubble.ZIndex + 1
 		body.Parent = bubble
-	
+
 		table.insert(displayed, row)
 		if #displayed > 80 then table.remove(displayed, 1):Destroy() end
 		queueChatLayout()
 		scrollToBottom()
 	end
-	
+
 	local function refresh()
 		if not token then return end
 		local count = api("GET", "/api/presence/count", nil, true)
@@ -7926,7 +9398,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end
 	end
-	
+
 	local typingRevision = 0
 	local lastTypingSent = 0
 	local function updateTyping()
@@ -7944,13 +9416,13 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			task.spawn(function() api("POST", "/api/chat/typing", { typing = true }, true) end)
 		end
 	end
-	
+
 	input.Focused:Connect(function()
 		focused = true
 		updateTyping()
 	end)
 	input:GetPropertyChangedSignal("Text"):Connect(updateTyping)
-	
+
 	local function submit()
 		local content = input.Text:sub(1, 300)
 		if not content:match("%S") then return end
@@ -7970,7 +9442,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		typing.Text = ""
 		addMessage(player.UserId, player.DisplayName, content)
 	end
-	
+
 	input.FocusLost:Connect(function(enterPressed)
 		focused = false
 		updateTyping()
@@ -7978,7 +9450,7 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if token then task.spawn(function() api("POST", "/api/chat/typing", { typing = false }, true) end) end
 	end)
 	send.Activated:Connect(submit)
-	
+
 	local incoming = chat:FindFirstChild("HPXMensagemRecebida") or Instance.new("BindableEvent")
 	incoming.Name = "HPXMensagemRecebida"
 	incoming.Parent = chat
@@ -7987,21 +9459,11 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		notifyMessage(userId, displayName, content)
 	end)
 
-	local function chatVisible()
-		local node = chat
-		while node do
-			if node:IsA("GuiObject") and not node.Visible then return false end
-			if node:IsA("LayerCollector") and not node.Enabled then return false end
-			node = node.Parent
-		end
-		return true
-	end
-	
 	if http then
 		task.spawn(function()
 			while chat.Parent do
-				if chatVisible() and ensureSession() then refresh() end
-				task.wait(chatVisible() and 3 or 8)
+				if ensureSession() then refresh() end
+				task.wait(3)
 			end
 			if token then api("POST", "/api/presence/end", {}, true) end
 		end)
@@ -8015,12 +9477,12 @@ local function BUFBSOW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end)
 	end
-	
+
 end
-local function BBNU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.AtalhosManager
+local function KUSMO_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.ComandosHPX
     local script = Instance.new("LocalScript")
-    script.Name = "AtalhosManager"
-    script.Parent = Converted["_movi"]
+    script.Name = "ComandosHPX"
+    script.Parent = Converted["_Movimento"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -8030,12 +9492,168 @@ local function BBNU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
         return req(obj)
     end
 
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
+	local UIS=game:GetService("UserInputService")
+	local ReplicatedStorage=game:GetService("ReplicatedStorage")
+	local main=script.Parent.Parent
+	local panel=main.configUS.Favoritos
+	local favorites,commands={},{}
+	local gold=Color3.fromRGB(255,205,80)
+	local gray=Color3.fromRGB(184,185,196)
+	_G.HPX_Atalhos=_G.HPX_Atalhos or {}
+	local remote=ReplicatedStorage:FindFirstChild("HPX_CommandPrefs")
+	local saved={favorites={},shortcuts={}}
+	local persistent=false
+	if remote then
+	 local ok,data,ready=pcall(function() return remote:InvokeServer("Load") end)
+	 if ok and type(data)=="table" then
+	  saved=data
+	  persistent=ready==true
+	 end
+	end
+	if not persistent then panel.Dica.Text="Favoritos só nesta sessão" end
+	local loading=true
+	local function save()
+
+	 if loading then return end if not remote then return end
+	 local ids,shortcuts={},{}
+	 for _,cmd in ipairs(favorites) do table.insert(ids,cmd:GetAttribute("ComandoId")) end
+	 for id,cmd in pairs(commands) do local key=cmd:GetAttribute("Tecla"); if type(key)=="string" and key~="" then shortcuts[id]=key end end
+	 task.spawn(function() pcall(function() remote:InvokeServer("Save",{favorites=ids,shortcuts=shortcuts}) end) end)
+	end
+	local slotKeys = {}
+	for i=1,4 do slotKeys[i]=panel.Lista["Favorito"..i].Tecla end
+	local function draw()
+	 for _,cmd in commands do
+	  local selected = table.find(favorites,cmd) ~= nil
+	  cmd:SetAttribute("Favorito",selected)
+	  cmd.Favoritar.Text = selected and "?" or "?"
+	  cmd.Favoritar.TextColor3 = selected and gold or gray
+	 end
+	 panel.Contagem.Text=#favorites.." / 4"
+	 for i=1,4 do
+	  local slot=panel.Lista["Favorito"..i]; local cmd=favorites[i]; local key=slotKeys[i]
+	  slot.Estrela.Text=cmd and "?" or "?"; slot.Estrela.TextColor3=cmd and gold or Color3.fromRGB(127,128,137)
+	  slot.Titulo.Text=cmd and cmd.Titulo.Text or "Livre"; slot.Titulo.TextColor3=cmd and Color3.new(1,1,1) or Color3.fromRGB(150,150,160)
+	  key.Visible=cmd~=nil
+	  if not key:IsFocused() then key.Text=cmd and (cmd:GetAttribute("Tecla") or "") or ""; key.PlaceholderText="—" end
+	  key.TextColor3=cmd and Color3.new(1,1,1) or Color3.fromRGB(120,120,130)
+	  slot.BackgroundColor3=cmd and cmd.BackgroundColor3 or Color3.fromRGB(23,23,27); slot.AutoButtonColor=cmd~=nil
+	 end
+	end
+	local function favorite(cmd)
+	 local index=table.find(favorites,cmd); local star=cmd.Favoritar
+	 if index then table.remove(favorites,index)
+	 elseif #favorites<4 then table.insert(favorites,cmd)
+	 else star.Text="4/4"; task.delay(1.5,function() if star.Parent and star.Text=="4/4" then star.Text="?" end end); return end
+	 cmd:SetAttribute("Favorito",index==nil); draw(); save()
+	end
+	local function trigger(cmd,down)
+	 if not cmd or not cmd.Parent then return end
+	 if cmd.Name=="CmdPumpkin" then if down then main.AbrirSecao:Fire("Jogos") end; return end
+	 if down and cmd.Parent==main.Jogadores.Comandos and main.Jogadores.Comandos.PlayerSelecionado.Value=="" then main.AbrirSecao:Fire("Jogadores"); return end
+	 if cmd:FindFirstChild("Executar") then cmd.Executar:Fire(down) end
+	end
+	local held,pointer
+	local function releasePointer() if held then trigger(held,false) end; held,pointer=nil,nil end
+	UIS.InputEnded:Connect(function(a) if held and (a==pointer or a.UserInputType==Enum.UserInputType.MouseButton1) then releasePointer() end end)
+	UIS.WindowFocusReleased:Connect(releasePointer)
+	local function bind(button,resolve)
+	 local function allowed(a)
+	  if not a or (a.UserInputType~=Enum.UserInputType.Touch and a.UserInputType~=Enum.UserInputType.MouseButton1) then return true end
+	  local box=button:FindFirstChild("Atalho") or button.Tecla
+	  if a.Position.X >= box.AbsolutePosition.X then return false end
+	  return button.Parent.Name~="Ajustes" or a.Position.Y < button.AbsolutePosition.Y+button.AbsoluteSize.Y*.52
+	 end
+	 button.InputBegan:Connect(function(a) if a.UserInputType~=Enum.UserInputType.MouseButton1 and a.UserInputType~=Enum.UserInputType.Touch then return end; local cmd=resolve(); if cmd and cmd.Name=="CmdReverso" and not held and allowed(a) then held,pointer=cmd,a; trigger(cmd,true) end end)
+	 button.Activated:Connect(function(a) if not allowed(a) then return end local cmd=resolve(); if cmd and cmd.Name~="CmdReverso" then trigger(cmd,true) end end)
+	end
+	for _,cmd in ipairs(main:GetDescendants()) do
+	 local id=cmd:GetAttribute("ComandoId")
+	 if id and cmd:FindFirstChild("Favoritar") and cmd:FindFirstChild("Atalho") then
+	  commands[id]=cmd; cmd.Favoritar.Activated:Connect(function() favorite(cmd) end)
+	  if id~="Pumpkin" then bind(cmd,function() return cmd end) end
+	  cmd:GetPropertyChangedSignal("BackgroundColor3"):Connect(draw); cmd.Titulo:GetPropertyChangedSignal("Text"):Connect(draw)
+	 end
+	end
+	local function codeFor(v)
+	 local digits={"Zero","One","Two","Three","Four","Five","Six","Seven","Eight","Nine"}
+	 if v:match("^[A-Z]$") then return Enum.KeyCode[v] end
+	 if v:match("^%d$") then return Enum.KeyCode[digits[tonumber(v)+1]] end
+	end
+	local keys,owners={},_G.HPX_Atalhos
+	local reserved={H=true,F=true,M=true}
+	local function setShortcut(cmd,raw)
+	 local value=(raw or ""):upper():match("^%s*(.-)%s*$"); local code=codeFor(value)
+	 if value~="" and not code then return false,"INVÁLIDA" end
+	 if code and (reserved[value] or (keys[code] and keys[code]~=cmd) or (owners[code.Name] and owners[code.Name]~="HPX_"..cmd.Name)) then return false,"USADA" end
+	 local old=codeFor(cmd:GetAttribute("Tecla") or "")
+	 if old then keys[old]=nil; if owners[old.Name]=="HPX_"..cmd.Name then owners[old.Name]=nil end end
+	 cmd:SetAttribute("Tecla",value); cmd.Atalho.Text=value
+	 if code then keys[code]=cmd; owners[code.Name]="HPX_"..cmd.Name end
+	 draw(); save(); return true
+	end
+	local function attachEditor(box,resolve)
+	 local editing,revision
+	 revision=0
+	 box.ClearTextOnFocus=false
+	 box.Focused:Connect(function()
+	  revision+=1
+	  editing=resolve()
+	  box.Text=editing and editing:GetAttribute("Tecla") or ""
+	  box.CursorPosition=#box.Text+1
+	  if box.Text~="" then box.SelectionStart=1 end
+	 end)
+	 box.FocusLost:Connect(function(enter,action)
+	  local cmd=resolve()
+	  if not cmd or cmd~=editing then draw() return end
+	  local old=cmd:GetAttribute("Tecla") or ""
+	  local value=box.Text:upper():match("^%s*(.-)%s*$")
+	  if (action and action.KeyCode==Enum.KeyCode.Escape) or value==old or (value=="" and not enter) then
+	   box.Text=old
+	   return
+	  end
+	  local ok,msg=setShortcut(cmd,value)
+	  if ok then box.Text=value return end
+	  box.Text=msg
+	  local token=revision
+	  task.delay(1.3,function()
+	   if token==revision and box.Parent and resolve()==cmd then box.Text=old end
+	  end)
+	 end)
+	end
+	for id,cmd in commands do
+	 attachEditor(cmd.Atalho,function() return cmd end)
+	 local loaded=saved.shortcuts and saved.shortcuts[id]
+	 if type(loaded)=="string" then setShortcut(cmd,loaded) end
+	end
+	for i=1,4 do
+	 local function resolve() return favorites[i] end
+	 bind(panel.Lista["Favorito"..i],resolve)
+	 attachEditor(slotKeys[i],resolve)
+	end
+	local byId={}; for id,cmd in pairs(commands) do byId[id]=cmd end
+	for _,id in ipairs(saved.favorites or {}) do local cmd=byId[id]; if cmd and #favorites<4 then table.insert(favorites,cmd); cmd:SetAttribute("Favorito",true) end end
+	draw()
+	loading=false
+	local function scrollify(o)
+	 if not o or not o:IsA("ScrollingFrame") then return end
+	 o.Active=true; o.ScrollingEnabled=true; o.ScrollingDirection=Enum.ScrollingDirection.Y; o.ScrollBarThickness=5; o.VerticalScrollBarInset=Enum.ScrollBarInset.Always; o.AutomaticCanvasSize=Enum.AutomaticSize.Y; o.CanvasSize=UDim2.fromOffset(0,0); o.ClipsDescendants=true
+	end
+	scrollify(main.Movimento:FindFirstChild("Acoes")); scrollify(main.Movimento:FindFirstChild("Ajustes")); scrollify(main.Jogadores:FindFirstChild("Comandos"))
+	scrollify(main.Jogos.RoVibes)
+	local heldKey
+	UIS.InputBegan:Connect(function(a,processed)
+	 if processed or UIS:GetFocusedTextBox() or a.UserInputType~=Enum.UserInputType.Keyboard then return end
+	 local cmd=keys[a.KeyCode]; if not cmd then return end
+	 if cmd==commands.Reverso then heldKey=a.KeyCode end; trigger(cmd,true)
+	end)
+	UIS.InputEnded:Connect(function(a) if heldKey and a.KeyCode==heldKey then trigger(commands.Reverso,false); heldKey=nil end end)
+	UIS.WindowFocusReleased:Connect(function() if heldKey then trigger(commands.Reverso,false); heldKey=nil end end)
 end
-local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.reverseButton.LocalScript
+local function JHRDG_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdReverso.AcaoReverso
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_reverseButton"]
+    script.Name = "AcaoReverso"
+    script.Parent = Converted["_CmdReverso"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -8046,113 +9664,90 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
     end
 
 	-- Versão independente, escrita para este painel.
-	-- LocalScript dentro do botão; TextButton/TextBox 'tecla' para o atalho.
-	
+	-- LocalScript dentro do botão; TextButton/TextBox 'Atalho' para o atalho.
+
 	local Players = game:GetService('Players')
 	local UIS = game:GetService('UserInputService')
 	local RunService = game:GetService('RunService')
-	
+
 	local player = Players.LocalPlayer
 	local button = script.Parent
-	local shortcut = button:FindFirstChild('tecla')
-		or button:FindFirstChild('keybutton')
-		or button:FindFirstChild('key')
-		or button.Parent:FindFirstChild('atalhotempoButton')
-	
+
 	assert(button:IsA('GuiButton'), 'Coloque este LocalScript dentro do botão.')
-	
+
 	local HISTORY_SECONDS = 30
 	local RECORD_FPS = 30
 	local REWIND_SPEED = 1
-	
+
 	-- Vazio: usa as animações que já existem no personagem.
 	local CUSTOM_WALK_ID = ''
-	
-	local OWNER = 'VoltarNoTempo'
+
 	local STEP = 1 / RECORD_FPS
 	local CAPACITY = math.ceil(HISTORY_SECONDS * RECORD_FPS) + 2
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	
+
+
 	-- cor original + cor enquanto estiver voltando
 	local COR_ORIGINAL = button.BackgroundColor3
 	local COR_REWIND = Color3.fromRGB(0, 170, 0)
-	
-	local rewinding, choosing, writing, destroyed = false, false, false, false
-	local key, character, humanoid, root, animator
-	
+
+	local rewinding, destroyed = false, false
+	local character, humanoid, root, animator
+
 	local history, first, count, clock, nextRecord =
 		table.create(CAPACITY), 1, 0, 0, 0
-	
+
 	local cursor, index, current, saved = 0, 0, nil, nil
-	
+
 	local activeTrack, activeId
 	local animationCache = {}
 	local connections = {}
 	local deathConnection
-	
+
 	local generation = 0
 	local walkId, jumpId, fallId
-	
+
 	---------------------------------------------------
 	-- CONEXÕES
 	---------------------------------------------------
-	
+
 	local function connect(signal, callback)
 		local connection = signal:Connect(callback)
 		table.insert(connections, connection)
 		return connection
 	end
-	
+
 	---------------------------------------------------
 	-- BOTÃO
 	---------------------------------------------------
-	
+
 	local function refreshButton()
 		button.BackgroundColor3 =
 			rewinding and COR_REWIND or COR_ORIGINAL
 	end
-	
+
 	---------------------------------------------------
 	-- TECLA
 	---------------------------------------------------
-	
-	local function label(text)
-		if shortcut
-			and (
-				shortcut:IsA('TextButton')
-					or shortcut:IsA('TextBox')
-					or shortcut:IsA('TextLabel')
-			) then
-	
-			writing = true
-			shortcut.Text = text
-			writing = false
-		end
-	end
-	
-	local function refreshKey()
-		label(key and key.Name or '-')
-	end
-	
+
+
 	---------------------------------------------------
 	-- HISTÓRICO
 	---------------------------------------------------
-	
+
 	local function physical(i)
 		return ((first + i - 2) % CAPACITY) + 1
 	end
-	
+
 	local function frame(i)
 		return history[physical(i)]
 	end
-	
+
 	local function clearHistory()
 		table.clear(history)
 		first, count, clock, nextRecord = 1, 0, 0, 0
 		current = nil
 	end
-	
+
 	local function push(value)
 		if count < CAPACITY then
 			count += 1
@@ -8162,123 +9757,123 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			first = first % CAPACITY + 1
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- ANIMAÇÕES
 	---------------------------------------------------
-	
+
 	local function stopVisual()
 		if activeTrack then
 			activeTrack:Stop(0.1)
 		end
-	
+
 		activeTrack, activeId = nil, nil
 	end
-	
+
 	local function clearAnimations()
 		stopVisual()
-	
+
 		for _, entry in pairs(animationCache) do
 			if entry.track then
 				entry.track:Destroy()
 			end
-	
+
 			entry.animation:Destroy()
 		end
-	
+
 		table.clear(animationCache)
 	end
-	
+
 	local function animationFrom(folderName)
 		local animate = character and character:FindFirstChild('Animate')
 		local folder = animate and animate:FindFirstChild(folderName)
 		local animation = folder and folder:FindFirstChildWhichIsA('Animation', true)
-	
+
 		return animation and animation.AnimationId or nil
 	end
-	
+
 	local function validId(id)
 		return type(id) == 'string'
 			and id:match('%d+')
 			and not id:match('^rbxassetid://0$')
 	end
-	
+
 	local function showAnimation(id, speed)
 		if not validId(id) or not animator then
 			stopVisual()
 			return
 		end
-	
+
 		if activeId == id and activeTrack and activeTrack.IsPlaying then
 			activeTrack:AdjustSpeed(speed)
 			return
 		end
-	
+
 		stopVisual()
-	
+
 		local entry = animationCache[id]
-	
+
 		if not entry then
 			local animation = Instance.new('Animation')
 			animation.AnimationId = id
-	
+
 			local ok, track = pcall(function()
 				return animator:LoadAnimation(animation)
 			end)
-	
+
 			entry = {
 				animation = animation,
 				track = ok and track or nil
 			}
-	
+
 			animationCache[id] = entry
-	
+
 			if not ok then
 				warn('[TEMPO] Não foi possível carregar animação:', id, track)
 			end
 		end
-	
+
 		if not entry.track then
 			return
 		end
-	
+
 		activeId, activeTrack = id, entry.track
-	
+
 		activeTrack.Priority = Enum.AnimationPriority.Action4
 		activeTrack.Looped = true
 		activeTrack:Play(0.1, 1, speed)
 	end
-	
+
 	local function recordedLocomotion()
 		if not animator then
 			return nil, 1
 		end
-	
+
 		local best, weight = nil, -1
-	
+
 		for _, track in ipairs(animator:GetPlayingAnimationTracks()) do
 			if track.Priority.Value <= Enum.AnimationPriority.Movement.Value
 				and track.WeightCurrent > weight
 				and track.Animation then
-	
+
 				best, weight = track, track.WeightCurrent
 			end
 		end
-	
+
 		if best then
 			return best.Animation.AnimationId, math.abs(best.Speed)
 		end
-	
+
 		return nil, 1
 	end
-	
+
 	---------------------------------------------------
 	-- GRAVAR
 	---------------------------------------------------
-	
+
 	local function record()
 		local id, speed = recordedLocomotion()
-	
+
 		push({
 			time = clock,
 			cf = root.CFrame,
@@ -8289,35 +9884,35 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			animation = id,
 			animationSpeed = speed
 		})
-	
+
 		while count > 1
 			and clock - frame(2).time > HISTORY_SECONDS do
-	
+
 			history[first] = nil
 			first = first % CAPACITY + 1
 			count -= 1
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- APLICAR VOLTA
 	---------------------------------------------------
-	
+
 	local function apply()
 		while index > 1 and frame(index).time > cursor do
 			index -= 1
 		end
-	
+
 		local a, b =
 			frame(index),
 			frame(math.min(index + 1, count))
-	
+
 		if not a or not b then
 			return
 		end
-	
+
 		local duration = b.time - a.time
-	
+
 		local alpha =
 			duration > 0
 			and math.clamp(
@@ -8326,36 +9921,36 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				1
 			)
 			or 0
-	
+
 		local selected =
 			alpha < 0.5 and a or b
-	
+
 		local cf =
 			a.cf:Lerp(b.cf, alpha)
-	
+
 		root.CFrame = cf
 		root.AssemblyLinearVelocity = Vector3.zero
 		root.AssemblyAngularVelocity = Vector3.zero
-	
+
 		current = current or {}
-	
+
 		current.time, current.cf = cursor, cf
-	
+
 		current.velocity =
 			a.velocity:Lerp(b.velocity, alpha)
-	
+
 		current.angular =
 			a.angular:Lerp(b.angular, alpha)
-	
+
 		current.state, current.grounded =
 			selected.state, selected.grounded
-	
+
 		current.animation, current.animationSpeed =
 			selected.animation, selected.animationSpeed
-	
+
 		local distance =
 			b.cf.Position - a.cf.Position
-	
+
 		local speed =
 			duration > 0
 			and Vector3.new(
@@ -8364,38 +9959,38 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				distance.Z
 			).Magnitude / duration
 			or 0
-	
+
 		if cursor <= frame(1).time then
 			stopVisual()
 			return
 		end
-	
+
 		if not selected.grounded then
-	
+
 			local id =
 				selected.state == Enum.HumanoidStateType.Jumping
 				and jumpId
 				or fallId
-	
+
 			showAnimation(id, 1)
-	
+
 		elseif speed > 0.5 then
-	
+
 			local id =
 				CUSTOM_WALK_ID ~= ''
 				and CUSTOM_WALK_ID
 				or selected.animation
 				or walkId
-	
+
 			local rhythm =
 				selected.animation
 				and selected.animationSpeed
 				or speed / 16
-	
+
 			if CUSTOM_WALK_ID ~= '' then
 				rhythm = speed / 16
 			end
-	
+
 			showAnimation(
 				id,
 				math.clamp(
@@ -8404,36 +9999,36 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					2.5
 				)
 			)
-	
+
 		else
 			stopVisual()
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- PARAR DE VOLTAR
 	---------------------------------------------------
-	
+
 	local function stop()
 		if not rewinding then
 			return
 		end
-	
+
 		rewinding = false
 		refreshButton()
-	
+
 		stopVisual()
-	
+
 		local keep =
 			math.clamp(index, 1, count)
-	
+
 		for i = count, keep + 1, -1 do
 			history[physical(i)] = nil
 		end
-	
+
 		count, clock, nextRecord =
 			keep, cursor, cursor + STEP
-	
+
 		if current then
 			if current.time > frame(count).time then
 				push(current)
@@ -8441,525 +10036,285 @@ local function RWIFIPA_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				history[physical(count)] = current
 			end
 		end
-	
+
 		if root and root.Parent and saved then
 			root.Anchored = saved.anchored
-	
+
 			if current and not root.Anchored then
 				root.AssemblyLinearVelocity = current.velocity
 				root.AssemblyAngularVelocity = current.angular
 			end
 		end
-	
+
 		if humanoid and humanoid.Parent and saved then
 			humanoid.AutoRotate = saved.autoRotate
-	
+
 			if current and humanoid.Health > 0 then
 				humanoid:ChangeState(current.state)
 			end
 		end
-	
+
 		if saved
 			and saved.animate
 			and saved.animate.Parent then
-	
+
 			saved.animate.Enabled =
 				saved.animateEnabled
 		end
-	
+
 		saved, current = nil, nil
 	end
-	
+
 	---------------------------------------------------
 	-- COMEÇAR A VOLTAR
 	---------------------------------------------------
-	
+
 	local function start()
 		if rewinding
 			or not root
 			or not root.Parent
 			or not humanoid
 			or humanoid.Health <= 0 then
-	
+
 			return
 		end
-	
+
 		if humanoid.SeatPart then
 			warn('[TEMPO] Saia do assento antes de usar.')
 			return
 		end
-	
+
 		if count < 2 then
 			warn('[TEMPO] Ande um pouco para gravar o caminho.')
 			return
 		end
-	
+
 		animator =
 			humanoid:FindFirstChildOfClass('Animator')
-	
+
 		if not animator then
 			warn('[TEMPO] Animator não encontrado.')
 			return
 		end
-	
+
 		walkId =
 			animationFrom('walk')
 			or animationFrom('run')
-	
+
 		jumpId, fallId =
 			animationFrom('jump'),
 			animationFrom('fall')
-	
+
 		local animate =
 			character:FindFirstChild('Animate')
-	
+
 		if not animate
 			or not animate:IsA('LocalScript') then
-	
+
 			animate = nil
 		end
-	
+
 		saved = {
 			anchored = root.Anchored,
 			autoRotate = humanoid.AutoRotate,
 			animate = animate,
 			animateEnabled = animate and animate.Enabled
 		}
-	
+
 		if animate then
 			animate.Enabled = false
 		end
-	
+
 		for _, track in ipairs(animator:GetPlayingAnimationTracks()) do
 			if track.Priority.Value <= Enum.AnimationPriority.Movement.Value then
 				track:Stop(0.1)
 			end
 		end
-	
+
 		cursor, index, current =
 			frame(count).time,
 			count,
 			nil
-	
+
 		rewinding = true
-	
+
 		refreshButton()
-	
+
 		root.Anchored = true
 		humanoid.AutoRotate = false
-	
+
 		apply()
 	end
-	
+
 	---------------------------------------------------
 	-- PERSONAGEM
 	---------------------------------------------------
-	
+
 	local function setup(newCharacter)
 		generation += 1
-	
+
 		local version = generation
-	
+
 		stop()
 		clearAnimations()
 		clearHistory()
-	
+
 		if deathConnection then
 			deathConnection:Disconnect()
 			deathConnection = nil
 		end
-	
+
 		character, humanoid, root, animator =
 			nil, nil, nil, nil
-	
+
 		local h =
 			newCharacter:WaitForChild('Humanoid', 10)
-	
+
 		local r =
 			newCharacter:WaitForChild('HumanoidRootPart', 10)
-	
+
 		if destroyed
 			or version ~= generation
 			or player.Character ~= newCharacter
 			or not h
 			or not r then
-	
+
 			return
 		end
-	
+
 		character, humanoid, root =
 			newCharacter, h, r
-	
+
 		animator =
 			h:FindFirstChildOfClass('Animator')
-	
+
 		deathConnection =
 			h.Died:Connect(function()
 				stop()
 				clearHistory()
 			end)
 	end
-	
+
 	connect(player.CharacterAdded, setup)
-	
+
 	connect(player.CharacterRemoving, function(old)
 		if old ~= character then
 			return
 		end
-	
+
 		generation += 1
-	
+
 		stop()
 		clearAnimations()
 		clearHistory()
-	
+
 		if deathConnection then
 			deathConnection:Disconnect()
 			deathConnection = nil
 		end
-	
+
 		character, humanoid, root, animator =
 			nil, nil, nil, nil
 	end)
-	
+
 	---------------------------------------------------
 	-- SISTEMA DE ATALHO
 	---------------------------------------------------
-	
-	local function teclaValida(code)
-		if not code
-			or code == Enum.KeyCode.Unknown then
-	
-			return false
-		end
-	
-		local nome = code.Name
-	
-		-- somente uma letra ou número
-		if #nome ~= 1 then
-			return false
-		end
-	
-		local n = string.byte(nome)
-	
-		return (n >= 48 and n <= 57)
-			or (n >= 65 and n <= 90)
-	end
-	
-	local function assign(code)
-		if not teclaValida(code) then
-			refreshKey()
-			return
-		end
-	
-		local owner =
-			_G.HPX_Atalhos[code.Name]
-	
-		choosing = false
-	
-		-- tecla usada em outro botão
-		if owner and owner ~= OWNER then
-	
-			label('USADA')
-	
-			task.delay(1.2, function()
-				if not destroyed
-					and not choosing then
-	
-					refreshKey()
-				end
-			end)
-	
-			-- Desfoca mesmo se a tecla estiver ocupada.
-			if shortcut and shortcut:IsA('TextBox') and shortcut:IsFocused() then
-				shortcut:ReleaseFocus()
-			end
-			return
-		end
-	
-		stop()
-	
-		-- libera tecla antiga
-		if key
-			and _G.HPX_Atalhos[key.Name] == OWNER then
-	
-			_G.HPX_Atalhos[key.Name] = nil
-		end
-	
-		key = code
-	
-		_G.HPX_Atalhos[key.Name] = OWNER
-	
-		refreshKey()
-	
-		-- Mesmo comportamento do botao Correr: salvou, sai do TextBox.
-		if shortcut and shortcut:IsA('TextBox') and shortcut:IsFocused() then
-			shortcut:ReleaseFocus()
-		end
-	end
-	
-	---------------------------------------------------
-	-- CAMPO DA TECLA
-	---------------------------------------------------
-	
-	if shortcut and shortcut:IsA('TextButton') then
-	
-		connect(shortcut.Activated, function()
-			stop()
-			choosing = true
-			label('...')
-		end)
-	
-	elseif shortcut and shortcut:IsA('TextBox') then
-	
-		shortcut.TextEditable = true
-		shortcut.ClearTextOnFocus = false
-	
-		-- Ao clicar, prepara o campo para uma nova letra imediatamente.
-		connect(shortcut.Focused, function()
-			stop()
-			choosing = true
-			writing = true
-			shortcut.Text = ''
-			writing = false
-		end)
-	
-		-- NÃO DEIXA DIGITAR MAIS DE UMA TECLA
-		connect(
-			shortcut:GetPropertyChangedSignal('Text'),
-			function()
-	
-				if writing then
-					return
-				end
-	
-				local texto =
-					string.upper(shortcut.Text or '')
-	
-				local primeiro =
-					texto:sub(1, 1)
-	
-				writing = true
-				shortcut.Text = primeiro
-				writing = false
-	
-				if primeiro == '' then
-					return
-				end
-	
-				local n =
-					string.byte(primeiro)
-	
-				-- apenas A-Z e 0-9
-				if not (
-					(n >= 48 and n <= 57)
-						or
-						(n >= 65 and n <= 90)
-					) then
-	
-					writing = true
-					shortcut.Text = ''
-					writing = false
-	
-					return
-				end
-	
-				local code =
-					Enum.KeyCode[primeiro]
-	
-				if code then
-					assign(code)
-				end
-			end
-		)
-	
-		connect(shortcut.FocusLost, function()
-			choosing = false
-			if not writing then
-				refreshKey()
-			end
-		end)
-	
-	else
-	
-		warn(
-			'[TEMPO] Falta TextButton ou TextBox chamado tecla.'
-		)
-	
-	end
-	
-	---------------------------------------------------
-	-- SEGURAR BOTÃO = VOLTAR
-	---------------------------------------------------
-	
-	connect(button.InputBegan, function(input)
-	
-		-- Clicar no campo do atalho nao inicia o rewind.
-		if shortcut and shortcut:IsA('GuiObject') and shortcut.Visible then
-			local pos, size = shortcut.AbsolutePosition, shortcut.AbsoluteSize
-			local mouse = input.Position
-			if mouse.X >= pos.X and mouse.X <= pos.X + size.X
-				and mouse.Y >= pos.Y and mouse.Y <= pos.Y + size.Y then
-				return
-			end
-		end
-	
-		if input.UserInputType == Enum.UserInputType.MouseButton1
-			or input.UserInputType == Enum.UserInputType.Touch then
-	
-			start()
-		end
+
+	connect(button.Executar.Event, function(pressed)
+	 if pressed then start() else stop() end
 	end)
-	
-	---------------------------------------------------
-	-- SOLTAR BOTÃO = PARAR
-	---------------------------------------------------
-	
-	connect(button.InputEnded, function(input)
-	
-		if input.UserInputType == Enum.UserInputType.MouseButton1
-			or input.UserInputType == Enum.UserInputType.Touch then
-	
-			stop()
-		end
-	end)
-	
-	---------------------------------------------------
-	-- SEGURAR TECLA = VOLTAR
-	---------------------------------------------------
-	
-	connect(UIS.InputBegan, function(input, processed)
-	
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-	
-		if choosing then
-			if not UIS:GetFocusedTextBox() then
-				assign(input.KeyCode)
-			end
-	
-			return
-		end
-	
-		if not processed
-			and not UIS:GetFocusedTextBox()
-			and key == input.KeyCode then
-	
-			start()
-		end
-	end)
-	
-	---------------------------------------------------
-	-- SOLTAR TECLA = PARAR
-	---------------------------------------------------
-	
-	connect(UIS.InputEnded, function(input)
-	
-		if input.UserInputType == Enum.UserInputType.Keyboard
-			and key == input.KeyCode then
-	
-			stop()
-		end
-	end)
-	
 	connect(UIS.WindowFocusReleased, stop)
 	connect(UIS.TextBoxFocused, stop)
-	
+
 	---------------------------------------------------
 	-- VOLTAR NO TEMPO
 	---------------------------------------------------
-	
+
 	connect(RunService.PreSimulation, function(dt)
-	
+
 		if not rewinding then
 			return
 		end
-	
+
 		if not root
 			or not root.Parent
 			or humanoid.Health <= 0 then
-	
+
 			stop()
 			return
 		end
-	
+
 		cursor =
 			math.max(
 				frame(1).time,
 				cursor - dt * REWIND_SPEED
 			)
-	
+
 		apply()
 	end)
-	
+
 	---------------------------------------------------
 	-- GRAVAÇÃO AUTOMÁTICA
 	---------------------------------------------------
-	
+
 	connect(RunService.PostSimulation, function(dt)
-	
+
 		-- agora não precisa clicar para ativar a gravação
 		if rewinding
 			or not root
 			or not root.Parent
 			or humanoid.Health <= 0 then
-	
+
 			return
 		end
-	
+
 		clock += dt
-	
+
 		if clock >= nextRecord then
 			nextRecord = clock + STEP
 			record()
 		end
 	end)
-	
+
 	---------------------------------------------------
 	-- DESTRUIR
 	---------------------------------------------------
-	
+
 	script.Destroying:Connect(function()
-	
+
 		destroyed = true
 		generation += 1
-	
+
 		stop()
 		clearAnimations()
-	
+
 		if deathConnection then
 			deathConnection:Disconnect()
 		end
-	
+
 		for _, connection in ipairs(connections) do
 			connection:Disconnect()
 		end
-	
-		if key
-			and _G.HPX_Atalhos[key.Name] == OWNER then
-	
-			_G.HPX_Atalhos[key.Name] = nil
-		end
-	
+
+
 		table.clear(history)
 	end)
-	
+
 	---------------------------------------------------
 	-- INICIAR
 	---------------------------------------------------
-	
-	refreshKey()
+
 	refreshButton()
-	
+
 	if player.Character then
 		task.spawn(setup, player.Character)
 	end
 end
-local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.clicktpButton.LocalScript
+local function SATMDJU_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdCliqueTP.AcaoCliqueTP
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_clicktpButton"]
+    script.Name = "AcaoCliqueTP"
+    script.Parent = Converted["_CmdCliqueTP"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -8969,536 +10324,222 @@ local function HGEXCQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
         return req(obj)
     end
 
-	
+
 	local Players = game:GetService("Players")
 	local UserInputService = game:GetService("UserInputService")
-	
+
 	local player = Players.LocalPlayer
 	local playerGui = player:WaitForChild("PlayerGui")
 	local mouse = player:GetMouse()
-	
+
 	---------------------------------------------------
 	-- SISTEMA GLOBAL DE ATALHOS
 	---------------------------------------------------
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	
-	local OWNER = "ClickTP"
-	
+
+
+
+
+
 	---------------------------------------------------
 	-- REFERÊNCIAS
 	---------------------------------------------------
-	
+
 	local clickTpButton = script.Parent
 	local moviFrame = clickTpButton.Parent
-	
+
 	local mainFrame =
 		clickTpButton:FindFirstAncestor("mainFrame")
-	
-	local atalhoButton =
-		moviFrame:FindFirstChild("atalhotpButton")
-		or clickTpButton:FindFirstChild("keybutton")
-		or clickTpButton:FindFirstChild("key")
-		or clickTpButton:FindFirstChild("tecla")
-	
+
+
 	---------------------------------------------------
 	-- VARIÁVEIS
 	---------------------------------------------------
-	
+
 	local clickTpAtivado = false
-	local escolhendoTecla = false
-	local teclaAtalho = nil
-	local atualizandoTextoTecla = false
-	local avisoNumero = 0
-	
+
 	---------------------------------------------------
 	-- CORES
 	---------------------------------------------------
-	
+
 	local corOriginal = clickTpButton.BackgroundColor3
 	local corAtiva = Color3.fromRGB(0, 170, 0)
-	
+
 	---------------------------------------------------
 	-- ATUALIZAR BOTÃO
 	---------------------------------------------------
-	
+
 	local function atualizarBotao()
-	
+
 		if clickTpAtivado then
 			clickTpButton.BackgroundColor3 = corAtiva
 		else
 			clickTpButton.BackgroundColor3 = corOriginal
 		end
-	
+
 	end
-	
+
 	---------------------------------------------------
 	-- ATUALIZAR TEXTO DA TECLA
 	---------------------------------------------------
-	
-	local function atualizarAtalho()
-	
-		if not atalhoButton then
-			return
-		end
-	
-		atualizandoTextoTecla = true
-	
-		atalhoButton.Text =
-			teclaAtalho and teclaAtalho.Name or "-"
-	
-		atualizandoTextoTecla = false
-	
-	end
-	
-	---------------------------------------------------
-	-- VALIDAR TECLA
-	---------------------------------------------------
-	
-	local function obterTeclaDoTexto(texto)
-	
-		if type(texto) ~= "string" then
-			return nil
-		end
-	
-		local nome = string.upper(texto)
-	
-		if #nome ~= 1 then
-			return nil
-		end
-	
-		local codigo = string.byte(nome)
-	
-		if not (
-			(codigo >= 48 and codigo <= 57)
-				or (codigo >= 65 and codigo <= 90)
-			) then
-			return nil
-		end
-	
-		return Enum.KeyCode[nome]
-	
-	end
-	
-	---------------------------------------------------
-	-- MOSTRAR TECLA USADA
-	---------------------------------------------------
-	
-	local function mostrarTeclaUsada()
-	
-		if not atalhoButton then
-			return
-		end
-	
-		avisoNumero += 1
-		local avisoAtual = avisoNumero
-	
-		atualizandoTextoTecla = true
-		atalhoButton.Text = "USADA"
-		atualizandoTextoTecla = false
-	
-		task.delay(1.2, function()
-	
-			if avisoAtual ~= avisoNumero then
-				return
-			end
-	
-			if not atalhoButton.Parent then
-				return
-			end
-	
-			atualizarAtalho()
-	
-		end)
-	
-	end
-	
-	---------------------------------------------------
-	-- DEFINIR TECLA
-	---------------------------------------------------
-	
-	local function definirTecla(keyCode)
-	
-		if not keyCode
-			or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-	
-		local nome = keyCode.Name
-	
-		---------------------------------------------------
-		-- APENAS A-Z E 0-9
-		---------------------------------------------------
-	
-		if obterTeclaDoTexto(nome) ~= keyCode then
-			return false
-		end
-	
-		---------------------------------------------------
-		-- VERIFICAR TECLA OCUPADA
-		---------------------------------------------------
-	
-		local dono = _G.HPX_Atalhos[nome]
-	
-		if dono and dono ~= OWNER then
-	
-			escolhendoTecla = false
-			mostrarTeclaUsada()
-	
-			return false
-		end
-	
-		---------------------------------------------------
-		-- REMOVER TECLA ANTIGA
-		---------------------------------------------------
-	
-		if teclaAtalho then
-	
-			local nomeAntigo = teclaAtalho.Name
-	
-			if _G.HPX_Atalhos[nomeAntigo] == OWNER then
-	
-				_G.HPX_Atalhos[nomeAntigo] = nil
-	
-			end
-	
-		end
-	
-		---------------------------------------------------
-		-- REGISTRAR NOVA TECLA
-		---------------------------------------------------
-	
-		teclaAtalho = keyCode
-		_G.HPX_Atalhos[nome] = OWNER
-	
-		escolhendoTecla = false
-		avisoNumero += 1
-	
-		atualizarAtalho()
-	
-		if atalhoButton
-			and atalhoButton:IsA("TextBox")
-			and atalhoButton:IsFocused() then
-	
-			atalhoButton:ReleaseFocus()
-	
-		end
-	
-		return true
-	
-	end
-	
-	---------------------------------------------------
-	-- ATIVAR / DESATIVAR CLICK TP
-	---------------------------------------------------
-	
+
 	local function alternarClickTP()
-	
+
 		clickTpAtivado = not clickTpAtivado
-	
+
 		atualizarBotao()
-	
+
 	end
-	
+
 	---------------------------------------------------
 	-- BOTÃO CLICK TP
 	---------------------------------------------------
-	
-	clickTpButton.MouseButton1Click:Connect(function()
-	
+
+	clickTpButton.Executar.Event:Connect(function()
+
 		alternarClickTP()
-	
+
 	end)
-	
-	---------------------------------------------------
-	-- CAMPO DE ATALHO
-	---------------------------------------------------
-	
-	if atalhoButton then
-	
-		---------------------------------------------------
-		-- TEXTBOX
-		---------------------------------------------------
-	
-		if atalhoButton:IsA("TextBox") then
-	
-			atalhoButton.TextEditable = true
-			atalhoButton.ClearTextOnFocus = false
-	
-			atalhoButton:GetPropertyChangedSignal("Text"):Connect(function()
-	
-				if atualizandoTextoTecla then
-					return
-				end
-	
-				local texto = atalhoButton.Text or ""
-	
-				local primeiroCaractere =
-					string.upper(texto:sub(1, 1))
-	
-				local tecla =
-					obterTeclaDoTexto(primeiroCaractere)
-	
-				atualizandoTextoTecla = true
-	
-				atalhoButton.Text =
-					tecla and primeiroCaractere or ""
-	
-				atualizandoTextoTecla = false
-	
-				if tecla then
-					definirTecla(tecla)
-				end
-	
-			end)
-	
-			atalhoButton.FocusLost:Connect(function()
-	
-				if atalhoButton.Text ~= "USADA" then
-					atualizarAtalho()
-				end
-	
-			end)
-	
-			---------------------------------------------------
-			-- TEXTBUTTON
-			---------------------------------------------------
-	
-		elseif atalhoButton:IsA("TextButton") then
-	
-			atalhoButton.MouseButton1Click:Connect(function()
-	
-				escolhendoTecla = true
-	
-				atalhoButton.Text = "..."
-	
-			end)
-	
-		end
-	
-	end
-	
-	---------------------------------------------------
-	-- SISTEMA DE TECLADO
-	---------------------------------------------------
-	
-	UserInputService.InputBegan:Connect(function(input, gameProcessed)
-	
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-	
-		---------------------------------------------------
-		-- ESCOLHER NOVA TECLA
-		---------------------------------------------------
-	
-		if escolhendoTecla then
-	
-			if input.KeyCode == Enum.KeyCode.Escape then
-	
-				escolhendoTecla = false
-				atualizarAtalho()
-	
-				return
-			end
-	
-			local teclaNova =
-				obterTeclaDoTexto(input.KeyCode.Name)
-	
-			if teclaNova then
-				definirTecla(teclaNova)
-			end
-	
-			return
-		end
-	
-		---------------------------------------------------
-		-- NÃO ATIVAR ENQUANTO DIGITA
-		---------------------------------------------------
-	
-		if gameProcessed then
-			return
-		end
-	
-		if UserInputService:GetFocusedTextBox() then
-			return
-		end
-	
-		---------------------------------------------------
-		-- ATIVAR / DESATIVAR PELO ATALHO
-		---------------------------------------------------
-	
-		if teclaAtalho
-			and input.KeyCode == teclaAtalho
-			and _G.HPX_Atalhos[teclaAtalho.Name] == OWNER then
-	
-			alternarClickTP()
-	
-		end
-	
-	end)
-	
-	---------------------------------------------------
-	-- DETECTAR CLIQUES NA INTERFACE
-	---------------------------------------------------
-	
 	local function clicouNaInterface()
-	
+
 		local posicao = UserInputService:GetMouseLocation()
-	
+
 		-- CORRIGIDO:
 		-- GetGuiObjectsAtPosition pertence ao PlayerGui,
 		-- não ao GuiService.
-	
+
 		local objetos = playerGui:GetGuiObjectsAtPosition(
 			posicao.X,
 			posicao.Y
 		)
-	
+
 		for _, objeto in ipairs(objetos) do
-	
+
 			if objeto.Visible then
-	
+
 				---------------------------------------------------
 				-- IGNORAR CLIQUES DENTRO DO PAINEL HPX
 				---------------------------------------------------
-	
+
 				if mainFrame then
-	
+
 					if objeto == mainFrame
 						or objeto:IsDescendantOf(mainFrame) then
-	
+
 						return true
-	
+
 					end
-	
+
 				end
-	
+
 				---------------------------------------------------
 				-- IGNORAR CLIQUES NO CLICK TP
 				---------------------------------------------------
-	
+
 				if objeto == clickTpButton
 					or objeto:IsDescendantOf(clickTpButton) then
-	
+
 					return true
-	
+
 				end
-	
+
 				---------------------------------------------------
 				-- IGNORAR OUTROS ELEMENTOS INTERATIVOS
 				---------------------------------------------------
-	
+
 				if objeto:IsA("GuiButton")
 					or objeto:IsA("TextBox")
 					or objeto.Active then
-	
+
 					return true
-	
+
 				end
-	
+
 			end
-	
+
 		end
-	
+
 		return false
-	
+
 	end
-	
+
 	---------------------------------------------------
 	-- CLICK TELEPORT ORIGINAL
 	---------------------------------------------------
-	
+
 	mouse.Button1Down:Connect(function()
-	
+
 		if not clickTpAtivado then
 			return
 		end
-	
+
 		---------------------------------------------------
 		-- IGNORAR DIGITAÇÃO
 		---------------------------------------------------
-	
+
 		if UserInputService:GetFocusedTextBox() then
 			return
 		end
-	
+
 		---------------------------------------------------
 		-- NÃO TELEPORTAR AO CLICAR NA GUI
 		---------------------------------------------------
-	
+
 		if clicouNaInterface() then
 			return
 		end
-	
+
 		---------------------------------------------------
 		-- PERSONAGEM
 		---------------------------------------------------
-	
+
 		local character = player.Character
-	
+
 		if not character then
 			return
 		end
-	
+
 		local root =
 			character:FindFirstChild("HumanoidRootPart")
-	
+
 		if not root then
 			return
 		end
-	
+
 		---------------------------------------------------
 		-- POSIÇÃO DO MOUSE
 		---------------------------------------------------
-	
+
 		local hit = mouse.Hit
-	
+
 		if not hit then
 			return
 		end
-	
+
 		local pos = hit.Position
-	
+
 		---------------------------------------------------
 		-- TELEPORTAR
 		---------------------------------------------------
-	
+
 		root.CFrame = CFrame.new(
 			pos.X,
 			pos.Y + 3,
 			pos.Z
 		)
-	
+
 	end)
-	
+
 	---------------------------------------------------
 	-- LIMPEZA
 	---------------------------------------------------
-	
-	script.Destroying:Connect(function()
-	
-		if teclaAtalho
-			and _G.HPX_Atalhos[teclaAtalho.Name] == OWNER then
-	
-			_G.HPX_Atalhos[teclaAtalho.Name] = nil
-	
-		end
-	
-	end)
-	
-	---------------------------------------------------
-	-- INICIAR
-	---------------------------------------------------
-	
+
 	atualizarBotao()
-	atualizarAtalho()
-	
+
 end
-local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.EspButton.LocalScript
+local function PCZZ_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdEspiao.AcaoEspiao
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_EspButton"]
+    script.Name = "AcaoEspiao"
+    script.Parent = Converted["_CmdEspiao"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -9510,216 +10551,128 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 
 	-- ESP + Atalho sem tecla repetida
 	-- Coloque este LocalScript dentro do EspButton
-	
+
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
 	local UserInputService = game:GetService("UserInputService")
-	
+
 	local player = Players.LocalPlayer
 	local camera = workspace.CurrentCamera
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	
+
+
+
 	---------------------------------------------------
 	-- REFERÊNCIAS
 	---------------------------------------------------
-	
+
 	local espButton = script.Parent
 	local movi = espButton.Parent
-	local bindButton = espButton:FindFirstChild("keybutton")
-		or espButton:FindFirstChild("key")
-		or espButton:FindFirstChild("tecla")
-		or movi:FindFirstChild("BindButton")
-	
+
 	---------------------------------------------------
 	-- VARIÁVEIS
 	---------------------------------------------------
-	
+
 	local espAtivo = false
-	local teclaAtual = nil
-	local escolhendoTecla = false
-	local atualizandoTextoTecla = false
-	
+
 	local gui
 	local markers = {}
 	local renderConnection
-	
+
 	---------------------------------------------------
 	-- CONFIGURAÇÕES
 	---------------------------------------------------
-	
+
 	local MARKER_SIZE = 24
 	local ALTURA_ACIMA_DA_CABECA = 1.1
-	
+
 	local DISTANCIA_TRANSPARENTE = 8
 	local DISTANCIA_MAXIMA = 120
-	
+
 	---------------------------------------------------
 	-- COR ORIGINAL DO BOTÃO
 	---------------------------------------------------
-	
+
 	local corOriginal = espButton.BackgroundColor3
 	local corAtiva = Color3.fromRGB(0, 170, 0)
-	
+
 	---------------------------------------------------
 	-- BOTÕES
 	---------------------------------------------------
-	
+
 	local function atualizarBotoes()
-	
+
 		-- Não altera mais o texto do botão,
 		-- porque você já tem um Label com o nome.
-	
+
 		if espAtivo then
 			espButton.BackgroundColor3 = corAtiva
 		else
 			espButton.BackgroundColor3 = corOriginal
 		end
-	
-		if bindButton and (bindButton:IsA("TextButton") or bindButton:IsA("TextLabel")) then
-			if teclaAtual then
-				bindButton.Text = teclaAtual.Name
-			else
-				bindButton.Text = "-"
-			end
-	
-		elseif bindButton and bindButton:IsA("TextBox") then
-			if teclaAtual then
-				atualizandoTextoTecla = true
-				bindButton.Text = teclaAtual.Name
-				atualizandoTextoTecla = false
-			else
-				atualizandoTextoTecla = true
-				bindButton.Text = "-"
-				atualizandoTextoTecla = false
-			end
-		end
+
 	end
-	
-	local function obterTeclaDoTexto(texto)
-		if type(texto) ~= "string" or texto == "" then
-			return nil
-		end
-	
-		local letra = string.upper(texto:sub(1, 1))
-	
-		if #letra ~= 1 then
-			return nil
-		end
-	
-		local codigo = string.byte(letra)
-	
-		if (codigo >= 48 and codigo <= 57)
-			or (codigo >= 65 and codigo <= 90) then
-	
-			return Enum.KeyCode[letra]
-		end
-	
-		return nil
-	end
-	
-	local function confirmarTecla(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then return false end
-		local nome = keyCode.Name
-		if not nome:match("^[A-Z0-9]$") then return false end
-	
-		local dono = _G.HPX_Atalhos[nome]
-		if dono and dono ~= "ESP" then
-			escolhendoTecla = false
-			if bindButton and bindButton:IsA("TextBox") and bindButton:IsFocused() then
-				bindButton:ReleaseFocus()
-			end
-			if bindButton then
-				atualizandoTextoTecla = true
-				bindButton.Text = "USADA"
-				atualizandoTextoTecla = false
-			end
-			task.delay(1.2, function()
-				if espButton.Parent then atualizarBotoes() end
-			end)
-			return false
-		end
-	
-		if teclaAtual and _G.HPX_Atalhos[teclaAtual.Name] == "ESP" then
-			_G.HPX_Atalhos[teclaAtual.Name] = nil
-		end
-		teclaAtual = keyCode
-		_G.HPX_Atalhos[nome] = "ESP"
-		escolhendoTecla = false
-		atualizarBotoes()
-	
-		-- Solta o campo imediatamente: o proximo Z liga o ESP.
-		if bindButton and bindButton:IsA("TextBox") and bindButton:IsFocused() then
-			bindButton:ReleaseFocus()
-		end
-		return true
-	end
-	
-	---------------------------------------------------
-	-- CRIAR MARKER
-	---------------------------------------------------
-	
+
 	local function criarMarker(p)
-	
+
 		if p == player then
 			return
 		end
-	
+
 		if markers[p] then
 			return
 		end
-	
+
 		if not gui then
 			return
 		end
-	
+
 		local btn = Instance.new("ImageButton")
-	
+
 		btn.Name = "ESP_" .. p.Name
-	
+
 		btn.Size = UDim2.new(
 			0,
 			MARKER_SIZE,
 			0,
 			MARKER_SIZE
 		)
-	
+
 		btn.AnchorPoint = Vector2.new(0.5, 0.5)
-	
+
 		btn.BackgroundColor3 = Color3.fromRGB(47, 47, 71)
 		btn.BorderSizePixel = 0
-	
+
 		btn.Visible = false
-	
+
 		btn.Parent = gui
-	
+
 		local corner = Instance.new("UICorner")
-	
+
 		corner.CornerRadius = UDim.new(1, 0)
 		corner.Parent = btn
-	
+
 		local stroke = Instance.new("UIStroke")
-	
+
 		stroke.Thickness = 2
 		stroke.Color = Color3.fromRGB(164, 164, 188)
 		stroke.Parent = btn
-	
+
 		btn.Image =
 			"https://www.roblox.com/headshot-thumbnail/image?userId="
 			.. p.UserId
 			.. "&width=420&height=420&format=png"
-	
+
 		markers[p] = btn
-	
+
 		btn.MouseButton1Click:Connect(function()
-	
+
 			local myChar = player.Character
 			local target = p.Character
-	
+
 			if myChar
 				and target
 				and target:FindFirstChild("HumanoidRootPart") then
-	
+
 				myChar:PivotTo(
 					target.HumanoidRootPart.CFrame
 						+ Vector3.new(2, 0, 0)
@@ -9727,15 +10680,15 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			end
 		end)
 	end
-	
+
 	---------------------------------------------------
 	-- PEGAR POSIÇÃO ACIMA DA CABEÇA
 	---------------------------------------------------
-	
+
 	local function getPosicaoAcimaDaCabeca(char)
-	
+
 		local head = char:FindFirstChild("Head")
-	
+
 		if head then
 			return head.Position
 				+ Vector3.new(
@@ -9744,9 +10697,9 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 					0
 				)
 		end
-	
+
 		local cf, size = char:GetBoundingBox()
-	
+
 		return cf.Position
 			+ Vector3.new(
 				0,
@@ -9754,77 +10707,77 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 				0
 			)
 	end
-	
+
 	---------------------------------------------------
 	-- LIGAR ESP
 	---------------------------------------------------
-	
+
 	local function ligarESP()
-	
+
 		if gui then
 			return
 		end
-	
+
 		gui = Instance.new("ScreenGui")
-	
+
 		gui.Name = "ESP_Gui"
 		gui.ResetOnSpawn = false
 		gui.IgnoreGuiInset = true
-	
+
 		gui.Parent = player:WaitForChild("PlayerGui")
-	
+
 		for _, p in pairs(Players:GetPlayers()) do
 			criarMarker(p)
 		end
-	
+
 		renderConnection = RunService.RenderStepped:Connect(function()
-	
+
 			camera = workspace.CurrentCamera
-	
+
 			local myChar = player.Character
 			local myRoot =
 				myChar
 				and myChar:FindFirstChild("HumanoidRootPart")
-	
+
 			for p, btn in pairs(markers) do
-	
+
 				local char = p.Character
 				local root =
 					char
 					and char:FindFirstChild("HumanoidRootPart")
-	
+
 				if char and root and myRoot then
-	
+
 					local worldPos =
 						getPosicaoAcimaDaCabeca(char)
-	
+
 					local screenPos, onScreen =
 						camera:WorldToViewportPoint(worldPos)
-	
+
 					if onScreen and screenPos.Z > 0 then
-	
+
 						btn.Visible = true
-	
+
 						btn.Position =
 							UDim2.fromOffset(
 								screenPos.X,
 								screenPos.Y
 							)
-	
+
 						local dist =
 							(
 								myRoot.Position
 								- root.Position
 							).Magnitude
-	
+
 						local transparencia
-	
+
 						if dist <= DISTANCIA_TRANSPARENTE then
-	
+
 							transparencia = 0.92
-	
+
 						else
-	
+
 							transparencia =
 								math.clamp(
 									1
@@ -9836,181 +10789,114 @@ local function IGECIM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 									0.92
 								)
 						end
-	
+
 						btn.ImageTransparency =
 							transparencia
-	
+
 						btn.BackgroundTransparency =
 							transparencia
-	
+
 						local stroke =
 							btn:FindFirstChildOfClass("UIStroke")
-	
+
 						if stroke then
 							stroke.Transparency =
 								transparencia
 						end
-	
+
 					else
-	
+
 						btn.Visible = false
 					end
-	
+
 				else
-	
+
 					btn.Visible = false
 				end
 			end
 		end)
 	end
-	
+
 	---------------------------------------------------
 	-- DESLIGAR ESP
 	---------------------------------------------------
-	
+
 	local function desligarESP()
-	
+
 		if renderConnection then
 			renderConnection:Disconnect()
 			renderConnection = nil
 		end
-	
+
 		for _, btn in pairs(markers) do
 			btn:Destroy()
 		end
-	
+
 		markers = {}
-	
+
 		if gui then
 			gui:Destroy()
 			gui = nil
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- TOGGLE ESP
 	---------------------------------------------------
-	
+
 	local function toggleESP()
-	
+
 		espAtivo = not espAtivo
-	
+
 		if espAtivo then
 			ligarESP()
 		else
 			desligarESP()
 		end
-	
+
 		atualizarBotoes()
 	end
-	
+
 	---------------------------------------------------
 	-- BOTÃO ESP
 	---------------------------------------------------
-	
-	espButton.MouseButton1Click:Connect(function()
-	
+
+	espButton.Executar.Event:Connect(function()
+
 		toggleESP()
-	
+
 	end)
-	
-	---------------------------------------------------
-	-- BOTÃO ATALHO - IGUAL AO BOTÃO CORRER
-	---------------------------------------------------
-	
-	if bindButton and bindButton:IsA("TextBox") then
-		bindButton.ClearTextOnFocus = false
-		bindButton.TextEditable = true
-	
-		bindButton.Focused:Connect(function()
-			escolhendoTecla = true
-			atualizandoTextoTecla = true
-			bindButton.Text = ""
-			atualizandoTextoTecla = false
-		end)
-	
-		bindButton:GetPropertyChangedSignal("Text"):Connect(function()
-			if atualizandoTextoTecla then return end
-			local letra = (bindButton.Text or ""):upper():sub(1,1)
-			local novaTecla = obterTeclaDoTexto(letra)
-			atualizandoTextoTecla = true
-			bindButton.Text = novaTecla and letra or ""
-			atualizandoTextoTecla = false
-			if novaTecla then confirmarTecla(novaTecla) end
-		end)
-	
-		bindButton.FocusLost:Connect(function()
-			escolhendoTecla = false
-			-- Evita apagar USADA antes da mensagem terminar
-			if bindButton.Text ~= "USADA" then atualizarBotoes() end
-		end)
-	
-	elseif bindButton and bindButton:IsA("TextButton") then
-		bindButton.MouseButton1Click:Connect(function()
-			escolhendoTecla = true
-			bindButton.Text = "..."
-		end)
-	end
-	
-	---------------------------------------------------
-	-- TECLADO
-	---------------------------------------------------
-	UserInputService.InputBegan:Connect(function(input, gameProcessed)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
-	
-		-- Seleção por TextButton (TextBox usa mudança de Text acima)
-		if escolhendoTecla and bindButton and not bindButton:IsA("TextBox") then
-			if input.KeyCode == Enum.KeyCode.Escape then
-				escolhendoTecla = false
-				atualizarBotoes()
-			elseif obterTeclaDoTexto(input.KeyCode.Name) then
-				confirmarTecla(input.KeyCode)
-			end
-			return
-		end
-	
-		if gameProcessed or UserInputService:GetFocusedTextBox() then return end
-		if teclaAtual and input.KeyCode == teclaAtual
-			and _G.HPX_Atalhos[teclaAtual.Name] == "ESP" then
-			toggleESP()
-		end
-	end)
-	
-	---------------------------------------------------
-	-- PLAYER ENTROU
-	---------------------------------------------------
-	
 	Players.PlayerAdded:Connect(function(p)
-	
+
 		if espAtivo then
 			criarMarker(p)
 		end
 	end)
-	
+
 	---------------------------------------------------
 	-- PLAYER SAIU
 	---------------------------------------------------
-	
+
 	Players.PlayerRemoving:Connect(function(p)
-	
+
 		if markers[p] then
-	
+
 			markers[p]:Destroy()
 			markers[p] = nil
-	
+
 		end
 	end)
-	
+
 	---------------------------------------------------
 	-- INICIAR
 	---------------------------------------------------
-	
+
 	atualizarBotoes()
 end
-local function ZCHXECU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.NoclipButton.LocalScript
+local function CEOJGRJ_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdNoclip.AcaoNoclip
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_NoclipButton"]
+    script.Name = "AcaoNoclip"
+    script.Parent = Converted["_CmdNoclip"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -10023,55 +10909,43 @@ local function ZCHXECU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
 	local UserInputService = game:GetService("UserInputService")
-	
+
 	local player = Players.LocalPlayer
 	local playerGui = player:WaitForChild("PlayerGui")
-	
+
 	---------------------------------------------------
 	-- REFERENCIAS
 	---------------------------------------------------
-	
+
 	local noclipButton = script.Parent
 	local moviFrame = noclipButton.Parent
-	
-	local atalhoButton =
-		moviFrame:FindFirstChild("atalhoNoclipButton")
-		or noclipButton:FindFirstChild("keybutton")
-		or noclipButton:FindFirstChild("key")
-		or noclipButton:FindFirstChild("tecla")
-	
+
+
 	---------------------------------------------------
 	-- SISTEMA GLOBAL DE ATALHOS
 	---------------------------------------------------
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	
-	local OWNER = "Noclip"
-	
+
+
 	---------------------------------------------------
 	-- VARIAVEIS
 	---------------------------------------------------
-	
+
 	local noclipAtivado = false
-	local escolhendoTecla = false
-	local teclaAtalho = nil
-	local atualizandoTextoTecla = false
-	local avisoNumero = 0
-	
+
 	local noclipConnection = nil
 	local trackedCharacter = nil
-	
+
 	---------------------------------------------------
 	-- CORES
 	---------------------------------------------------
-	
+
 	local corOriginal = noclipButton.BackgroundColor3
 	local corAtiva = Color3.fromRGB(0, 170, 0)
-	
+
 	---------------------------------------------------
 	-- ATUALIZAR BOTAO
 	---------------------------------------------------
-	
+
 	local function atualizarBotao()
 		if noclipAtivado then
 			noclipButton.BackgroundColor3 = corAtiva
@@ -10079,82 +10953,14 @@ local function ZCHXECU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			noclipButton.BackgroundColor3 = corOriginal
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- ATUALIZAR TEXTO DA TECLA
 	---------------------------------------------------
-	
-	local function atualizarAtalho()
-		if not atalhoButton then
-			return
-		end
-	
-		atualizandoTextoTecla = true
-		atalhoButton.Text = teclaAtalho and teclaAtalho.Name or "-"
-		atualizandoTextoTecla = false
-	end
-	
-	---------------------------------------------------
-	-- VALIDAR TECLA
-	---------------------------------------------------
-	
-	local function obterTeclaDoTexto(texto)
-		if type(texto) ~= "string" then
-			return nil
-		end
-	
-		local nome = string.upper(texto)
-		if #nome ~= 1 then
-			return nil
-		end
-	
-		local codigo = string.byte(nome)
-		if not (
-			(codigo >= 48 and codigo <= 57)
-				or (codigo >= 65 and codigo <= 90)
-			) then
-			return nil
-		end
-	
-		return Enum.KeyCode[nome]
-	end
-	
-	---------------------------------------------------
-	-- MOSTRAR TECLA USADA
-	---------------------------------------------------
-	
-	local function mostrarTeclaUsada()
-		if not atalhoButton then
-			return
-		end
-	
-		avisoNumero += 1
-		local avisoAtual = avisoNumero
-	
-		atualizandoTextoTecla = true
-		atalhoButton.Text = "USADA"
-		atualizandoTextoTecla = false
-	
-		task.delay(1.2, function()
-			if avisoAtual ~= avisoNumero then
-				return
-			end
-	
-			if not atalhoButton.Parent then
-				return
-			end
-	
-			atualizarAtalho()
-		end)
-	end
-	
-	---------------------------------------------------
-	-- NOCLIP
-	---------------------------------------------------
-	
+
 	local function restaurarColisoes(character)
 		local alvo = character or trackedCharacter or player.Character
-	
+
 		if alvo then
 			for _, part in ipairs(alvo:GetDescendants()) do
 				if part:IsA("BasePart") then
@@ -10165,242 +10971,108 @@ local function ZCHXECU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end
 		end
-	
+
 		trackedCharacter = nil
 	end
-	
+
 	local function aplicarNoclip()
 		local character = player.Character
 		if not character then
 			return
 		end
-	
+
 		if trackedCharacter ~= character then
 			restaurarColisoes(trackedCharacter)
 			trackedCharacter = character
 		end
-	
+
 		for _, part in ipairs(character:GetDescendants()) do
 			if part:IsA("BasePart") then
 				part.CanCollide = false
 			end
 		end
 	end
-	
+
 	local function desligarNoclip()
 		if noclipConnection then
 			noclipConnection:Disconnect()
 			noclipConnection = nil
 		end
-	
+
 		restaurarColisoes(trackedCharacter)
 	end
-	
+
 	local function ligarNoclip()
 		aplicarNoclip()
-	
+
 		if noclipConnection then
 			noclipConnection:Disconnect()
 		end
-	
+
 		local proximaAtualizacao = 0
 		noclipConnection = RunService.Heartbeat:Connect(function()
 			if not noclipAtivado then
 				return
 			end
-	
+
 			local agora = os.clock()
 			if agora < proximaAtualizacao then
 				return
 			end
-	
+
 			proximaAtualizacao = agora + 0.05
 			aplicarNoclip()
 		end)
 	end
-	
+
 	local function alternarNoclip()
 		noclipAtivado = not noclipAtivado
-	
+
 		if noclipAtivado then
 			ligarNoclip()
 		else
 			desligarNoclip()
 		end
-	
+
 		atualizarBotao()
 	end
-	
+
 	---------------------------------------------------
 	-- DEFINIR TECLA
 	---------------------------------------------------
-	
-	local function definirTecla(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-	
-		local nome = keyCode.Name
-		if obterTeclaDoTexto(nome) ~= keyCode then
-			return false
-		end
-	
-		local dono = _G.HPX_Atalhos[nome]
-		if dono and dono ~= OWNER then
-			escolhendoTecla = false
-			mostrarTeclaUsada()
-			return false
-		end
-	
-		if teclaAtalho then
-			local nomeAntigo = teclaAtalho.Name
-			if _G.HPX_Atalhos[nomeAntigo] == OWNER then
-				_G.HPX_Atalhos[nomeAntigo] = nil
-			end
-		end
-	
-		teclaAtalho = keyCode
-		_G.HPX_Atalhos[nome] = OWNER
-		escolhendoTecla = false
-		avisoNumero += 1
-	
-		atualizarAtalho()
-	
-		if atalhoButton
-			and atalhoButton:IsA("TextBox")
-			and atalhoButton:IsFocused() then
-			atalhoButton:ReleaseFocus()
-		end
-	
-		return true
-	end
-	
-	---------------------------------------------------
-	-- BOTAO NOCLIP
-	---------------------------------------------------
-	
-	noclipButton.MouseButton1Click:Connect(function()
+
+	noclipButton.Executar.Event:Connect(function()
 		alternarNoclip()
 	end)
-	
-	---------------------------------------------------
-	-- CAMPO DE ATALHO
-	---------------------------------------------------
-	
-	if atalhoButton then
-		if atalhoButton:IsA("TextBox") then
-			atalhoButton.TextEditable = true
-			atalhoButton.ClearTextOnFocus = false
-	
-			atalhoButton:GetPropertyChangedSignal("Text"):Connect(function()
-				if atualizandoTextoTecla then
-					return
-				end
-	
-				local texto = atalhoButton.Text or ""
-				local primeiroCaractere = string.upper(texto:sub(1, 1))
-				local tecla = obterTeclaDoTexto(primeiroCaractere)
-	
-				atualizandoTextoTecla = true
-				atalhoButton.Text = tecla and primeiroCaractere or ""
-				atualizandoTextoTecla = false
-	
-				if tecla then
-					definirTecla(tecla)
-				end
-			end)
-	
-			atalhoButton.FocusLost:Connect(function()
-				if atalhoButton.Text ~= "USADA" then
-					atualizarAtalho()
-				end
-			end)
-	
-		elseif atalhoButton:IsA("TextButton") then
-			atalhoButton.MouseButton1Click:Connect(function()
-				escolhendoTecla = true
-				atalhoButton.Text = "..."
-			end)
-		end
-	end
-	
-	---------------------------------------------------
-	-- SISTEMA DE TECLADO
-	---------------------------------------------------
-	
-	UserInputService.InputBegan:Connect(function(input, gameProcessed)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-	
-		if escolhendoTecla then
-			if input.KeyCode == Enum.KeyCode.Escape then
-				escolhendoTecla = false
-				atualizarAtalho()
-				return
-			end
-	
-			local teclaNova = obterTeclaDoTexto(input.KeyCode.Name)
-			if teclaNova then
-				definirTecla(teclaNova)
-			end
-	
-			return
-		end
-	
-		if gameProcessed then
-			return
-		end
-	
-		if UserInputService:GetFocusedTextBox() then
-			return
-		end
-	
-		if teclaAtalho
-			and input.KeyCode == teclaAtalho
-			and _G.HPX_Atalhos[teclaAtalho.Name] == OWNER then
-			alternarNoclip()
-		end
-	end)
-	
-	---------------------------------------------------
-	-- LIMPEZA
-	---------------------------------------------------
-	
 	script.Destroying:Connect(function()
-		if teclaAtalho
-			and _G.HPX_Atalhos[teclaAtalho.Name] == OWNER then
-			_G.HPX_Atalhos[teclaAtalho.Name] = nil
-		end
-	
+
 		noclipAtivado = false
 		desligarNoclip()
 	end)
-	
+
 	player.CharacterRemoving:Connect(function(character)
 		if character == trackedCharacter then
 			restaurarColisoes(character)
 		end
 	end)
-	
+
 	player.CharacterAdded:Connect(function()
 		if noclipAtivado then
 			task.defer(aplicarNoclip)
 		end
 	end)
-	
+
 	---------------------------------------------------
 	-- INICIAR
 	---------------------------------------------------
-	
+
 	atualizarBotao()
-	atualizarAtalho()
-	
+
 end
-local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.FantasmaVerButton.LocalScript
+local function ISVOM_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdFantasma.AcaoFantasma
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_FantasmaVerButton"]
+    script.Name = "AcaoFantasma"
+    script.Parent = Converted["_CmdFantasma"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -10419,7 +11091,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		local LP = Players.LocalPlayer
 		local PlayerGui = LP and LP:FindFirstChildOfClass("PlayerGui")
 		if not startup.enabled or not PlayerGui then return nil end
-	
+
 		local CFG = startup.config or {
 			CorFantasma = Color3.fromRGB(120, 205, 255),
 			Intensidade = 100, Transparencia = 40, Mostrar = true,
@@ -10439,7 +11111,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		local pasta, gui, funcaoMouse, pararRuntime
 		local mouseAnterior = _G.HPX_MouseSobrePainel
 		local controller = {}
-	
+
 		local function conectar(sinal, fn, lista)
 			local c = sinal:Connect(fn)
 			table.insert(lista or conexoes, c)
@@ -10735,7 +11407,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			if startup.controller == controller then startup.controller = nil end
 		end
 		startup.controller = controller
-	
+
 		gui = Instance.new("ScreenGui")
 		gui.Name = "HPX_GhostPanel_Popup"
 		gui.ResetOnSpawn = false
@@ -10743,13 +11415,13 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		gui.DisplayOrder = 500
 		gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 		gui.Parent = PlayerGui
-	
+
 		local function canto(obj,raio)
 			local c = Instance.new("UICorner")
 			c.CornerRadius = UDim.new(0,raio)
 			c.Parent = obj
 		end
-	
+
 		local function texto(parent,valor,tamanho)
 			local l = Instance.new("TextLabel")
 			l.BackgroundTransparency = 1
@@ -10761,7 +11433,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			l.Parent = parent
 			return l
 		end
-	
+
 		local painel = Instance.new("Frame")
 		painel.Name = "Painel"
 		painel.Size = UDim2.fromOffset(300,370)
@@ -10773,12 +11445,12 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		painel.ClipsDescendants = true
 		painel.Parent = gui
 		canto(painel,12)
-	
+
 		local borda = Instance.new("UIStroke")
 		borda.Color = TEMA.Caixa
 		borda.Thickness = 1
 		borda.Parent = painel
-	
+
 		local bloqueador = Instance.new("TextButton")
 		bloqueador.Size = UDim2.fromScale(1,1)
 		bloqueador.BackgroundTransparency = 1
@@ -10789,7 +11461,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		bloqueador.AutoButtonColor = false
 		bloqueador.ZIndex = 1
 		bloqueador.Parent = painel
-	
+
 		local topo = Instance.new("Frame")
 		topo.Size = UDim2.new(1,0,0,48)
 		topo.BackgroundColor3 = TEMA.Secundario
@@ -10798,23 +11470,23 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		topo.ZIndex = 2
 		topo.Parent = painel
 		canto(topo,12)
-	
+
 		local titulo = texto(topo,"HPX  |  GHOST",15)
 		titulo.Position = UDim2.fromOffset(16,0)
 		titulo.Size = UDim2.new(1,-65,1,0)
 		titulo.ZIndex = 3
-	
+
 		local minimizar = Instance.new("TextButton")
 		minimizar.Size = UDim2.fromOffset(30,28)
 		minimizar.Position = UDim2.new(1,-40,0,10)
 		minimizar.BackgroundColor3 = TEMA.Caixa
-		minimizar.Text = "−"
+		minimizar.Text = "-"
 		minimizar.TextColor3 = TEMA.Texto
 		minimizar.TextSize = 20
 		minimizar.ZIndex = 4
 		minimizar.Parent = topo
 		canto(minimizar,6)
-	
+
 		-- Bolinha com fantasminha para restaurar o popup
 		local abrir = Instance.new("TextButton")
 		abrir.Name = "GhostBolinha"
@@ -10822,7 +11494,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		abrir.AnchorPoint = Vector2.new(1, 0.5)
 		abrir.Position = UDim2.new(1, -20, 0.5, 0)
 		abrir.BackgroundColor3 = TEMA.Azul
-		abrir.Text = "👻"
+		abrir.Text = "??"
 		abrir.Font = Enum.Font.GothamBold
 		abrir.TextSize = 30
 		abrir.TextColor3 = TEMA.Texto
@@ -10831,85 +11503,85 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		abrir.AutoButtonColor = true
 		abrir.Parent = gui
 		canto(abrir, 100)
-	
+
 		local bordaBolinha = Instance.new("UIStroke")
 		bordaBolinha.Color = TEMA.Texto
 		bordaBolinha.Thickness = 1.5
 		bordaBolinha.Parent = abrir
-	
+
 		-- O popup e construido apenas durante a ativacao.
 		gui.Enabled = false
-	
+
 		conectar(minimizar.MouseButton1Click, function()
 			painel.Visible = false
 			abrir.Visible = true
 		end)
-	
+
 		conectar(abrir.MouseButton1Click, function()
 			painel.Visible = true
 			abrir.Visible = false
 		end)
-	
+
 		--------------------------------------------------
 		-- BLOQUEAR CLIQUES
 		--------------------------------------------------
-	
+
 		local function dentro(pos,obj)
 			if not obj.Visible then return false end
-	
+
 			local p = obj.AbsolutePosition
 			local s = obj.AbsoluteSize
-	
+
 			return pos.X >= p.X
 				and pos.X <= p.X+s.X
 				and pos.Y >= p.Y
 				and pos.Y <= p.Y+s.Y
 		end
-	
+
 		funcaoMouse = function(pos)
 			pos = pos or UIS:GetMouseLocation()
 			if rodando and gui and gui.Enabled and (dentro(pos,painel) or dentro(pos,abrir)) then return true end
 			if type(mouseAnterior) == "function" then return mouseAnterior(pos) end
 			return false
 		end
-	
+
 		_G.HPX_MouseSobrePainel = funcaoMouse
-	
+
 		--------------------------------------------------
 		-- ARRASTAR
 		--------------------------------------------------
-	
+
 		local arrastando = false
 		local inicioMouse
 		local inicioPos
 		local toque
-	
+
 		conectar(topo.InputBegan,function(input)
 			if input.UserInputType ~= Enum.UserInputType.MouseButton1
 				and input.UserInputType ~= Enum.UserInputType.Touch then
 				return
 			end
-	
+
 			if dentro(input.Position,minimizar) then return end
-	
+
 			arrastando = true
 			inicioMouse = input.Position
 			inicioPos = painel.Position
 			toque = input.UserInputType == Enum.UserInputType.Touch
 				and input or nil
 		end)
-	
+
 		conectar(UIS.InputChanged,function(input)
 			if not arrastando then return end
-	
+
 			if toque then
 				if input ~= toque then return end
 			elseif input.UserInputType ~= Enum.UserInputType.MouseMovement then
 				return
 			end
-	
+
 			local delta = input.Position-inicioMouse
-	
+
 			painel.Position = UDim2.new(
 				inicioPos.X.Scale,
 				inicioPos.X.Offset+delta.X,
@@ -10917,7 +11589,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				inicioPos.Y.Offset+delta.Y
 			)
 		end)
-	
+
 		conectar(UIS.InputEnded,function(input)
 			if input.UserInputType == Enum.UserInputType.MouseButton1
 				or (toque and input == toque) then
@@ -10925,11 +11597,11 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				toque = nil
 			end
 		end)
-	
+
 		--------------------------------------------------
 		-- SLIDERS
 		--------------------------------------------------
-	
+
 		local function slider(nome,y,minimo,maximo,inicial,callback)
 			local area = Instance.new("Frame")
 			area.Size = UDim2.new(1,-32,0,53)
@@ -10938,17 +11610,17 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			area.Active = true
 			area.ZIndex = 2
 			area.Parent = painel
-	
+
 			local label = texto(area,nome,12)
 			label.Size = UDim2.new(1,-65,0,20)
 			label.ZIndex = 3
-	
+
 			local valorLabel = texto(area,tostring(inicial),12)
 			valorLabel.Size = UDim2.fromOffset(55,20)
 			valorLabel.Position = UDim2.new(1,-55,0,0)
 			valorLabel.TextXAlignment = Enum.TextXAlignment.Right
 			valorLabel.ZIndex = 3
-	
+
 			local trilho = Instance.new("TextButton")
 			trilho.Size = UDim2.new(1,-12,0,8)
 			trilho.Position = UDim2.fromOffset(6,32)
@@ -10959,14 +11631,14 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			trilho.ZIndex = 3
 			trilho.Parent = area
 			canto(trilho,5)
-	
+
 			local preenchimento = Instance.new("Frame")
 			preenchimento.BackgroundColor3 = TEMA.Azul
 			preenchimento.BorderSizePixel = 0
 			preenchimento.ZIndex = 4
 			preenchimento.Parent = trilho
 			canto(preenchimento,5)
-	
+
 			local bolinha = Instance.new("TextButton")
 			bolinha.Size = UDim2.fromOffset(16,16)
 			bolinha.AnchorPoint = Vector2.new(0.5,0.5)
@@ -10976,60 +11648,60 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			bolinha.ZIndex = 5
 			bolinha.Parent = trilho
 			canto(bolinha,8)
-	
+
 			local segurando = false
 			local toqueSlider
-	
+
 			local function atualizarPosicao(valor)
 				local pct = (valor-minimo)/(maximo-minimo)
 				preenchimento.Size = UDim2.fromScale(pct,1)
 				bolinha.Position = UDim2.fromScale(pct,0.5)
 				valorLabel.Text = tostring(valor)
 			end
-	
+
 			atualizarPosicao(inicial)
-	
+
 			local function mudar(x)
 				local pct = math.clamp(
 					(x-trilho.AbsolutePosition.X)
 						/math.max(trilho.AbsoluteSize.X,1),
 					0,1
 				)
-	
+
 				local valor = math.floor(
 					minimo+pct*(maximo-minimo)+0.5
 				)
-	
+
 				atualizarPosicao(valor)
 				callback(valor)
 			end
-	
+
 			local function iniciar(input)
 				if input.UserInputType == Enum.UserInputType.MouseButton1
 					or input.UserInputType == Enum.UserInputType.Touch then
-	
+
 					segurando = true
 					toqueSlider = input.UserInputType ==
 						Enum.UserInputType.Touch and input or nil
 					mudar(input.Position.X)
 				end
 			end
-	
+
 			conectar(trilho.InputBegan,iniciar)
 			conectar(bolinha.InputBegan,iniciar)
-	
+
 			conectar(UIS.InputChanged,function(input)
 				if not segurando then return end
-	
+
 				if toqueSlider then
 					if input ~= toqueSlider then return end
 				elseif input.UserInputType ~= Enum.UserInputType.MouseMovement then
 					return
 				end
-	
+
 				mudar(input.Position.X)
 			end)
-	
+
 			conectar(UIS.InputEnded,function(input)
 				if input.UserInputType == Enum.UserInputType.MouseButton1
 					or (toqueSlider and input == toqueSlider) then
@@ -11038,26 +11710,26 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				end
 			end)
 		end
-	
+
 		slider("Transparência",65,0,95,CFG.Transparencia,function(v)
 			CFG.Transparencia = v
 			atualizarTodos()
 		end)
-	
+
 		slider("Intensidade da cor",126,0,100,CFG.Intensidade,function(v)
 			CFG.Intensidade = v
 			atualizarTodos()
 		end)
-	
+
 		--------------------------------------------------
 		-- SELETOR HEX
 		--------------------------------------------------
-	
+
 		local labelCor = texto(painel,"Cor do fantasma (HEX)",12)
 		labelCor.Position = UDim2.fromOffset(16,192)
 		labelCor.Size = UDim2.fromOffset(260,22)
 		labelCor.ZIndex = 3
-	
+
 		local previa = Instance.new("Frame")
 		previa.Size = UDim2.fromOffset(42,36)
 		previa.Position = UDim2.fromOffset(16,220)
@@ -11066,7 +11738,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		previa.ZIndex = 3
 		previa.Parent = painel
 		canto(previa,7)
-	
+
 		local hexBox = Instance.new("TextBox")
 		hexBox.Size = UDim2.fromOffset(142,36)
 		hexBox.Position = UDim2.fromOffset(68,220)
@@ -11083,7 +11755,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		hexBox.ZIndex = 3
 		hexBox.Parent = painel
 		canto(hexBox,7)
-	
+
 		local aplicar = Instance.new("TextButton")
 		aplicar.Size = UDim2.fromOffset(64,36)
 		aplicar.Position = UDim2.fromOffset(220,220)
@@ -11095,38 +11767,38 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		aplicar.ZIndex = 3
 		aplicar.Parent = painel
 		canto(aplicar,7)
-	
+
 		local function aplicarHex(codigo)
 			codigo = codigo:gsub("%s+","")
 				:gsub("#",""):upper()
-	
+
 			if #codigo ~= 6 or codigo:find("[^0-9A-F]") then
 				hexBox.TextColor3 = Color3.fromRGB(255,90,90)
 				return
 			end
-	
+
 			local ok,cor = pcall(function()
 				return Color3.fromHex(codigo)
 			end)
-	
+
 			if not ok then return end
-	
+
 			CFG.CorFantasma = cor
 			previa.BackgroundColor3 = cor
 			hexBox.Text = "#"..codigo
 			hexBox.TextColor3 = TEMA.Texto
-	
+
 			atualizarTodos()
 		end
-	
+
 		conectar(aplicar.MouseButton1Click,function()
 			aplicarHex(hexBox.Text)
 		end)
-	
+
 		conectar(hexBox.FocusLost,function(enter)
 			if enter then aplicarHex(hexBox.Text) end
 		end)
-	
+
 		local cores = {
 			"#78CDFF",
 			"#FF66AA",
@@ -11134,7 +11806,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			"#00FF99",
 			"#FFFFFF"
 		}
-	
+
 		for i,codigo in ipairs(cores) do
 			local btn = Instance.new("TextButton")
 			btn.Size = UDim2.fromOffset(31,24)
@@ -11148,16 +11820,16 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			btn.ZIndex = 3
 			btn.Parent = painel
 			canto(btn,6)
-	
+
 			conectar(btn.MouseButton1Click,function()
 				aplicarHex(codigo)
 			end)
 		end
-	
+
 		--------------------------------------------------
 		-- TOGGLE
 		--------------------------------------------------
-	
+
 		local toggle = Instance.new("TextButton")
 		toggle.Size = UDim2.new(1,-32,0,38)
 		toggle.Position = UDim2.fromOffset(16,312)
@@ -11169,23 +11841,23 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		toggle.ZIndex = 3
 		toggle.Parent = painel
 		canto(toggle,8)
-	
+
 		conectar(toggle.MouseButton1Click,function()
 			CFG.Mostrar = not CFG.Mostrar
-	
+
 			toggle.Text = CFG.Mostrar
 				and "FANTASMAS: VISÍVEIS"
 				or "FANTASMAS: OCULTOS"
-	
+
 			toggle.BackgroundColor3 = CFG.Mostrar
 				and TEMA.Azul
 				or TEMA.Caixa
-	
+
 			for _,info in pairs(registros) do
 				mostrar(info,info.detectado and CFG.Mostrar)
 			end
 		end)
-	
+
 		function controller.Abrir()
 			if not rodando then return false end
 			gui.Enabled = true
@@ -11214,35 +11886,20 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		for _, player in ipairs(Players:GetPlayers()) do configurarPlayer(player) end
 		return controller
 	end
-	
+
 	-- Desligado, apenas os eventos do botao e do atalho ficam conectados.
 	local UIS = game:GetService("UserInputService")
 	local botao = script.Parent
 	assert(botao and botao:IsA("GuiButton"), "Coloque este LocalScript dentro de FantasmaVerButton.")
-	
+
 	local anterior = _G.HPX_GhostBootstrap
 	if type(anterior) == "table" and type(anterior.cancel) == "function" then anterior.cancel() end
 	if type(_G.HPX_AzulStop) == "function" then pcall(_G.HPX_AzulStop) end
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local registros = _G.HPX_Atalhos
-	local NOME = "VerFantasma"
+
 	local corOriginal = botao.BackgroundColor3
 	local corAtiva = Color3.fromRGB(0, 170, 0)
-	local keybutton = botao:FindFirstChild("keybutton") or botao:FindFirstChild("atalhoButton")
-		or botao:FindFirstChild("key") or botao:FindFirstChild("tecla")
-	if keybutton and not (keybutton:IsA("TextBox") or keybutton:IsA("TextButton") or keybutton:IsA("TextLabel")) then
-		keybutton = keybutton:FindFirstChildWhichIsA("TextBox", true)
-			or keybutton:FindFirstChildWhichIsA("TextButton", true)
-			or keybutton:FindFirstChildWhichIsA("TextLabel", true)
-	end
 	local startup = { enabled = false, vivo = true, conexoes = {} }
 	_G.HPX_GhostBootstrap = startup
-	local teclaAtual, escolhendo, editandoTexto, keyPress = nil, false, false, false
-	local suppressedKey
-	local digitos = { Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
-		Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9" }
-	local aviso = 0
 	local function ligar(sinal, fn)
 		local c = sinal:Connect(fn)
 		table.insert(startup.conexoes, c)
@@ -11252,40 +11909,6 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		if not botao.Parent then return end
 		botao.BackgroundColor3 = startup.enabled and corAtiva or corOriginal
 		botao:SetAttribute("HPXGhostEnabled", startup.enabled)
-	end
-	local function textoTecla(texto)
-		if not keybutton or not keybutton.Parent then return end
-		editandoTexto = true
-		keybutton.Text = texto
-		editandoTexto = false
-	end
-	local function atualizarTecla()
-		textoTecla(teclaAtual and (digitos[teclaAtual.Name] or teclaAtual.Name) or "-")
-	end
-	local function teclaValida(tecla)
-		return tecla and tecla ~= Enum.KeyCode.Unknown
-			and (tecla.Name:match("^[A-Z0-9]$") ~= nil or digitos[tecla.Name] ~= nil)
-	end
-	local function confirmar(tecla)
-		if not teclaValida(tecla) then return end
-		local nome = tecla.Name
-		if registros[nome] and registros[nome] ~= NOME then
-			aviso = aviso + 1
-			local atual = aviso
-			textoTecla("USADA")
-			task.delay(1.2, function()
-				if startup.vivo and aviso == atual then atualizarTecla() end
-			end)
-			return
-		end
-		if teclaAtual and registros[teclaAtual.Name] == NOME then registros[teclaAtual.Name] = nil end
-		teclaAtual = tecla
-		suppressedKey = tecla
-		registros[nome] = NOME
-		escolhendo = false
-		aviso = aviso + 1
-		atualizarTecla()
-		if keybutton and keybutton:IsA("TextBox") and keybutton:IsFocused() then keybutton:ReleaseFocus() end
 	end
 	function startup.setEnabled(value)
 		if not startup.vivo then return end
@@ -11310,69 +11933,26 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		startup.vivo = false
 		startup.enabled = false
 		if startup.controller then startup.controller.Destroy() end
-		if teclaAtual and registros[teclaAtual.Name] == NOME then registros[teclaAtual.Name] = nil end
 		for _, c in ipairs(startup.conexoes) do c:Disconnect() end
 		table.clear(startup.conexoes)
 		atualizarBotao()
 		if _G.HPX_GhostBootstrap == startup then _G.HPX_GhostBootstrap = nil end
 	end
-	ligar(botao.Activated, function()
-		if not escolhendo and not keyPress then startup.setEnabled(not startup.enabled) end
-	end)
-	if keybutton then
-		ligar(keybutton.InputBegan, function(input)
-			if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
-				keyPress = true
-			end
-		end)
-		if keybutton:IsA("TextBox") then
-			keybutton.ClearTextOnFocus = false
-			ligar(keybutton.Focused, function() escolhendo = true; textoTecla("") end)
-			ligar(keybutton:GetPropertyChangedSignal("Text"), function()
-				if editandoTexto or not escolhendo then return end
-				local letra = keybutton.Text:upper():match("[A-Z0-9]")
-				if not letra then return end
-				for nome, digito in pairs(digitos) do
-					if digito == letra then confirmar(Enum.KeyCode[nome]); return end
-				end
-				confirmar(Enum.KeyCode[letra])
-			end)
-			ligar(keybutton.FocusLost, function() escolhendo = false; atualizarTecla() end)
-		elseif keybutton:IsA("TextButton") then
-			ligar(keybutton.Activated, function() escolhendo = true; textoTecla("...") end)
-		end
-	end
-	ligar(UIS.InputBegan, function(input, processado)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then return end
-		if escolhendo then
-			if input.KeyCode == Enum.KeyCode.Escape then escolhendo = false; atualizarTecla()
-			else confirmar(input.KeyCode) end
-			return
-		end
-		if processado or UIS:GetFocusedTextBox() or input.KeyCode == suppressedKey then return end
-		if teclaAtual and input.KeyCode == teclaAtual and registros[teclaAtual.Name] == NOME then
-			startup.setEnabled(not startup.enabled)
-		end
-	end)
-	ligar(UIS.InputEnded, function(input)
-		if input.KeyCode == suppressedKey then suppressedKey = nil end
-		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
-			task.defer(function() if startup.vivo then keyPress = false end end)
-		end
+	ligar(botao.Executar.Event, function()
+	    startup.setEnabled(not startup.enabled)
 	end)
 	ligar(botao:GetAttributeChangedSignal("HPXGhostEnabled"), function()
 		startup.setEnabled(botao:GetAttribute("HPXGhostEnabled") == true)
 	end)
 	ligar(script.Destroying, startup.cancel)
 	ligar(botao.Destroying, startup.cancel)
-	atualizarTecla()
 	atualizarBotao()
-	
+
 end
-local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.VoarButton.Fly
+local function TZHIPP_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdVoar.AcaoVoar
     local script = Instance.new("LocalScript")
-    script.Name = "Fly"
-    script.Parent = Converted["_VoarButton"]
+    script.Name = "AcaoVoar"
+    script.Parent = Converted["_CmdVoar"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -11383,12 +11963,12 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
     end
 
 	print("[Hpxfly] luz.lua carregado; aguardando o botao Voar")
-	
+
 	local function isTouchInput(inputService)
 		return inputService.TouchEnabled
 			and (not inputService.KeyboardEnabled or inputService.PreferredInput == Enum.PreferredInput.Touch)
 	end
-	
+
 	-- The controller is constructed only after a click on the panel's Voar button.
 	local function initializeFly(activationButton, startup)
 		local FlyController = {}
@@ -11816,8 +12396,8 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			Subaru = { "SUB1", "SUB1", "SUB1", "SUB1" },
 		}
 		local f = { "Homelander", "Omni-Mark", "Spotlight", "Gato", "Subaru" }
-		local d = "Subaru"
-		local y = { "SUB1", "SUB1", "SUB1", "SUB1" }
+		local d = "Omni-Mark"
+		local y = { "OM1", "OM2", "OM3", "OM4" }
 		local w = {
 			{ AnimationId = "rbxassetid://101291673584393", PlaybackSpeed = 1 },
 			{ AnimationId = "rbxassetid://99148979036185", PlaybackSpeed = 1 },
@@ -11962,7 +12542,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					return Vector3.new(axis.X, 0, -axis.Y)
 				end
 			end
-	
+
 			-- No PlayerModule classico, o vetor do thumbstick ja e relativo a camera.
 			if not runtime.lookedUpTouchControls then
 				runtime.lookedUpTouchControls = true
@@ -12139,9 +12719,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				diveDefault55Applied = true,
 				currentIdle = "RelaxedFly",
 				currentTakeoff = "Homelander",
-				boostPreset = "Subaru",
-				boostLevelIds = { "SUB1", "SUB1", "SUB1", "SUB1" },
-				subaruImpulse1Applied = true,
+				boostPreset = "Omni-Mark",
+				boostLevelIds = { "OM1", "OM2", "OM3", "OM4" },
+				subaruImpulse1Applied = false,
 				speedMultipliers = { Base = 1, Boost1 = 1, Boost2 = 1, Boost3 = 1, Boost4 = 1 },
 				hover = { Height = a, Speed = z },
 			}
@@ -12281,18 +12861,11 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					end
 					C.boostLevelIds = J
 				end
-				if U.subaruImpulse1Applied ~= true then
-					for level = 1, 4 do
-						C.boostLevelIds[level] = "SUB1"
-					end
-					C.boostPreset = "Subaru"
-					C.subaruImpulse1Applied = true
+				if U.subaruImpulse1Applied == true and U.boostPreset == "Subaru" then
+					C.boostPreset = "Omni-Mark"
+					C.boostLevelIds = { "OM1", "OM2", "OM3", "OM4" }
 				end
-				if C.boostPreset == "Subaru" then
-					for level = 1, 4 do
-						C.boostLevelIds[level] = "SUB1"
-					end
-				end
+
 				if type(U.speedMultipliers) == "table" then
 					for U, J in pairs(U.speedMultipliers) do
 						if type(J) == "number" then
@@ -12489,40 +13062,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				if J then
 					FlyController.cacheAnimationId(J.animId)
 				end
-			end
-		end
-		function FlyController.cacheAllAnimations()
-			local C = { flightConfig.CRASH_ANIM_ID }
-			for U, J in pairs(idleAnimations) do
-				C[#C + 1] = J.AnimationId
-			end
-			for U, J in ipairs(h) do
-				C[#C + 1] = J.animId
-			end
-			for U, J in pairs(F) do
-				C[#C + 1] = J.AnimationId
-			end
-			local E = {}
-			for C, J in ipairs(C) do
-				local N, A = pcall(function()
-					return FlyController.loadAnim(J)
-				end)
-				if N and A then
-					A.Priority = Enum.AnimationPriority.Idle
-					pcall(function()
-						A:Play(0, 0, 1)
-					end)
-					E[#E + 1] = A
-				end
-			end
-			RunService.Heartbeat:Wait()
-			for U, C in ipairs(E) do
-				pcall(function()
-					C:Stop(0)
-				end)
-				pcall(function()
-					C:Destroy()
-				end)
 			end
 		end
 		function FlyController.blockDefaultAnims()
@@ -12839,7 +13378,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end
 			FlyController.stopGear5Aura()
-	
+
 			local upperTorso = character:FindFirstChild("UpperTorso") or rootPart
 			local lowerTorso = character:FindFirstChild("LowerTorso") or rootPart
 			local function addAuraEmitter(part, name, position, rate, size, transparency, speed, lifetime, color)
@@ -12848,7 +13387,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				attachment.Position = position
 				attachment.Parent = part
 				table.insert(gear5AuraAttachments, attachment)
-	
+
 				local emitter = Instance.new("ParticleEmitter")
 				emitter.Name = name
 				emitter.Texture = "rbxasset://textures/particles/smoke_main.dds"
@@ -12870,7 +13409,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				emitter.LockedToPart = true
 				emitter.Parent = attachment
 			end
-	
+
 			addAuraEmitter(
 				lowerTorso,
 				"IFlyGear5Smoke",
@@ -13811,7 +14350,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					nextSubaruShakeAt = runtime.subaruBeatStartedAt
 					subaruMusicTargetVolume = nil
 				end
-	
+
 				local targetVolume = FlyController.sfxVol(0.45)
 				if subaruMusicTargetVolume == nil or math.abs(subaruMusicTargetVolume - targetVolume) > 0.01 then
 					subaruMusicTargetVolume = targetVolume
@@ -13823,7 +14362,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					volumeTween:Play()
 				end
 			end
-	
+
 			local now = os.clock()
 			if now >= nextSubaruShakeAt then
 				FlyController.triggerBoostShake(1)
@@ -14841,8 +15380,8 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			return false
 		end
 		local Fg = Color3.fromRGB(255, 255, 255)
-		local vg = Color3.fromRGB(10, 15, 30)
-		local hg = Color3.fromRGB(0, 0, 255)
+		local vg = Color3.fromRGB(4, 4, 4)
+		local hg = Color3.fromRGB(200, 200, 200)
 		local Wg = Color3.fromRGB(255, 255, 255)
 		local cg = Color3.fromRGB(255, 255, 255)
 		local fg = Color3.fromRGB(255, 255, 255)
@@ -14862,12 +15401,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				card = nil,
 				buttons = {},
 			}
-			local viewport = workspace.CurrentCamera and workspace.CurrentCamera.ViewportSize or Vector2.new(1280, 720)
-			-- Larger default card while still fitting on compact displays.
-			local C = math.clamp(viewport.X - 32, 260, 500)
-			local A = math.clamp(viewport.Y - 32, 360, 760)
-			local widthScale = math.min(C / math.max(viewport.X, 1), 0.95)
-			local heightScale = math.min(A / math.max(viewport.Y, 1), 0.95)
+
 			local o = 0.2
 			local X
 			local function H()
@@ -14942,21 +15476,18 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					A.Color = hg
 				end
 				task.spawn(function()
-					local E = os.clock()
+					if A then A.Transparency = 0.1 end
 					while rg.capturing == C and N.Parent do
-						if A then
-							A.Transparency = 0.1 + 0.35 * (0.5 + 0.5 * math.sin((os.clock() - E) * 6))
-						end
-						RunService.Heartbeat:Wait()
+						task.wait(0.1)
 					end
 					if A then
-						A.Color = Color3.fromRGB(0, 0, 255)
+						A.Color = hg
 						A.Transparency = 0.5
 					end
 					pcall(function()
 						FlyController.uiTween(
 							N,
-							{ BackgroundColor3 = Color3.fromRGB(10, 15, 30), BackgroundTransparency = 0.08 },
+							{ BackgroundColor3 = vg, BackgroundTransparency = 0.08 },
 							0.25,
 							Enum.EasingStyle.Sine
 						)
@@ -15063,7 +15594,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			local function w(C, J, E)
 				local N = Instance.new("Frame")
 				N.Size = UDim2.new(0, 44, 0, 24)
-				N.BackgroundColor3 = J and hg or Color3.fromRGB(0, 0, 255)
+				N.BackgroundColor3 = J and hg or Color3.fromRGB(57, 57, 57)
 				N.BackgroundTransparency = 0.25
 				N.ClipsDescendants = true
 				N.Active = true
@@ -15092,7 +15623,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 						or C.UserInputType == Enum.UserInputType.Touch
 					then
 						L = not L
-						local C = L and hg or Color3.fromRGB(0, 0, 255)
+						local C = L and hg or Color3.fromRGB(57, 57, 57)
 						local J = L and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
 						FlyController.uiTween(N, { BackgroundColor3 = C }, 0.25, Enum.EasingStyle.Sine)
 						FlyController.uiTween(o, { Position = J }, 0.25, Enum.EasingStyle.Back)
@@ -15105,7 +15636,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 							return
 						end
 						L = C
-						local J = L and hg or Color3.fromRGB(0, 0, 255)
+						local J = L and hg or Color3.fromRGB(57, 57, 57)
 						local E = L and UDim2.new(1, -21, 0.5, -9) or UDim2.new(0, 3, 0.5, -9)
 						FlyController.uiTween(N, { BackgroundColor3 = J }, 0.25, Enum.EasingStyle.Sine)
 						FlyController.uiTween(o, { Position = E }, 0.25, Enum.EasingStyle.Back)
@@ -15215,6 +15746,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				e.Text = E
 				e.TextColor3 = cg
 				e.TextSize = 12
+					e.TextWrapped = true
+					e.TextScaled = true
+					Instance.new("UITextSizeConstraint", e).MaxTextSize = e.TextSize
 				e.Font = Enum.Font.GothamMedium
 				e.TextXAlignment = Enum.TextXAlignment.Left
 				local O = Instance.new("TextLabel", X)
@@ -15279,14 +15813,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				return { container = X, fill = D, valueLabel = O, apply = F }
 			end
 			local function b(C, E)
-				local N = vg
-				local A = Color3.fromRGB(0, 0, 255)
-				local o = Color3.fromRGB(10, 15, 30)
-				local t = Color3.fromRGB(0, 0, 255)
-				local L = hg
-				local X = Fg
-				local l = cg
-				local H = Fg
+
 				local e = Instance.new("Frame")
 				e.Size = UDim2.new(1, 0, 1, 0)
 				e.BackgroundTransparency = 1
@@ -15399,93 +15926,26 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				W.AutomaticCanvasSize = Enum.AutomaticSize.Y
 				W.Parent = e
 				local c = Instance.new("UIListLayout")
-				c.Padding = UDim.new(0, 7)
+				c.Padding = UDim.new(0, 5)
 				c.SortOrder = Enum.SortOrder.LayoutOrder
 				c.Parent = W
 				local f = Instance.new("UIPadding")
-				f.PaddingRight = UDim.new(0, 16)
+				f.PaddingRight = UDim.new(0, 9)
 				f.PaddingTop = UDim.new(0, 2)
 				f.PaddingBottom = UDim.new(0, 6)
 				f.Parent = W
 				local d = {}
-				local function y(C, J, E, e)
-					local O = E and 0 or 0.3
-					local function P(C, J)
-						if E then
-							for U, J in pairs(J) do
-								pcall(function()
-									C[U] = J
-								end)
-							end
-						else
-							FlyController.uiTween(C, J, O, Enum.EasingStyle.Quint)
+				local function w()
+					local selected = E.getCurrent()
+					for name, row in pairs(d) do
+						local active = name == selected
+						if row.selected ~= active then
+							row.selected = active
+							row.button.BackgroundTransparency = active and 0 or 0.9
+							row.label.TextColor3 = active and vg or Fg
+							row.label.Font = active and Enum.Font.GothamBold or Enum.Font.GothamMedium
+							row.mark.Visible = active
 						end
-					end
-					if J then
-						C.selGrad.Color = e
-							and ColorSequence.new({
-								ColorSequenceKeypoint.new(0, o),
-								ColorSequenceKeypoint.new(1, t),
-							})
-							or ColorSequence.new({
-								ColorSequenceKeypoint.new(0, N),
-								ColorSequenceKeypoint.new(1, A),
-							})
-						C.selStrokeGrad.Color = e
-							and ColorSequence.new({
-								ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 255)),
-								ColorSequenceKeypoint.new(0.25, Color3.fromRGB(255, 255, 255)),
-								ColorSequenceKeypoint.new(0.5, Color3.fromRGB(0, 0, 255)),
-								ColorSequenceKeypoint.new(0.75, Color3.fromRGB(255, 255, 255)),
-								ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 255)),
-							})
-							or ColorSequence.new({
-								ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 255)),
-								ColorSequenceKeypoint.new(0.25, Color3.fromRGB(255, 255, 255)),
-								ColorSequenceKeypoint.new(0.5, Color3.fromRGB(0, 0, 255)),
-								ColorSequenceKeypoint.new(0.75, Color3.fromRGB(255, 255, 255)),
-								ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 255)),
-							})
-						P(C.selBg, { BackgroundTransparency = 0.04 })
-						P(
-							C.glow,
-							{ ImageTransparency = 0.62, ImageColor3 = e and L or Color3.fromRGB(0, 0, 255) }
-						)
-						P(C.baseStroke, { Transparency = 1 })
-						P(C.selStroke, { Transparency = 0.25 })
-						P(C.label, { TextColor3 = Color3.fromRGB(255, 255, 255) })
-						C.label.Font = Enum.Font.GothamBold
-						P(C.ring, { BackgroundTransparency = 1 })
-						P(C.ringStroke, {
-							Transparency = 0.25,
-							Color = e and l or hg,
-						})
-						P(C.dot, {
-							BackgroundTransparency = 0,
-							BackgroundColor3 = e and H or hg,
-						})
-						P(C.chevron, { TextTransparency = 1 })
-						P(C.sheen, {
-							BackgroundTransparency = 0,
-							BackgroundColor3 = e and X or hg,
-						})
-					else
-						P(C.selBg, { BackgroundTransparency = 1 })
-						P(C.glow, { ImageTransparency = 1 })
-						P(C.baseStroke, { Transparency = 0.86 })
-						P(C.selStroke, { Transparency = 1 })
-						P(C.label, { TextColor3 = cg })
-						C.label.Font = Enum.Font.GothamMedium
-						P(C.ringStroke, { Transparency = 1 })
-						P(C.dot, { BackgroundTransparency = 1 })
-						P(C.sheen, { BackgroundTransparency = 1 })
-					end
-				end
-				local function w(U)
-					local C = E.getCurrent()
-					for J, N in pairs(d) do
-						local A = (J == C)
-						y(N, A, U, A and (E.isPending and E.isPending(J)))
 					end
 				end
 				local Y = {}
@@ -15524,194 +15984,49 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 						local t = E.displayNames[o] or o
 						local L = Instance.new("TextButton")
 						L.Name = o
-						L.Size = UDim2.new(1, 0, 0, 46)
+						L.Size = UDim2.new(1, 0, 0, 38)
 						L.BackgroundColor3 = Fg
 						L.BackgroundTransparency = 0.9
 						L.Text = ""
-						L.AutoButtonColor = false
+						L.AutoButtonColor = true
 						L.ClipsDescendants = false
 						L.LayoutOrder = C
 						L.Parent = W;
 						(Instance.new("UICorner", L)).CornerRadius = UDim.new(0, 13)
-						local X = Instance.new("ImageLabel")
-						X.BackgroundTransparency = 1
-						X.Image = "rbxassetid://6014261993"
-						X.ImageColor3 = Color3.fromRGB(0, 0, 255)
-						X.ImageTransparency = 1
-						X.ScaleType = Enum.ScaleType.Slice
-						X.SliceCenter = Rect.new(49, 49, 450, 450)
-						X.Size = UDim2.new(1, 26, 1, 26)
-						X.Position = UDim2.new(0, -13, 0, -11)
-						X.ZIndex = 0
-						X.Parent = L
-						local l = Instance.new("Frame")
-						l.Size = UDim2.new(1, 0, 1, 0)
-						l.BackgroundColor3 = Color3.new(1, 1, 1)
-						l.BackgroundTransparency = 1
-						l.BorderSizePixel = 0
-						l.ZIndex = 1
-						l.Parent = L;
-						(Instance.new("UICorner", l)).CornerRadius = UDim.new(0, 13)
-						local H = Instance.new("UIGradient")
-						H.Color = ColorSequence.new({
-							ColorSequenceKeypoint.new(0, N),
-							ColorSequenceKeypoint.new(1, A),
-						})
-						H.Rotation = 22
-						H.Parent = l
-						local e = Instance.new("Frame")
-						e.Size = UDim2.new(1, 0, 1, 0)
-						e.BackgroundColor3 = hg
-						e.BackgroundTransparency = 1
-						e.BorderSizePixel = 0
-						e.ZIndex = 2
-						e.Parent = L;
-						(Instance.new("UICorner", e)).CornerRadius = UDim.new(0, 13)
-						local P = Instance.new("UIGradient")
-						P.Transparency = NumberSequence.new({
-							NumberSequenceKeypoint.new(0, 1),
-							NumberSequenceKeypoint.new(0.42, 1),
-							NumberSequenceKeypoint.new(0.5, 0.82),
-							NumberSequenceKeypoint.new(0.58, 1),
-							NumberSequenceKeypoint.new(1, 1),
-						})
-						P.Parent = e
-						local u = Instance.new("UIStroke")
-						u.Color = Color3.new(1, 1, 1)
-						u.Transparency = 0.86
-						u.Thickness = 1
-						u.Parent = L
-						local D = Instance.new("Frame")
-						D.Size = UDim2.new(1, 0, 1, 0)
-						D.BackgroundTransparency = 1
-						D.ZIndex = 3
-						D.Parent = L;
-						(Instance.new("UICorner", D)).CornerRadius = UDim.new(0, 13)
-						local B = Instance.new("UIStroke")
-						B.Color = Color3.new(1, 1, 1)
-						B.Transparency = 1
-						B.Thickness = 1.4
-						B.Parent = D
-						local Z = Instance.new("UIGradient")
-						Z.Color = ColorSequence.new({
-							ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 255)),
-							ColorSequenceKeypoint.new(0.25, Color3.fromRGB(255, 255, 255)),
-							ColorSequenceKeypoint.new(0.5, Color3.fromRGB(0, 0, 255)),
-							ColorSequenceKeypoint.new(0.75, Color3.fromRGB(255, 255, 255)),
-							ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 255)),
-						})
-						Z.Parent = B
+
 						local F = Instance.new("TextLabel")
-						F.Size = UDim2.new(1, -76, 1, 0)
-						F.Position = UDim2.new(0, 16, 0, 0)
+						F.Size = UDim2.new(1, -42, 1, 0)
+						F.Position = UDim2.new(0, 12, 0, 0)
 						F.BackgroundTransparency = 1
 						F.Text = t
 						F.TextColor3 = cg
-						F.TextSize = 17
+						F.TextSize = 14
 						F.TextScaled = true
-						F.TextWrapped = false
+						F.TextWrapped = true
 						F.Font = Enum.Font.GothamMedium
 						F.TextXAlignment = Enum.TextXAlignment.Left
 						F.TextTruncate = Enum.TextTruncate.None
 						local labelSizeConstraint = Instance.new("UITextSizeConstraint")
-						labelSizeConstraint.MinTextSize = 12
-						labelSizeConstraint.MaxTextSize = 17
+						labelSizeConstraint.MinTextSize = 10
+						labelSizeConstraint.MaxTextSize = 15
 						labelSizeConstraint.Parent = F
 						F.ZIndex = 4
 						F.Parent = L
-						local v = Instance.new("TextLabel")
-						v.Size = UDim2.new(0, 18, 1, 0)
-						v.Position = UDim2.new(1, -28, 0, 0)
-						v.BackgroundTransparency = 1
-						v.Text = "\226\128\186"
-						v.TextColor3 = fg
-						v.TextSize = 18
-						v.Font = Enum.Font.GothamBold
-						v.TextTransparency = 1
-						v.ZIndex = 4
-						v.Parent = L
-						local q = Instance.new("Frame")
-						q.Size = UDim2.new(0, 20, 0, 20)
-						q.Position = UDim2.new(1, -32, 0.5, -10)
-						q.BackgroundTransparency = 1
-						q.ZIndex = 4
-						q.Parent = L;
-						(Instance.new("UICorner", q)).CornerRadius = UDim.new(1, 0)
-						local h = Instance.new("UIStroke", q)
-						h.Color = hg
-						h.Transparency = 1
-						h.Thickness = 1.6
-						local c = Instance.new("Frame", q)
-						c.Size = UDim2.new(0, 8, 0, 8)
-						c.Position = UDim2.new(0.5, -4, 0.5, -4)
-						c.BackgroundColor3 = hg
-						c.BackgroundTransparency = 1
-						c.ZIndex = 4
-						(Instance.new("UICorner", c)).CornerRadius = UDim.new(1, 0)
-						local f = {
-							button = L,
-							selBg = l,
-							selGrad = H,
-							sheen = e,
-							sheenGrad = P,
-							baseStroke = u,
-							selStroke = B,
-							selStrokeGrad = Z,
-							glow = X,
-							label = F,
-							ring = q,
-							ringStroke = h,
-							dot = c,
-							chevron = v,
-						}
-						d[o] = f
-						L.MouseEnter:Connect(function()
-							if E.getCurrent() == o then
-								return
-							end
-							if E.hoverGate and not E.hoverGate() then
-								return
-							end
-							FlyController.uiTween(
-								L,
-								{ BackgroundTransparency = 0.78 },
-								0.15,
-								Enum.EasingStyle.Sine
-							)
-							FlyController.uiTween(u, { Transparency = 0.6 }, 0.15, Enum.EasingStyle.Sine)
-							FlyController.uiTween(v, { TextTransparency = 0.35 }, 0.15, Enum.EasingStyle.Sine)
-						end)
-						L.MouseLeave:Connect(function()
-							FlyController.uiTween(L, { BackgroundTransparency = 0.9 }, 0.2, Enum.EasingStyle.Sine)
-							if E.getCurrent() ~= o then
-								FlyController.uiTween(u, { Transparency = 0.86 }, 0.2, Enum.EasingStyle.Sine)
-							end
-							FlyController.uiTween(v, { TextTransparency = 1 }, 0.2, Enum.EasingStyle.Sine)
-						end)
-						L.MouseButton1Click:Connect(function()
-							O(L)
-							E.onSelect(o, function()
-								w(false)
-							end)
+						local mark = Instance.new("Frame")
+						mark.Name = "Selecionada"
+						mark.Size = UDim2.fromOffset(8, 8)
+						mark.Position = UDim2.new(1, -21, 0.5, -4)
+						mark.BackgroundColor3 = vg
+						mark.BorderSizePixel = 0
+						mark.Parent = L
+						Instance.new("UICorner", mark).CornerRadius = UDim.new(0.5, 0)
+						d[o] = { button = L, label = F, mark = mark }
+						L.Activated:Connect(function()
+							E.onSelect(o, w)
 						end)
 					end
 				end
-				w(true)
-				task.spawn(function()
-					local U = os.clock()
-					while e.Parent do
-						if e.Visible then
-							local C = d[E.getCurrent()]
-							if C then
-								local J = os.clock() - U
-								C.sheenGrad.Offset = Vector2.new(math.sin(J * 0.55) * 0.9, 0)
-								C.selStrokeGrad.Rotation = (J * 42) % 360
-								C.ringStroke.Transparency = 0.2 + 0.25 * (0.5 + 0.5 * math.sin(J * 2.4))
-							end
-						end
-						RunService.Heartbeat:Wait()
-					end
-				end)
+				w()
 				if h then
 					local function U()
 						local U = ((h.Text:lower()):gsub("^%s+", "")):gsub("%s+$", "")
@@ -15744,9 +16059,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					getCurrent = function()
 						return R
 					end,
-					isPending = function()
-						return flightState.idlePendingRefly
-					end,
+
 					onSelect = function(C, J)
 						if R == C then
 							return
@@ -15811,6 +16124,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				N.Text = "Animação de Decolagem"
 				N.TextColor3 = fg
 				N.TextSize = 11
+					N.TextWrapped = true
+					N.TextScaled = true
+					Instance.new("UITextSizeConstraint", N).MaxTextSize = N.TextSize
 				N.Font = Enum.Font.GothamSemibold
 				N.TextXAlignment = Enum.TextXAlignment.Left
 				N.Parent = E
@@ -15891,231 +16207,131 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				N.BackgroundTransparency = 1
 				N.Visible = false
 				N.Parent = C
-				local A = nil
-				local o = nil
+				local panel = rg.container
+				local screen = panel.Parent
+				local popup, source, home, outside, previousOrder
 				local function t()
-					if A then
-						local C = A
-						A = nil
-						o = nil
-						C.ClipsDescendants = true
-						FlyController.uiTween(
-							C,
-							{
-								Size = C:GetAttribute("InlineDropdown") and UDim2.new(1, 0, 0, 0)
-									or UDim2.new(0, C.AbsoluteSize.X, 0, 0),
-								BackgroundTransparency = 1,
-							},
-							0.18,
-							Enum.EasingStyle.Quint
-						)
-						for U, C in ipairs(C:GetDescendants()) do
-							if C:IsA("TextLabel") or C:IsA("TextButton") then
-								pcall(function()
-									C.TextTransparency = 1
-								end)
-								pcall(function()
-									C.BackgroundTransparency = 1
-								end)
-							end
-							if C:IsA("UIStroke") then
-								pcall(function()
-									C.Transparency = 1
-								end)
-							end
-						end
-						task.delay(0.22, function()
-							pcall(function()
-								C:Destroy()
-							end)
-						end)
-					end
+					if outside then outside:Disconnect() outside = nil end
+					if popup then popup:Destroy() popup = nil end
+					if home and panel.Parent then panel.Position = home end
+					if previousOrder and screen.Parent then screen.DisplayOrder = previousOrder end
+					home, source, previousOrder = nil, nil, nil
 				end
 				rg.closeBoostDropdown = t
-				UserInputService.InputBegan:Connect(function(U, C)
-					if not A then
-						return
-					end
-					if
-						U.UserInputType ~= Enum.UserInputType.MouseButton1
-						and U.UserInputType ~= Enum.UserInputType.Touch
-					then
-						return
-					end
-					local J = U.Position
-					local function E(U)
-						if not U or not U.Parent then
-							return false
-						end
-						local C, E = pcall(function()
-							return U.AbsolutePosition
-						end)
-						local N, A = pcall(function()
-							return U.AbsoluteSize
-						end)
-						if not C or not N then
-							return false
-						end
-						return J.X >= E.X and (J.X <= E.X + A.X and (J.Y >= E.Y and J.Y <= E.Y + A.Y))
-					end
-					if E(A) or E(o) then
-						return
-					end
+				N.Destroying:Once(t)
+				local function L(button, options, current, title)
+					local same = source == button
 					t()
-				end)
-				local function L(C, E, N)
-					if A and o == C then
-						t()
-						return
+					if same or not rg.open or not N.Visible or rg.slideTween then return end
+					source = button
+					local hud = screen.Parent:FindFirstChild("HPXFlyMobileControls")
+					if hud and hud:IsA("ScreenGui") and hud.Enabled then
+						previousOrder = screen.DisplayOrder
+						screen.DisplayOrder = math.max(previousOrder, hud.DisplayOrder + 1)
 					end
-					t()
-					o = C
-					local inline = C:GetAttribute("InlineDropdown") == true
-					local L = Color3.fromRGB(10, 15, 30)
-					local X = Color3.fromRGB(0, 0, 255)
-					local l = Color3.fromRGB(255, 255, 255)
-					local H = Color3.fromRGB(255, 255, 255)
-					local e = Instance.new("Frame")
-					e.Name = "BoostDropdown"
-					e.BackgroundColor3 = L
-					e.BackgroundTransparency = 0.02
-					e.BorderSizePixel = 0
-					e.Size = inline and UDim2.new(1, 0, 0, 0) or UDim2.new(0, C.AbsoluteSize.X, 0, 0)
-					e.ZIndex = 20
-					e.ClipsDescendants = true
-					e:SetAttribute("InlineDropdown", inline)
-					e.LayoutOrder = C.LayoutOrder + 1
-					e.Parent = inline and C.Parent or J;
-					(Instance.new("UICorner", e)).CornerRadius = UDim.new(0, 13)
-					local P = Instance.new("UIStroke")
-					P.Color = Color3.new(1, 1, 1)
-					P.Transparency = 0.76
-					P.Thickness = 1
-					P.Parent = e
-					local D = Instance.new("Frame")
-					D.Size = UDim2.new(1, 0, 1, 0)
-					D.BackgroundTransparency = 1
-					D.ClipsDescendants = true
-					D.ZIndex = 20
-					D.Parent = e
-					if not inline then
-						local B = C.AbsolutePosition
-						local Z = J.AbsolutePosition
-						local F = B.X - Z.X
-						local v = ((B.Y - Z.Y) + C.AbsoluteSize.Y) + 6
-						local q = J.AbsoluteSize.X
-						if F + C.AbsoluteSize.X > q - 8 then
-							F = (q - C.AbsoluteSize.X) - 8
+					local size = screen.AbsoluteSize
+					local card = J.AbsolutePosition - screen.AbsolutePosition
+					local width = math.min(184, size.X - panel.AbsoluteSize.X - 28)
+					local step = 38
+					local visibleRows = math.min(#options, J.AbsoluteSize.Y < 300 and 3 or 4)
+					local height = math.min(J.AbsoluteSize.Y, 38 + visibleRows * step)
+					local left, top
+					if width >= 166 then
+						-- Abra à direita e desloque o painel só se faltar espaço.
+						local right = card.X + J.AbsoluteSize.X + 10
+						local shift = math.max(0, right + width + 10 - size.X)
+						if shift > 0 then
+							home = panel.Position
+							panel.Position = home - UDim2.fromOffset(shift, 0)
 						end
-						e.Position = UDim2.new(0, F, 0, v)
+						left = right - shift
+						top = card.Y + (J.AbsoluteSize.Y - height) / 2
+					else
+						-- Em retrato, cubra só o conteúdo e mantenha a coluna de abas livre.
+						width = math.min(184, J.AbsoluteSize.X - 12)
+						left = card.X + J.AbsoluteSize.X - width - 6
+						top = card.Y + (J.AbsoluteSize.Y - height) / 2
 					end
-					local h = Instance.new("ScrollingFrame")
-					h.Size = UDim2.new(1, -8, 1, -8)
-					h.Position = UDim2.new(0, 4, 0, 4)
-					h.BackgroundTransparency = 1
-					h.ScrollBarThickness = 3
-					h.ScrollingDirection = Enum.ScrollingDirection.Y
-					h.VerticalScrollBarInset = Enum.ScrollBarInset.Always
-					h.ScrollBarImageColor3 = Color3.fromRGB(0, 0, 255)
-					h.ScrollBarImageTransparency = 0.35
-					h.CanvasSize = UDim2.new(0, 0, 0, 0)
-					h.AutomaticCanvasSize = Enum.AutomaticSize.Y
-					h.ZIndex = 21
-					h.Parent = D
-					local W = Instance.new("UIListLayout")
-					W.Padding = UDim.new(0, 6)
-					W.Parent = h
-					local c = Instance.new("UIPadding")
-					c.PaddingTop = UDim.new(0, 2)
-					c.PaddingBottom = UDim.new(0, 2)
-					c.PaddingRight = UDim.new(0, 12)
-					c.Parent = h
-					local f = 42
-					for C, J in ipairs(E) do
-						local E = J.label == N
-						local A = Instance.new("TextButton")
-						A.Size = UDim2.new(1, 0, 0, f)
-						A.BackgroundColor3 = E and X or Fg
-						A.BackgroundTransparency = E and 0.18 or 0.9
-						A.Text = ""
-						A.AutoButtonColor = false
-						A.ZIndex = 21
-						A.Parent = h;
-						(Instance.new("UICorner", A)).CornerRadius = UDim.new(0, 11)
-						local stroke = Instance.new("UIStroke")
-						stroke.Color = E and hg or Color3.new(1, 1, 1)
-						stroke.Transparency = E and 0.28 or 0.86
-						stroke.Thickness = E and 1.2 or 1
-						stroke.Parent = A
-						if E then
-							local U = Instance.new("Frame")
-							U.Size = UDim2.new(0, 3, 0.55, 0)
-							U.Position = UDim2.new(0, 7, 0.225, 0)
-							U.BackgroundColor3 = hg
-							U.BorderSizePixel = 0
-							U.ZIndex = 22
-							U.Parent = A;
-							(Instance.new("UICorner", U)).CornerRadius = UDim.new(1, 0)
-							local C = Instance.new("UIStroke")
-							C.Color = hg
-							C.Transparency = 0.5
-							C.Thickness = 2
-							C.Parent = U
-						end
-						local o = Instance.new("TextLabel")
-						o.Size = UDim2.new(1, -18, 1, 0)
-						o.Position = UDim2.new(0, E and 20 or 14, 0, 0)
-						o.BackgroundTransparency = 1
-						o.Text = J.label
-						o.TextColor3 = E and l or H
-						o.Font = E and Enum.Font.GothamBold or Enum.Font.Gotham
-						o.TextSize = 14
-						o.TextScaled = true
-						o.TextWrapped = false
-						o.TextXAlignment = Enum.TextXAlignment.Left
-						o.TextTruncate = Enum.TextTruncate.AtEnd
-						local optionSizeConstraint = Instance.new("UITextSizeConstraint")
-						optionSizeConstraint.MinTextSize = 11
-						optionSizeConstraint.MaxTextSize = 15
-						optionSizeConstraint.Parent = o
-						o.ZIndex = 22
-						o.Parent = A
-						A.MouseEnter:Connect(function()
-							if not E then
-								FlyController.uiTween(
-									A,
-									{ BackgroundColor3 = X, BackgroundTransparency = 0.55 },
-									0.12,
-									Enum.EasingStyle.Sine
-								)
-								FlyController.uiTween(o, { TextColor3 = l }, 0.12, Enum.EasingStyle.Sine)
-							end
-						end)
-						A.MouseLeave:Connect(function()
-							if not E then
-								FlyController.uiTween(
-									A,
-									{ BackgroundColor3 = Fg, BackgroundTransparency = 0.9 },
-									0.12,
-									Enum.EasingStyle.Sine
-								)
-								FlyController.uiTween(o, { TextColor3 = H }, 0.12, Enum.EasingStyle.Sine)
-							end
-						end)
-						local e = J
-						A.MouseButton1Click:Connect(function()
+
+					local box = Instance.new("Frame")
+					box.Name = "BoostDropdown"
+					box.Size = UDim2.fromOffset(width, height)
+					box.Position = UDim2.fromOffset(math.round(left), math.round(top))
+					box.BackgroundColor3 = vg
+					box.BorderSizePixel = 0
+					box.Active = true
+					box.ZIndex = 30
+					box.Parent = screen
+					popup = box
+					Instance.new("UICorner", box).CornerRadius = UDim.new(0, 15)
+					local border = Instance.new("UIStroke", box)
+					border.Color = Color3.fromRGB(145, 145, 145)
+					border.Transparency = 0.2
+					local heading = Instance.new("TextLabel", box)
+					heading.Size = UDim2.new(1, -43, 0, 34)
+					heading.Position = UDim2.fromOffset(10, 0)
+					heading.BackgroundTransparency = 1
+					heading.Text = title
+					heading.Font = Enum.Font.GothamBold
+					heading.TextSize = 13
+					heading.TextColor3 = Fg
+					heading.TextXAlignment = Enum.TextXAlignment.Left
+					local close = Instance.new("TextButton", box)
+					close.Name = "Fechar"
+					close.Position = UDim2.new(1, -36, 0, 0)
+					close.Size = UDim2.fromOffset(34, 34)
+					close.BackgroundTransparency = 1
+					close.Text = "×"
+					close.Font = Enum.Font.GothamMedium
+					close.TextSize = 21
+					close.TextColor3 = Fg
+					close.Activated:Connect(t)
+					local list = Instance.new("ScrollingFrame", box)
+					list.Name = "Opcoes"
+					list.Size = UDim2.new(1, -12, 1, -42)
+					list.Position = UDim2.fromOffset(7, 34)
+					list.BackgroundTransparency = 1
+					list.BorderSizePixel = 0
+					list.ScrollBarThickness = 4
+					list.ScrollBarImageColor3 = hg
+					list.ScrollingDirection = Enum.ScrollingDirection.Y
+					list.CanvasSize = UDim2.fromOffset(0, math.max(0, #options * step - 4))
+					local selected = 1
+					for index, option in ipairs(options) do
+						local active = option.label == current
+						if active then selected = index end
+						local row = Instance.new("TextButton")
+						row.Name = "Opcao" .. index
+						row.Size = UDim2.new(1, -7, 0, step - 4)
+						row.Position = UDim2.fromOffset(0, (index - 1) * step)
+						row.BackgroundColor3 = active and Fg or Color3.fromRGB(31, 31, 31)
+						row.TextColor3 = active and vg or Fg
+						row.Text = option.label
+						row.Font = active and Enum.Font.GothamBold or Enum.Font.GothamMedium
+						row.TextScaled = true
+						row.TextWrapped = true
+						row.TextXAlignment = Enum.TextXAlignment.Left
+						row.Parent = list
+						local pad = Instance.new("UIPadding", row)
+						pad.PaddingLeft = UDim.new(0, 7)
+						pad.PaddingRight = UDim.new(0, 8)
+						Instance.new("UICorner", row).CornerRadius = UDim.new(0, 10)
+						Instance.new("UITextSizeConstraint", row).MaxTextSize = 13
+						row.Activated:Connect(function()
+							if popup ~= box then return end
 							t()
-							e.onSelect()
+							option.onSelect()
 						end)
 					end
-					local d = math.min(#E * (f + 6) + 12, 240)
-					A = e
-					FlyController.uiTween(
-						e,
-						{ Size = inline and UDim2.new(1, 0, 0, d) or UDim2.new(0, C.AbsoluteSize.X, 0, d) },
-						0.22,
-						Enum.EasingStyle.Quint
-					)
+					list.CanvasPosition = Vector2.new(0, math.max(0, (selected - 2) * step))
+					outside = UserInputService.InputBegan:Connect(function(input)
+						if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then return end
+						local function inside(gui)
+							local point = Vector2.new(input.Position.X, input.Position.Y) - gui.AbsolutePosition
+							return point.X >= 0 and point.Y >= 0 and point.X <= gui.AbsoluteSize.X and point.Y <= gui.AbsoluteSize.Y
+						end
+						if not inside(box) and not inside(panel) then t() end
+					end)
 				end
 				local X = Instance.new("ScrollingFrame")
 				X.Size = UDim2.new(1, 0, 1, 0)
@@ -16155,7 +16371,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				e.Text = ""
 				e.AutoButtonColor = false
 				e.LayoutOrder = 2
-				e:SetAttribute("InlineDropdown", true)
+
 				e.Parent = X;
 				(Instance.new("UICorner", e)).CornerRadius = UDim.new(0, 13)
 				local O = Instance.new("UIStroke")
@@ -16228,8 +16444,8 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					end
 					return C
 				end
-				e.MouseButton1Click:Connect(function()
-					L(e, D(), d == "Custom" and "Personalizado (modificado)" or d)
+				e.Activated:Connect(function()
+					L(e, D(), d == "Custom" and "Personalizado (modificado)" or d, "Predefinição")
 				end)
 				local B = Instance.new("TextButton")
 				B.Size = UDim2.new(1, 0, 0, 28)
@@ -16306,6 +16522,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					N.TextColor3 = cg
 					N.Font = Enum.Font.GothamBold
 					N.TextSize = 12
+					N.TextWrapped = true
+					N.TextScaled = true
+					Instance.new("UITextSizeConstraint", N).MaxTextSize = N.TextSize
 					N.TextXAlignment = Enum.TextXAlignment.Left
 					N.Parent = J
 					local A = Instance.new("TextButton")
@@ -16333,7 +16552,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					X.Font = Enum.Font.Gotham
 					X.TextSize = 13
 					X.TextScaled = true
-					X.TextWrapped = false
+					X.TextWrapped = true
 					X.TextXAlignment = Enum.TextXAlignment.Left
 					X.TextTruncate = Enum.TextTruncate.None
 					local currentNameSizeConstraint = Instance.new("UITextSizeConstraint")
@@ -16352,7 +16571,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					l.Parent = A
 					local H = C
 					local e = X
-					A.MouseButton1Click:Connect(function()
+					A.Activated:Connect(function()
 						local C = {}
 						for J, E in ipairs(h) do
 							local N = E
@@ -16391,31 +16610,11 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 							})
 						end
 						local J = ((W[y[H]] or {})).name or ""
-						L(A, C, J)
+						L(A, C, J, Y[H])
 					end)
 					V = (V + 44) + 6
 				end
-				X.InputBegan:Connect(function(U)
-					if
-						U.UserInputType == Enum.UserInputType.MouseButton1
-						or U.UserInputType == Enum.UserInputType.Touch
-					then
-						if A and A.Parent then
-							local position = U.Position
-							local origin = A.AbsolutePosition
-							local size = A.AbsoluteSize
-							if
-								position.X >= origin.X
-								and position.X <= origin.X + size.X
-								and position.Y >= origin.Y
-								and position.Y <= origin.Y + size.Y
-							then
-								return
-							end
-						end
-						t()
-					end
-				end)
+
 				local Q = false
 				B.MouseButton1Click:Connect(function()
 					t()
@@ -16470,40 +16669,17 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					N.BorderSizePixel = 0
 					N.Parent = J;
 					(Instance.new("UICorner", N)).CornerRadius = UDim.new(1, 0)
-					local A = Instance.new("UIGradient")
-					A.Color = ColorSequence.new({
-						ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 255)),
-						ColorSequenceKeypoint.new(1, hg),
-					})
-					A.Rotation = 90
-					A.Parent = N
-					local o = Instance.new("TextLabel")
-					o.Size = UDim2.new(0, 0, 1, 0)
-					o.AutomaticSize = Enum.AutomaticSize.X
-					o.Position = UDim2.new(0, 12, 0, 0)
-					o.BackgroundTransparency = 1
-					o.Text = U
-					o.TextColor3 = fg
-					o.TextSize = 10
-					o.Font = Enum.Font.GothamBold
-					o.TextXAlignment = Enum.TextXAlignment.Left
-					o.Parent = J
-					local L = Instance.new("Frame")
-					L.AnchorPoint = Vector2.new(1, 0.5)
-					L.Position = UDim2.new(1, -8, 0.5, 0)
-					L.BackgroundColor3 = Color3.new(1, 1, 1)
-					L.BackgroundTransparency = 0.8
-					L.BorderSizePixel = 0
-					L.Parent = J;
-					(Instance.new("UICorner", L)).CornerRadius = UDim.new(1, 0)
-					local X = Instance.new("UIGradient")
-					X.Transparency = NumberSequence.new({
-						NumberSequenceKeypoint.new(0, 1),
-						NumberSequenceKeypoint.new(1, 0.35),
-					})
-					X.Parent = L
-					local l = (TextService:GetTextSize(U, 10, Enum.Font.GothamBold, Vector2.new(1000, 22))).X
-					L.Size = UDim2.new(1, -((12 + l) + 16), 0, 1)
+					local label = Instance.new("TextLabel")
+					label.Size = UDim2.new(1, -18, 1, 0)
+					label.Position = UDim2.fromOffset(12, 0)
+					label.BackgroundTransparency = 1
+					label.Text = U
+					label.TextColor3 = fg
+					label.TextScaled = true
+					label.Font = Enum.Font.GothamBold
+					label.TextXAlignment = Enum.TextXAlignment.Left
+					Instance.new("UITextSizeConstraint", label).MaxTextSize = 11
+					label.Parent = J
 					return J
 				end
 				local function o(C, J, E, N)
@@ -16525,6 +16701,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					t.Text = J
 					t.TextColor3 = cg
 					t.TextSize = 12
+					t.TextWrapped = true
+					t.TextScaled = true
+					Instance.new("UITextSizeConstraint", t).MaxTextSize = t.TextSize
 					t.Font = Enum.Font.GothamMedium
 					t.TextXAlignment = Enum.TextXAlignment.Left
 					local L = Instance.new("Frame", A)
@@ -16571,6 +16750,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					X.Text = J
 					X.TextColor3 = cg
 					X.TextSize = 12
+					X.TextWrapped = true
+					X.TextScaled = true
+					Instance.new("UITextSizeConstraint", X).MaxTextSize = X.TextSize
 					X.Font = Enum.Font.GothamMedium
 					X.TextXAlignment = Enum.TextXAlignment.Left
 					local H = Instance.new("TextLabel", t)
@@ -16630,30 +16812,30 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 				local function X(C, J, N)
 					local A = Instance.new("TextButton")
-					A.Size = UDim2.new(1, 0, 0, 26)
-					A.BackgroundColor3 = yg
-					A.BackgroundTransparency = 0.94
+					A.Size = UDim2.new(1, 0, 0, 32)
+					A.BackgroundColor3 = Color3.fromRGB(191, 31, 43)
+					A.BackgroundTransparency = 0.12
 					A.Text = J
 					A.TextColor3 = fg
-					A.TextSize = 10
+					A.TextSize = 12
 					A.Font = Enum.Font.GothamBold
 					A.AutoButtonColor = false
 					A.LayoutOrder = C
 					A.Parent = E;
 					(Instance.new("UICorner", A)).CornerRadius = UDim.new(0, 10)
 					local o = Instance.new("UIStroke", A)
-					o.Color = yg
+					o.Color = Color3.fromRGB(255, 95, 105)
 					o.Transparency = 0.78
 					o.Thickness = 1
 					A.MouseEnter:Connect(function()
-						FlyController.uiTween(A, { BackgroundTransparency = 0.78 }, 0.15, Enum.EasingStyle.Sine)
+						FlyController.uiTween(A, { BackgroundTransparency = 0 }, 0.15, Enum.EasingStyle.Sine)
 						FlyController.uiTween(o, { Transparency = 0.4 }, 0.15, Enum.EasingStyle.Sine)
 					end)
 					A.MouseLeave:Connect(function()
-						FlyController.uiTween(A, { BackgroundTransparency = 0.94 }, 0.2, Enum.EasingStyle.Sine)
+						FlyController.uiTween(A, { BackgroundTransparency = 0.12 }, 0.2, Enum.EasingStyle.Sine)
 						FlyController.uiTween(o, { Transparency = 0.78 }, 0.2, Enum.EasingStyle.Sine)
 					end)
-					A.MouseButton1Click:Connect(function()
+					A.Activated:Connect(function()
 						if rg.capturing then
 							return
 						end
@@ -16690,12 +16872,15 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					o.Text = E.label
 					o.TextColor3 = cg
 					o.TextSize = 12
+					o.TextWrapped = true
+					o.TextScaled = true
+					Instance.new("UITextSizeConstraint", o).MaxTextSize = o.TextSize
 					o.Font = Enum.Font.GothamMedium
 					o.TextXAlignment = Enum.TextXAlignment.Left
 					local t = Instance.new("TextButton", N)
 					t.Size = UDim2.new(0, 78, 0, 26)
 					t.Position = UDim2.new(1, -116, 0.5, -13)
-					t.BackgroundColor3 = Color3.fromRGB(10, 15, 30)
+					t.BackgroundColor3 = vg
 					t.BackgroundTransparency = 0.12
 					t.Text = FlyController.prettyKeyName(flightConfig[E.cfg])
 					t.TextColor3 = Color3.fromRGB(255, 255, 255)
@@ -16704,7 +16889,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					t.AutoButtonColor = false
 					(Instance.new("UICorner", t)).CornerRadius = UDim.new(0, 8)
 					local L = Instance.new("UIStroke", t)
-					L.Color = Color3.fromRGB(0, 0, 255)
+					L.Color = hg
 					L.Transparency = 0.5
 					L.Thickness = 1
 					t.MouseEnter:Connect(function()
@@ -16731,7 +16916,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					X.AutoButtonColor = false
 					(Instance.new("UICorner", X)).CornerRadius = UDim.new(0, 8)
 					local l = Instance.new("UIStroke", X)
-					l.Color = yg
+					l.Color = hg
 					l.Transparency = 0.7
 					l.Thickness = 1
 					X.MouseEnter:Connect(function()
@@ -16977,17 +17162,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					end
 				end)
 				Lg.frame.Parent = E
-				local Xg = Lg.toggle
-				local lg
-				lg = RunService.Heartbeat:Connect(function()
-					if runtime.killed or not E.Parent then
-						lg:Disconnect()
-						return
-					end
-					if Xg then
-						Xg.set(flightState.fpWanted)
-					end
-				end)
+				rg.firstPersonToggle = Lg.toggle
 				u = u + 1
 				local Hg = L(u, "Deslizamento", function()
 					return flightState.driftAmount
@@ -17025,6 +17200,9 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					N.BackgroundTransparency = 1
 					N.TextColor3 = Color3.fromRGB(255, 255, 255)
 					N.TextSize = 11
+					N.TextWrapped = true
+					N.TextScaled = true
+					Instance.new("UITextSizeConstraint", N).MaxTextSize = N.TextSize
 					N.Font = Enum.Font.GothamBold
 					N.TextXAlignment = Enum.TextXAlignment.Left
 					N.Text = "AVANÇADO  \226\150\182"
@@ -17186,7 +17364,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				u = u + 1
 				local mg = Instance.new("Frame")
 				mg.Size = UDim2.new(1, 0, 0, 52)
-				mg.BackgroundColor3 = Color3.fromRGB(10, 15, 30)
+				mg.BackgroundColor3 = Color3.fromRGB(18, 18, 18)
 				mg.BackgroundTransparency = 0.04
 				mg.LayoutOrder = u
 				mg.Parent = E;
@@ -17209,167 +17387,161 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				return E
 			end
 			local function G()
-				if rg.container and rg.container.Parent then
-					return
-				end
-				local o = H()
-				local t = Instance.new("CanvasGroup")
-				t.Name = "Panel"
-				t.AnchorPoint = Vector2.new(0.5, 0.5)
-				t.Size = UDim2.fromScale(widthScale, heightScale)
-				t.Position = UDim2.fromScale(0.5, 0.5)
-				t.BackgroundTransparency = 1
-				t.GroupTransparency = 1
-				t.Visible = false
-				t.Parent = o
-				rg.container = t
-				local X = Instance.new("Frame")
-				X.Size = UDim2.new(1, 0, 1, 0)
-				X.BackgroundColor3 = vg
-				X.BackgroundTransparency = 0
-				X.BorderSizePixel = 0
-				X.ClipsDescendants = true
-				X.Parent = t
-				rg.card = X;
-				(Instance.new("UICorner", X)).CornerRadius = UDim.new(0, 22)
-				local Jd=false
-				local Ed=nil
-				local Nd=nil
-				X.InputBegan:Connect(function(U)
-					if U.UserInputType==Enum.UserInputType.MouseButton1 or U.UserInputType==Enum.UserInputType.Touch then
-						Jd=true
-						Ed=U.Position
-						Nd=t.Position
-					end
+				if rg.container and rg.container.Parent then return end
+				local screen = H()
+				local panel = Instance.new("CanvasGroup")
+				panel.Name = "Panel"
+				panel.AnchorPoint = Vector2.new(0.5, 0.5)
+				panel.Position = UDim2.fromScale(0.5, 0.5)
+				panel.BackgroundTransparency = 1
+				panel.GroupTransparency = 1
+				panel.Visible = false
+				panel.Parent = screen
+				rg.container = panel
+
+				local card = Instance.new("Frame")
+				card.Name = "Card"
+				card.BackgroundColor3 = vg
+				card.BorderSizePixel = 0
+				card.ClipsDescendants = true
+				card.Parent = panel
+				rg.card = card
+				Instance.new("UICorner", card).CornerRadius = UDim.new(0, 16)
+				local border = Instance.new("UIStroke", card)
+				border.Color = Color3.fromRGB(166, 166, 166)
+				border.Transparency = 0.32
+				border.Thickness = 1.5
+
+				local header = Instance.new("TextLabel")
+				header.Name = "Title"
+				header.Size = UDim2.new(1, -54, 0, 36)
+				header.Position = UDim2.fromOffset(13, 0)
+				header.BackgroundTransparency = 1
+				header.TextColor3 = cg
+				header.Font = Enum.Font.GothamBold
+				header.TextSize = 15
+				header.TextXAlignment = Enum.TextXAlignment.Left
+				header.Active = true
+				header.Parent = card
+				local close = Instance.new("TextButton")
+				close.Name = "Fechar"
+				close.Size = UDim2.fromOffset(38, 36)
+				close.Position = UDim2.new(1, -40, 0, 0)
+				close.BackgroundTransparency = 1
+				close.TextColor3 = Color3.fromRGB(220, 220, 220)
+				close.Text = "×"
+				close.Font = Enum.Font.GothamMedium
+				close.TextSize = 24
+				close.Parent = card
+				close.Activated:Connect(function()
+					if rg.open then Vg() end
 				end)
-				X.InputEnded:Connect(function(U)
-					if U.UserInputType==Enum.UserInputType.MouseButton1 or U.UserInputType==Enum.UserInputType.Touch then
-						Jd=false
-					end
-				end)
-				UserInputService.InputChanged:Connect(function(U)
-					if not Jd then return end
-					if U.UserInputType~=Enum.UserInputType.MouseMovement and U.UserInputType~=Enum.UserInputType.Touch then return end
-					local C=U.Position-Ed
-					if C.Magnitude>10 then
-						t.Position=UDim2.new(Nd.X.Scale,Nd.X.Offset+C.X,Nd.Y.Scale,Nd.Y.Offset+C.Y)
-					end
-				end)
-				local pg = Instance.new("Frame")
-				pg.Name = "PanelBorder"
-				pg.Size = UDim2.new(1, 0, 1, 0)
-				pg.BackgroundTransparency = 1
-				pg.BorderSizePixel = 0
-				pg.ZIndex = 10
-				pg.Parent = t;
-				(Instance.new("UICorner", pg)).CornerRadius = UDim.new(0, 22)
-				local l = Instance.new("UIStroke")
-				l.Thickness = 2
-				l.Transparency = 0.34
-				l.Color = Color3.fromRGB(0, 0, 255)
-				l.Parent = pg
-				local V = Instance.new("Frame")
-				V.Size = UDim2.new(1, -28, 0, 38)
-				V.Position = UDim2.new(0, 14, 0, 6)
-				V.BackgroundColor3 = vg
-				V.BackgroundTransparency = 0.08
-				V.Parent = X;
-				(Instance.new("UICorner", V)).CornerRadius = UDim.new(0, 12)
-				local Q = Instance.new("UIStroke")
-				Q.Color = hg
-				Q.Transparency = 0.55
-				Q.Thickness = 1
-				Q.Parent = V
-				local r = Instance.new("Frame")
-				r.Size = UDim2.new(0.25, -4, 1, -4)
-				r.Position = UDim2.new(0, 2, 0, 2)
-				r.BackgroundColor3 = hg
-				r.BackgroundTransparency = 0.02
-				r.BorderSizePixel = 0
-				r.Parent = V;
-				(Instance.new("UICorner", r)).CornerRadius = UDim.new(0, 10)
-				local k = Instance.new("UIStroke")
-				k.Color = hg
-				k.Transparency = 0.7
-				k.Thickness = 1
-				k.Parent = r
-				local function m(U, C, J)
-					local E = Instance.new("TextButton")
-					E.Size = UDim2.new(0.25, -4, 1, 0)
-					E.Position = C
-					E.BackgroundTransparency = 1
-					E.Text = U
-					E.Font = Enum.Font.GothamBold
-					E.TextSize = 14
-					E.TextScaled = true
-					E.TextWrapped = false
-					E.TextTruncate = Enum.TextTruncate.AtEnd
-					E.TextColor3 = J and cg or fg
-					E.AutoButtonColor = false
-					E.Parent = V
-					local sizeConstraint = Instance.new("UITextSizeConstraint")
-					sizeConstraint.MinTextSize = 12
-					sizeConstraint.MaxTextSize = 14
-					sizeConstraint.Parent = E
-					return E
-				end
-				local M = m("POSES", UDim2.new(0, 2, 0, 0), true)
-				local T = m("DECOLAR", UDim2.new(0.25, 2, 0, 0), false)
-				local a = m("IMPULSOS", UDim2.new(0.5, 2, 0, 0), false)
-				local z = m("AJUSTES", UDim2.new(0.75, 2, 0, 0), false)
-				local K = Instance.new("Frame")
-				K.Size = UDim2.new(1, -28, 1, -60)
-				K.Position = UDim2.new(0, 14, 0, 56)
-				K.BackgroundTransparency = 1
-				K.Parent = X
-				local b = I(K)
-				local R = x(K)
-				local s = g(K, X)
-				local j = p(K)
-				local G = {
-					idles = UDim2.new(0, 2, 0, 2),
-					takeoffs = UDim2.new(0.25, 2, 0, 2),
-					boosts = UDim2.new(0.5, 2, 0, 2),
-					settings = UDim2.new(0.75, 2, 0, 2),
+
+				local content = Instance.new("Frame")
+				content.Name = "Content"
+				content.Size = UDim2.new(1, -22, 1, -46)
+				content.Position = UDim2.fromOffset(11, 36)
+				content.BackgroundTransparency = 1
+				content.Parent = card
+				local tabs = {
+					{key="idles", label="Poses", icon="rbxassetid://137427268515018"},
+					{key="takeoffs", label="Decolar", icon="rbxassetid://122852532412664"},
+					{key="boosts", label="Impulsos", icon="rbxassetid://103294046656464"},
+					{key="settings", label="Ajustes", icon="rbxassetid://96884028487850"},
 				}
-				local n = { idles = M, takeoffs = T, boosts = a, settings = z }
-				local i = { idles = b, takeoffs = R, boosts = s, settings = j }
-				local Ug = "idles"
-				local function Cg(C)
-					if Ug == C then
-						return
+				local function moveTo(x, y)
+					local room = (screen.AbsoluteSize - panel.AbsoluteSize) * 0.5
+					local dx, dy = math.max(0, room.X - 4), math.max(0, room.Y - 4)
+					panel.Position = UDim2.new(0.5, math.clamp(x, -dx, dx), 0.5, math.clamp(y, -dy, dy))
+				end
+				local function layout()
+					if rg.closeBoostDropdown then rg.closeBoostDropdown() end
+					local size = screen.AbsoluteSize
+					if size.X < 1 or size.Y < 1 then return end
+					local height = math.floor(math.min(384, size.Y * 0.75, 126 + size.Y * 0.41))
+					local diameter = math.clamp(math.floor(math.min(height * 0.19, size.X * 0.145)), 36, 60)
+					local width = math.min(math.floor(size.X * 0.93), diameter + 16 + math.clamp(math.floor(height * 0.79), 250, 304))
+					local inset = diameter + 13
+					panel.Size = UDim2.fromOffset(width, height)
+					card.Position = UDim2.fromOffset(inset, 3)
+					card.Size = UDim2.new(1, -inset - 3, 1, -6)
+					for index, tab in ipairs(tabs) do
+						local top = 5 + math.round((height - diameter - 10) * (index - 1) / (#tabs - 1))
+						tab.button.Size = UDim2.fromOffset(diameter, diameter)
+						tab.button.Position = UDim2.fromOffset(3, top)
 					end
-					if rg.closeBoostDropdown then
-						pcall(rg.closeBoostDropdown)
-					end
-					Ug = C
-					FlyController.uiTween(r, { Position = G[C] }, 0.3, Enum.EasingStyle.Quint)
-					for J, E in pairs(n) do
-						FlyController.uiTween(
-							E,
-							{ TextColor3 = (J == C) and cg or fg },
-							0.2,
-							Enum.EasingStyle.Sine
-						)
-					end
-					for U, J in pairs(i) do
-						J.Visible = (U == C)
+					if not rg.slideTween then moveTo(panel.Position.X.Offset, panel.Position.Y.Offset) end
+				end
+				local selected
+				local function selectTab(key)
+					if key == selected then return end
+					if rg.closeBoostDropdown then rg.closeBoostDropdown() end
+					selected = key
+					for _, tab in ipairs(tabs) do
+						local active = tab.key == key
+						tab.page.Visible = active
+						tab.button:SetAttribute("Selecionada", active)
+						tab.button.BackgroundColor3 = active and Fg or Color3.fromRGB(172, 172, 172)
+						tab.stroke.Color = active and vg or Color3.fromRGB(45, 45, 45)
+						tab.stroke.Thickness = active and 2.5 or 1
+						tab.iconView.ImageTransparency = active and 0 or 0.12
+						if active then header.Text = tab.label end
 					end
 				end
-				rg.switchTab = Cg
-				M.MouseButton1Click:Connect(function()
-					Cg("idles")
+				for _, tab in ipairs(tabs) do
+					local button = Instance.new("ImageButton")
+					button.Name = tab.label
+					button.AutoButtonColor = true
+					button.Image = ""
+					button.BorderSizePixel = 0
+					button.Parent = panel
+					Instance.new("UICorner", button).CornerRadius = UDim.new(0.5, 0)
+					tab.button = button
+					tab.stroke = Instance.new("UIStroke", button)
+					local icon = Instance.new("ImageLabel")
+					icon.Name = "Icon"
+					icon.BackgroundTransparency = 1
+					icon.AnchorPoint = Vector2.new(0.5, 0.5)
+					icon.Position = UDim2.fromScale(0.5, 0.5)
+					icon.Size = UDim2.fromScale(0.88, 0.88)
+					icon.Image = tab.icon
+					icon.ScaleType = Enum.ScaleType.Fit
+					icon.Parent = button
+					tab.iconView = icon
+					button.Activated:Connect(function() selectTab(tab.key) end)
+				end
+				layout()
+				tabs[1].page = I(content)
+				tabs[2].page = x(content)
+				tabs[3].page = g(content, card)
+				tabs[4].page = p(content)
+				for _, tab in ipairs(tabs) do tab.page.Name = tab.key end
+				rg.switchTab = selectTab
+				selectTab("idles")
+
+				-- Só o cabeçalho arrasta o painel. A lista fica livre para rolar no toque.
+				local dragging, start, origin
+				header.InputBegan:Connect(function(input)
+					if input.UserInputType ~= Enum.UserInputType.MouseButton1 and input.UserInputType ~= Enum.UserInputType.Touch then return end
+					if rg.slideTween then return end
+					if rg.closeBoostDropdown then rg.closeBoostDropdown() end
+					dragging, start, origin = input, input.Position, panel.Position
 				end)
-				T.MouseButton1Click:Connect(function()
-					Cg("takeoffs")
+				local drag = UserInputService.InputChanged:Connect(function(input)
+					if not dragging or not rg.open then return end
+					if input ~= dragging and not (dragging.UserInputType == Enum.UserInputType.MouseButton1 and input.UserInputType == Enum.UserInputType.MouseMovement) then return end
+					local delta = input.Position - start
+					moveTo(origin.X.Offset + delta.X, origin.Y.Offset + delta.Y)
 				end)
-				a.MouseButton1Click:Connect(function()
-					Cg("boosts")
+				local release = UserInputService.InputEnded:Connect(function(input)
+					if input == dragging then dragging = nil end
 				end)
-				z.MouseButton1Click:Connect(function()
-					Cg("settings")
+				local resize = screen:GetPropertyChangedSignal("AbsoluteSize"):Connect(layout)
+				panel.Destroying:Once(function()
+					drag:Disconnect()
+					release:Disconnect()
+					resize:Disconnect()
 				end)
-				b.Visible = true
 			end
 			Qg = function()
 				G()
@@ -17398,6 +17570,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				if not C then
 					return
 				end
+				if rg.closeBoostDropdown then rg.closeBoostDropdown() end
 				rg.open = false
 				runtime.guiOpen = false
 				local J = rg.slidePosition or C.Position
@@ -19218,13 +19391,13 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				FlyController.clearSubaruStairs()
 				return
 			end
-	
+
 			if runtime.subaruAura and runtime.subaruAura.character == character then
 				return
 			end
 			FlyController.stopSubaruAura()
 			FlyController.clearSubaruStairs()
-	
+
 			local highlight = Instance.new("Highlight")
 			highlight.Name = "HPXSubaruFlightAura"
 			highlight.Adornee = character
@@ -19234,7 +19407,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			highlight.OutlineTransparency = 0.04
 			highlight.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
 			highlight.Parent = character
-	
+
 			local light = Instance.new("PointLight")
 			light.Name = "HPXSubaruFlightAuraLight"
 			light.Color = Color3.fromRGB(0, 255, 100)
@@ -19242,7 +19415,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			light.Range = 7
 			light.Shadows = false
 			light.Parent = rootPart
-	
+
 			runtime.subaruAura = {
 				character = character,
 				highlight = highlight,
@@ -19273,7 +19446,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				FlyController.clearSubaruStairs()
 				return
 			end
-	
+
 			local leftFoot = character and character:FindFirstChild("LeftFoot")
 			local rightFoot = character and character:FindFirstChild("RightFoot")
 			local feetPosition
@@ -19287,7 +19460,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				local footOffset = (humanoid and humanoid.HipHeight or 2) + rootPart.Size.Y * 0.5 + 0.4
 				feetPosition = rootPart.Position - Vector3.new(0, footOffset, 0)
 			end
-	
+
 			local direction = runtime.baseVel or rootPart.AssemblyLinearVelocity
 			if direction.Magnitude < 3 then
 				direction = rootPart.CFrame.LookVector
@@ -19298,7 +19471,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			else
 				forward = forward.Unit
 			end
-	
+
 			local stepCount = 10
 			local stepSpacing = 1.35
 			local stepRise = 0.38
@@ -19311,7 +19484,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				stairs = {}
 				runtime.subaruStairs = stairs
 			end
-	
+
 			for index = 1, stepCount do
 				local entry = stairs[index]
 				if not entry or not entry.aura or not entry.step or not entry.aura.Parent or not entry.step.Parent then
@@ -19331,7 +19504,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					aura.Color = Color3.fromRGB(0, 255, 100)
 					aura.Transparency = 0.12
 					aura.Parent = workspace
-	
+
 					local step = Instance.new("Part")
 					step.Name = "HPXSubaruFlightStep"
 					step.Size = Vector3.new(2.1, 0.28, 1.15)
@@ -19344,7 +19517,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					step.Color = Color3.fromRGB(8, 8, 12)
 					step.Transparency = 0.02
 					step.Parent = workspace
-	
+
 					local outline = Instance.new("Highlight")
 					outline.Name = "HPXSubaruFlightStepOutline"
 					outline.Adornee = step
@@ -19353,21 +19526,21 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					outline.OutlineTransparency = 0.02
 					outline.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
 					outline.Parent = step
-	
+
 					entry = { aura = aura, step = step, outline = outline }
 					stairs[index] = entry
 				end
 				if not entry.outline or not entry.outline.Parent then
 					entry.outline = entry.step:FindFirstChildOfClass("Highlight")
 				end
-	
+
 				local distance = (((index - 1) * stepSpacing + travel) % trackLength) - (trackLength * 0.5)
 				local height = (distance / stepSpacing) * stepRise
 				local position = feetPosition + forward * distance + Vector3.new(0, height - 0.2, 0)
 				local frame = CFrame.lookAt(position, position + forward)
 				entry.aura.CFrame = frame * CFrame.new(0, -0.13, 0)
 				entry.step.CFrame = frame * CFrame.new(0, 0.035, 0)
-	
+
 				local fade = math.clamp((math.abs(distance) - (trackLength * 0.5 - stepSpacing)) / stepSpacing, 0, 1)
 				local greenFade = math.clamp((fade - 0.12) / 0.88, 0, 1)
 				entry.aura.Transparency = 0.48 + fade * 0.52
@@ -19377,7 +19550,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					entry.outline.OutlineTransparency = 0.12 + fade * 0.88
 				end
 			end
-	
+
 			for index = #stairs, stepCount + 1, -1 do
 				local entry = stairs[index]
 				if entry then
@@ -20149,7 +20322,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 			runtime.flyServicesStarted = true
 			task.spawn(FlyController.cacheSelectedAnimations)
-			task.spawn(FlyController.cacheAllAnimations)
 			task.spawn(FlyController.cacheAllSounds)
 			task.spawn(function()
 				task.wait(10)
@@ -20474,6 +20646,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				)
 			elseif flightState.quickTogglesEnabled and E == flightConfig.KEY_QUICK_FP then
 				flightState.fpWanted = not flightState.fpWanted
+				if rg.firstPersonToggle then rg.firstPersonToggle.set(flightState.fpWanted) end
 				if flightState.fpWanted then
 					if flightState.flying then
 						FlyController.enterFirstPerson()
@@ -20887,7 +21060,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		return runtime.cleanup
 	end
-	
+
 	-- Only this small click listener runs when the HPX panel opens.
 	local environment = (getgenv and getgenv()) or _G
 	local previousStartup = environment.INVINCIBLE_FLY_BOOTSTRAP
@@ -20901,14 +21074,14 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 	end
 	environment.INVINCIBLE_FLY_RUNNING = false
-	
+
 	local startup = { cancelled = false, loading = false, enabled = false, connections = {} }
 	environment.INVINCIBLE_FLY_BOOTSTRAP = startup
 	function startup.cancel()
 		startup.cancelled = true
 		startup.enabled = false
 		if startup.setFlyKeyGate then
-			startup.setFlyKeyGate(true)
+	        startup.setFlyKeyGate(false)
 		end
 		if startup.activationButton and startup.activationButton.Parent then
 			pcall(function()
@@ -20919,9 +21092,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			connection:Disconnect()
 		end
 		startup.connections = {}
-		if startup.key and _G.HPX_Atalhos and _G.HPX_Atalhos[startup.key.Name] == "FlyEnabled" then
-			_G.HPX_Atalhos[startup.key.Name] = nil
-		end
 		if startup.cleanup then
 			startup.cleanup()
 			startup.cleanup = nil
@@ -20934,7 +21104,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			environment.INVINCIBLE_FLY_BOOTSTRAP = nil
 		end
 	end
-	
+
 	local function isFlyActivationButton(candidate)
 		if not candidate or not candidate:IsA("GuiButton") then
 			return false
@@ -20951,7 +21121,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		label = string.lower(label):gsub("%s+", "")
 		return label == "voar" or label == "fly"
 	end
-	
+
 	local function findActivationButton()
 		if script and isFlyActivationButton(script.Parent) then
 			return script.Parent
@@ -20987,7 +21157,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end
 	end
-	
+
 	local function bindActivationButton(button)
 		local inputService = game:GetService("UserInputService")
 		local contextActionService = game:GetService("ContextActionService")
@@ -20999,7 +21169,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		local flyKeyGateName = "HPX_FlyDisabled_FKey"
 		local flyKeyGateBound = false
 		_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-		local shortcuts = _G.HPX_Atalhos
 		startup.activationButton = button
 		pcall(function()
 			button.Active = true
@@ -21009,25 +21178,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			button:SetAttribute("HPXFlyEnabled", false)
 		end)
 		startup.originalColor = button.BackgroundColor3
-		local keyButton
-		for _, candidate in ipairs(button:GetDescendants()) do
-			local name = string.lower(candidate.Name)
-			if (candidate:IsA("TextBox") or candidate:IsA("TextButton"))
-				and (name == "keybutton" or name == "key" or name == "tecla" or name == "atalho") then
-				keyButton = candidate
-				break
-			end
-		end
-		if not keyButton and button.Parent then
-			for _, candidate in ipairs(button.Parent:GetChildren()) do
-				local name = string.lower(candidate.Name)
-				if (candidate:IsA("TextBox") or candidate:IsA("TextButton"))
-					and (name == "atalhoflybutton" or name == "atalhovoarbutton" or name == "atalhovoobutton") then
-					keyButton = candidate
-					break
-				end
-			end
-		end
 		local function connect(signal, callback)
 			table.insert(startup.connections, signal:Connect(callback))
 		end
@@ -21061,52 +21211,6 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				-- Os controles extras so aparecem quando o botao principal fica verde
 				-- e o dispositivo esta usando entrada de toque, como o atalho do menu.
 				mobileGui.Enabled = startup.enabled == true and isTouchInput(inputService)
-			end
-		end
-		local updatingText = false
-		local function setText(text)
-			if not keyButton or not keyButton.Parent then return end
-			updatingText = true
-			keyButton.Text = text
-			updatingText = false
-		end
-		local function updateKeyText()
-			setText(startup.key and startup.key.Name or "-")
-		end
-		local function keyFromText(text)
-			local name = string.upper(text or "")
-			if not name:match("^[A-Z0-9]$") then return nil end
-			local ok, key = pcall(function() return Enum.KeyCode[name] end)
-			return ok and key or nil
-		end
-		local defaultReserved = { F = true, M = true, W = true, A = true, S = true, D = true,
-			Q = true, C = true, Y = true, V = true }
-		local notice = 0
-		local function defineKey(key)
-			if not key or keyFromText(key.Name) ~= key then return end
-			local available = startup.canBindKey and startup.canBindKey(key)
-			if not startup.canBindKey then available = not defaultReserved[key.Name] end
-			local owner = shortcuts[key.Name]
-			notice = notice + 1
-			startup.capturing = false
-			startup.suppressedKey = key
-			if not available or (owner and owner ~= "FlyEnabled") then
-				setText("USADA")
-				local currentNotice = notice
-				task.delay(1.2, function()
-					if not startup.cancelled and notice == currentNotice then updateKeyText() end
-				end)
-			else
-				if startup.key and shortcuts[startup.key.Name] == "FlyEnabled" then
-					shortcuts[startup.key.Name] = nil
-				end
-				startup.key = key
-				shortcuts[key.Name] = "FlyEnabled"
-				updateKeyText()
-				if startup.onKeyChanged then startup.onKeyChanged() end
-			end
-			if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
-				keyButton:ReleaseFocus()
 			end
 		end
 		local pendingMobileActions = {}
@@ -21192,49 +21296,40 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			control.Name = name
 			control.AnchorPoint = Vector2.new(0.5, 0.5)
 			control.Size = UDim2.fromScale(0, 0)
-			control.BackgroundColor3 = Color3.fromRGB(10, 15, 30)
+			control.BackgroundColor3 = Color3.fromRGB(245, 245, 245)
 			control.BorderSizePixel = 0
-			control.AutoButtonColor = false
+			control.AutoButtonColor = true
 			control.Active = true
 			control.Text = ""
 			control.Parent = parent
 			local corner = Instance.new("UICorner")
 			corner.CornerRadius = UDim.new(0.5, 0)
 			corner.Parent = control
-			for index, layer in ipairs({ { 8, 0.94 }, { 4, 0.78 } }) do
-				local glow = Instance.new("UIStroke")
-				glow.Name = "BrilhoAzul" .. index
-				glow.Color = Color3.fromRGB(25, 65, 190)
-				glow.Thickness = layer[1]
-				glow.Transparency = layer[2]
-				glow.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-				glow.Parent = control
-			end
 			local stroke = Instance.new("UIStroke")
-			stroke.Name = "BordaNeon"
-			stroke.Color = Color3.fromRGB(25, 65, 190)
+			stroke.Name = "Borda"
+			stroke.Color = Color3.fromRGB(8, 8, 8)
 			stroke.Thickness = 2
 			stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 			stroke.Parent = control
-	
+
 			local badge = Instance.new("Frame")
 			badge.Name = "FundoDoIcone"
 			badge.AnchorPoint = Vector2.new(0.5, 0.5)
 			badge.Position = UDim2.fromScale(0.5, 0.5)
-			badge.Size = UDim2.fromScale(0.72, 0.72)
-			badge.BackgroundColor3 = Color3.fromRGB(134, 159, 205)
+			badge.Size = UDim2.fromScale(0.76, 0.76)
+			badge.BackgroundTransparency = 1
 			badge.BorderSizePixel = 0
 			badge.Parent = control
 			local badgeCorner = Instance.new("UICorner")
 			badgeCorner.CornerRadius = UDim.new(0.5, 0)
 			badgeCorner.Parent = badge
-	
+
 			if imageId then
 				local icon = Instance.new("ImageLabel")
 				icon.Name = "Icone"
 				icon.AnchorPoint = Vector2.new(0.5, 0.5)
 				icon.Position = UDim2.fromScale(0.5, 0.5)
-				icon.Size = UDim2.fromScale(0.78, 0.78)
+				icon.Size = UDim2.fromScale(0.86, 0.86)
 				icon.BackgroundTransparency = 1
 				icon.Image = imageId
 				icon.ScaleType = Enum.ScaleType.Fit
@@ -21295,7 +21390,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			bounds.Size = UDim2.fromScale(1, 1)
 			bounds.Active = false
 			bounds.Parent = mobileGui
-	
+
 			local hudEditing = false
 			local editRevision = 0
 			local jumpButton
@@ -21312,11 +21407,11 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					jumpSize = jumpButton.AbsoluteSize
 					jumpCenter = jumpButton.AbsolutePosition - bounds.AbsolutePosition + jumpSize * 0.5
 				end
-				local gap = 10
+				local gap = 9
 				local step = diameter + gap
 				local top = jumpCenter.Y - (jumpSize.Y + diameter) * 0.5 - gap
 				local side = (jumpSize.X + diameter) * 0.5 + gap
-				local flyX = jumpCenter.X + step * 0.35
+				local flyX = math.min(jumpCenter.X + step * 0.32, size.X - diameter * 0.5 - 8)
 				if slot == "gear" then
 					return Vector2.new(flyX - step, top)
 				elseif slot == "fly" then
@@ -21324,9 +21419,8 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				elseif slot == "boost" then
 					return Vector2.new(jumpCenter.X - side, jumpCenter.Y)
 				end
-				local right = jumpCenter.X + side
-				if right + diameter * 0.5 + 8 <= size.X then
-					return Vector2.new(right, jumpCenter.Y)
+				if size.Y > size.X then
+					return Vector2.new(flyX - 2 * step, top)
 				end
 				return Vector2.new(flyX, top - step)
 			end
@@ -21353,7 +21447,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 				layoutShortcuts()
 			end
-	
+
 			local function bindDraggableButton(control, slot, action)
 				local gestures = setmetatable({}, { __mode = "k" })
 				local pointer
@@ -21383,7 +21477,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					local size = bounds.AbsoluteSize
 					local shortSide = math.min(size.X, size.Y)
 					if shortSide <= 0 then return end
-					diameter = math.min(shortSide, math.clamp(shortSide * 0.09, 36, 48))
+					diameter = math.min(shortSide, math.clamp(math.round(shortSide * 0.12), 44, 56))
 					control.Size = UDim2.fromScale(diameter / size.X, diameter / size.Y)
 					local center = customized and positionInPixels(size) or jumpLayout(slot, size, diameter)
 					moveTo(center, size)
@@ -21455,26 +21549,29 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end)
 				table.insert(shortcutLayouts, fitShortcut)
 			end
-	
+
 			local fly, _, flyBorder = makeMobileButton(bounds, "FlyButton", "rbxassetid://75673737775696")
 			local config, _, configBorder = makeMobileButton(bounds, "ConfigButton", "rbxassetid://133788644718440")
 			local boost, boostBadge, boostBorder = makeMobileButton(bounds, "BoostButton")
 			local lock, lockBadge, lockBorder = makeMobileButton(bounds, "LockButton")
-	
+
 			local boostLabel = Instance.new("TextLabel")
 			boostLabel.Name = "Nivel"
 			boostLabel.BackgroundTransparency = 1
 			boostLabel.Size = UDim2.fromScale(1, 1)
 			boostLabel.Font = Enum.Font.GothamBold
 			boostLabel.TextScaled = true
-			boostLabel.TextColor3 = Color3.fromRGB(10, 15, 30)
+			boost.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+			boostBorder.Color = Color3.new(1, 1, 1)
+			boostLabel.TextColor3 = Color3.new(1, 1, 1)
+			Instance.new("UITextSizeConstraint", boostLabel).MaxTextSize = 17
 			boostLabel.Parent = boostBadge
 			startup.onBoostLevelChanged = function(level)
 				boostLabel.Text = "B" .. tostring(level)
 			end
 			startup.onBoostLevelChanged(0)
-	
-			local ink = Color3.fromRGB(10, 15, 30)
+
+			local ink = Color3.fromRGB(10, 10, 10)
 			local shackle = Instance.new("Frame")
 			shackle.Name = "Arco"
 			shackle.AnchorPoint = Vector2.new(0.5, 0.5)
@@ -21501,11 +21598,14 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			bodyCorner.CornerRadius = UDim.new(0.25, 0)
 			bodyCorner.Parent = lockBody
 			local function updateLock()
-				local accent = hudEditing and Color3.fromRGB(250, 181, 77) or Color3.fromRGB(25, 65, 190)
-				for _, border in ipairs({flyBorder, configBorder, boostBorder, lockBorder}) do
-					border.Color = accent
+				local white = Color3.fromRGB(245, 245, 245)
+				lock.BackgroundColor3 = hudEditing and ink or white
+				lockBorder.Color = hudEditing and white or ink
+				arcStroke.Color = hudEditing and white or ink
+				lockBody.BackgroundColor3 = arcStroke.Color
+				for _, border in ipairs({flyBorder, configBorder, boostBorder}) do
+					border.Thickness = hudEditing and 3 or 2
 				end
-				lockBadge.BackgroundColor3 = hudEditing and accent or Color3.fromRGB(134, 159, 205)
 				shackle.Position = hudEditing and UDim2.fromScale(0.63, 0.32) or UDim2.fromScale(0.5, 0.41)
 				shackle.Rotation = hudEditing and 24 or 0
 				lock:SetAttribute("EditandoHUD", hudEditing)
@@ -21521,7 +21621,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				editRevision = editRevision + 1
 				updateLock()
 			end)
-	
+
 			connect(bounds:GetPropertyChangedSignal("AbsoluteSize"), layoutShortcuts)
 			connect(bounds:GetPropertyChangedSignal("AbsolutePosition"), layoutShortcuts)
 			connect(playerGui.DescendantAdded, function(child)
@@ -21550,69 +21650,10 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			lastButtonToggle = os.clock()
 			toggle("clique no botao Voar")
 		end
-		connect(button.Activated, handleFlyButtonInput)
-		connect(button.InputBegan, function(input)
-			if input.UserInputType == Enum.UserInputType.Touch then
-				handleFlyButtonInput()
-			end
-		end)
-		if keyButton then
-			connect(keyButton.InputBegan, function(input)
-				if input.UserInputType == Enum.UserInputType.MouseButton1
-					or input.UserInputType == Enum.UserInputType.Touch then
-					startup.keyPress = true
-				end
-			end)
-			if keyButton:IsA("TextBox") then
-				keyButton.TextEditable = true
-				keyButton.ClearTextOnFocus = false
-				connect(keyButton.Focused, function()
-					startup.capturing = true
-					setText("")
-				end)
-				connect(keyButton:GetPropertyChangedSignal("Text"), function()
-					if updatingText or not startup.capturing then return end
-					local key = keyFromText((keyButton.Text or ""):sub(1, 1))
-					if key then defineKey(key) else setText("") end
-				end)
-				connect(keyButton.FocusLost, function()
-					startup.capturing = false
-					if keyButton.Text ~= "USADA" then updateKeyText() end
-				end)
-			else
-				connect(keyButton.MouseButton1Click, function()
-					startup.capturing = true
-					setText("...")
-				end)
-			end
-		end
-		connect(inputService.InputBegan, function(input, processed)
-			if startup.cancelled or input.UserInputType ~= Enum.UserInputType.Keyboard then return end
-			if startup.capturing then
-				if input.KeyCode == Enum.KeyCode.Escape then
-					startup.capturing = false
-					updateKeyText()
-					if keyButton:IsA("TextBox") and keyButton:IsFocused() then keyButton:ReleaseFocus() end
-				else
-					defineKey(keyFromText(input.KeyCode.Name))
-				end
-				return
-			end
-			if processed or inputService:GetFocusedTextBox() or startup.suppressedKey == input.KeyCode then return end
-			if startup.key and input.KeyCode == startup.key and shortcuts[startup.key.Name] == "FlyEnabled" then
-				toggle("atalho " .. input.KeyCode.Name)
-			end
-		end)
-		connect(inputService.InputEnded, function(input)
-			if input.KeyCode == startup.suppressedKey then startup.suppressedKey = nil end
-			if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
-				task.defer(function() startup.keyPress = false end)
-			end
-		end)
+		connect(button.Executar.Event, handleFlyButtonInput)
 		updateButton()
-		updateKeyText()
 	end
-	
+
 	local activationButton = findActivationButton()
 	if activationButton then
 		bindActivationButton(activationButton)
@@ -21628,12 +21669,12 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			end
 		end)
 	end
-	
+
 end
-local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.EmotesButton.emotes
+local function JPYFEI_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdEmotes.AcaoEmotes
     local script = Instance.new("LocalScript")
-    script.Name = "emotes"
-    script.Parent = Converted["_EmotesButton"]
+    script.Name = "AcaoEmotes"
+    script.Parent = Converted["_CmdEmotes"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -21650,35 +21691,27 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local HttpService = game:GetService("HttpService")
 	local TweenService = game:GetService("TweenService")
 	local RunService = game:GetService("RunService")
-	
+
 	local LocalPlayer = Players.LocalPlayer
 	local currentTrack = nil
 	local emoteRequestId = 0
-	local escolhendoTecla = false
+
 	local gui = button:FindFirstAncestorOfClass("ScreenGui")
-	
+
 	-- Evita painéis antigos e conexões visuais duplicadas quando o script é recarregado.
 	local painelAntigo = gui and gui:FindFirstChild("EmotePanel")
 	if painelAntigo then
 		painelAntigo:Destroy()
 	end
-	
+
 	local frameManual = gui and gui:FindFirstChild("EmoteFrame", true)
 	-- Script-built interface; the old manual frame is hidden to prevent duplicates.
 	if frameManual and frameManual:IsA("GuiObject") then
 		frameManual.Visible = false
 	end
 	local usarFrameManual = false
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local ATALHO_OWNER = "Emotes"
-	local atalhoButton = button:FindFirstChild("keybutton")
-		or button:FindFirstChild("key")
-		or button:FindFirstChild("tecla")
-	local teclaAtalho = nil
-	local atualizandoTextoTecla = false
-	local avisoNumero = 0
-	
+
+
 	local favoritos = {}
 	local randomEmotes = {}
 	local searchResults = {}
@@ -21692,7 +21725,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local randomLoadQueued = false
 	local randomProgressToken = nil
 	local random = Random.new()
-	
+
 	local FAVORITES_FILE = "HPX_Emote_Favoritos_" .. LocalPlayer.UserId .. ".json"
 	local INITIAL_EMOTE_COUNT = 20
 	local RANDOM_BATCH_SIZE = 20
@@ -21711,8 +21744,8 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		"style",
 		"sit",
 	}
-	local STAR_FILLED = "★"
-	local STAR_EMPTY = "☆"
+	local STAR_FILLED = "?"
+	local STAR_EMPTY = "?"
 	local COLORS = {
 		panel = Color3.fromRGB(24, 30, 45),
 		header = Color3.fromRGB(10, 15, 30),
@@ -21726,10 +21759,10 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		muted = Color3.fromRGB(180, 185, 197),
 		star = Color3.fromRGB(255, 211, 83),
 	}
-	
+
 	local function limparNome(nome)
 		nome = tostring(nome or "")
-		for _, estrela in ipairs({ "★", "☆", "⭐" }) do
+		for _, estrela in ipairs({ "?", "?", "?" }) do
 			local prefixo = estrela .. " "
 			if nome:sub(1, #prefixo) == prefixo then
 				return nome:sub(#prefixo + 1)
@@ -21737,10 +21770,10 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 		return nome
 	end
-	
+
 	local function normalizarTexto(texto)
 		texto = limparNome(texto):lower()
-	
+
 		local substituicoes = {
 			["á"] = "a", ["à"] = "a", ["ã"] = "a", ["â"] = "a",
 			["ä"] = "a", ["å"] = "a",
@@ -21750,14 +21783,14 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			["ú"] = "u", ["ù"] = "u", ["û"] = "u", ["ü"] = "u",
 			["ç"] = "c",
 		}
-	
+
 		for letra, simples in pairs(substituicoes) do
 			texto = texto:gsub(letra, simples)
 		end
-	
+
 		return texto:gsub("%s+", " "):match("^%s*(.-)%s*$") or ""
 	end
-	
+
 	local TERM_ALIASES = {
 		gato = { "gato", "cat", "kitten", "kitty", "gatinho", "gatinha" },
 		cat = { "cat", "gato", "kitten", "kitty", "gatinho", "gatinha" },
@@ -21791,7 +21824,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		celebracao = { "celebracao", "celebrate", "celebration", "comemorar" },
 		celebrate = { "celebrate", "celebration", "celebracao", "comemorar" },
 	}
-	
+
 	local function adicionarTermoUnico(lista, vistos, termo)
 		termo = normalizarTexto(termo)
 		if termo ~= "" and not vistos[termo] then
@@ -21799,25 +21832,25 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			table.insert(lista, termo)
 		end
 	end
-	
+
 	local function criarTermosBusca(texto)
 		local busca = normalizarTexto(texto)
 		if busca == "" then
 			return { "" }
 		end
-	
+
 		local termos = { busca }
 		local palavras = {}
 		for palavra in busca:gmatch("%S+") do
 			table.insert(palavras, palavra)
 		end
-	
+
 		for _, palavra in ipairs(palavras) do
 			local aliases = TERM_ALIASES[palavra]
 			if aliases then
 				local novosTermos = {}
 				local vistos = {}
-	
+
 				for _, termoAtual in ipairs(termos) do
 					for _, alias in ipairs(aliases) do
 						local padrao = palavra:gsub("(%W)", "%%%1")
@@ -21831,11 +21864,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 						break
 					end
 				end
-	
+
 				termos = novosTermos
 			end
 		end
-	
+
 		local resultado = {}
 		local vistos = {}
 		for _, termo in ipairs(termos) do
@@ -21846,7 +21879,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 		return resultado
 	end
-	
+
 	local function nomeCombinaBusca(nome, id, termos)
 		local nomeNormalizado = normalizarTexto(nome)
 		for _, termo in ipairs(termos) do
@@ -21858,18 +21891,18 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 		return false
 	end
-	
+
 	local function idValido(id)
 		return tonumber(id) ~= nil and tonumber(id) > 0
 	end
-	
+
 	local function normalizarFavoritos()
 		local limpos = {}
-	
+
 		for chave, info in pairs(favoritos) do
 			local nome
 			local id
-	
+
 			if type(info) == "table" then
 				nome = info[1] or info.name
 				id = info[2] or info.id or chave
@@ -21877,7 +21910,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				nome = info
 				id = chave
 			end
-	
+
 			id = tonumber(id)
 			if idValido(id) then
 				limpos[tostring(id)] = {
@@ -21886,22 +21919,22 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				}
 			end
 		end
-	
+
 		favoritos = limpos
 	end
-	
+
 	-- Carrega favoritos salvos sem quebrar arquivos antigos.
 	if isfile and readfile and isfile(FAVORITES_FILE) then
 		local ok, data = pcall(function()
 			return HttpService:JSONDecode(readfile(FAVORITES_FILE))
 		end)
-	
+
 		if ok and type(data) == "table" then
 			favoritos = data
 			normalizarFavoritos()
 		end
 	end
-	
+
 	local function salvarFavoritos()
 		if writefile then
 			pcall(function()
@@ -21909,13 +21942,13 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end)
 		end
 	end
-	
+
 	local function favoritar(nome, id)
 		id = tonumber(id)
 		if not idValido(id) then
 			return
 		end
-	
+
 		local chave = tostring(id)
 		if favoritos[chave] then
 			favoritos[chave] = nil
@@ -21925,32 +21958,32 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				id,
 			}
 		end
-	
+
 		salvarFavoritos()
 	end
-	
+
 	local function ordenarPorNome(lista)
 		table.sort(lista, function(a, b)
 			return normalizarTexto(a[1]) < normalizarTexto(b[1])
 		end)
 		return lista
 	end
-	
+
 	local function favoritosComoLista(texto, termosBusca)
 		local resultado = {}
 		local busca = normalizarTexto(texto)
 		local termos = termosBusca or criarTermosBusca(busca)
-	
+
 		for id, info in pairs(favoritos) do
 			local nome = limparNome(info[1])
 			if busca == "" or nomeCombinaBusca(nome, id, termos) then
 				table.insert(resultado, { nome, tonumber(info[2]) or tonumber(id) })
 			end
 		end
-	
+
 		return ordenarPorNome(resultado)
 	end
-	
+
 	-- PAINEL
 	local emoteBox = Instance.new("Frame")
 	if not usarFrameManual then
@@ -21968,7 +22001,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	if not usarFrameManual then
 		emoteBox.ClipsDescendants = true
 	end
-	
+
 	if not usarFrameManual then
 		local panelAspect = Instance.new("UIAspectRatioConstraint")
 		panelAspect.Name = "EmotePanelAspect"
@@ -21976,38 +22009,38 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		panelAspect.AspectType = Enum.AspectType.FitWithinMaxSize
 		panelAspect.DominantAxis = Enum.DominantAxis.Width
 		panelAspect.Parent = emoteBox
-	
+
 		local function atualizarTamanhoPainel()
 			local tela = gui.AbsoluteSize
 			if tela.X <= 0 or tela.Y <= 0 then
 				return
 			end
-	
+
 			local largura = math.min(math.max(tela.X * 0.34, 300), tela.X * 0.92, 456)
 			local altura = math.min(tela.Y * 0.82, 520)
 			emoteBox.Size = UDim2.fromScale(largura / tela.X, altura / tela.Y)
 		end
-	
+
 		local resizeConnection = gui:GetPropertyChangedSignal("AbsoluteSize"):Connect(atualizarTamanhoPainel)
 		emoteBox.Destroying:Once(function()
 			resizeConnection:Disconnect()
 		end)
 		atualizarTamanhoPainel()
 	end
-	
+
 	local corner = emoteBox:FindFirstChildOfClass("UICorner")
 	if not corner and not usarFrameManual then
 		corner = Instance.new("UICorner")
 		corner.CornerRadius = UDim.new(0, 15)
 		corner.Parent = emoteBox
 	end
-	
+
 	local stroke = emoteBox:FindFirstChildOfClass("UIStroke")
 	if not stroke and not usarFrameManual then
 		stroke = Instance.new("UIStroke")
 		stroke.Parent = emoteBox
 	end
-	
+
 	local borderGradient
 	local borderGlowOuter
 	local borderGlowInner
@@ -22017,7 +22050,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		stroke.Thickness = 2
 		stroke.Transparency = 0
 		stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-	
+
 		borderGradient = stroke:FindFirstChildOfClass("UIGradient") or Instance.new("UIGradient")
 		borderGradient.Name = "BordaNeonGradient"
 		borderGradient.Color = ColorSequence.new({
@@ -22029,7 +22062,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		})
 		borderGradient.Rotation = 0
 		borderGradient.Parent = stroke
-	
+
 		borderGlowOuter = Instance.new("UIStroke")
 		borderGlowOuter.Name = "BordaGlowExterna"
 		borderGlowOuter.Color = Color3.fromRGB(25, 65, 190)
@@ -22037,7 +22070,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		borderGlowOuter.Thickness = 8
 		borderGlowOuter.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 		borderGlowOuter.Parent = emoteBox
-	
+
 		borderGlowInner = Instance.new("UIStroke")
 		borderGlowInner.Name = "BordaGlowInterna"
 		borderGlowInner.Color = Color3.fromRGB(25, 65, 190)
@@ -22046,7 +22079,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		borderGlowInner.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 		borderGlowInner.Parent = emoteBox
 	end
-	
+
 	local panelGradient = emoteBox:FindFirstChildOfClass("UIGradient")
 	if not panelGradient and not usarFrameManual then
 		panelGradient = Instance.new("UIGradient")
@@ -22057,7 +22090,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		panelGradient.Rotation = 90
 		panelGradient.Parent = emoteBox
 	end
-	
+
 	if borderGradient then
 		task.spawn(function()
 			local inicioBorda = os.clock()
@@ -22071,7 +22104,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 		end)
 	end
-	
+
 	-- CABEÇALHO
 	local topBar = emoteBox:FindFirstChild("TopBar")
 	local topBarCriado = not topBar
@@ -22086,11 +22119,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		topBar.BackgroundTransparency = 0.04
 		topBar.BorderSizePixel = 0
 		topBar.Active = true
-	
+
 		local topCorner = topBar:FindFirstChildOfClass("UICorner") or Instance.new("UICorner")
 		topCorner.CornerRadius = UDim.new(0, 13)
 		topCorner.Parent = topBar
-	
+
 		local headerGradient = topBar:FindFirstChildOfClass("UIGradient") or Instance.new("UIGradient")
 		headerGradient.Color = ColorSequence.new({
 			ColorSequenceKeypoint.new(0, Color3.fromRGB(20, 29, 50)),
@@ -22099,7 +22132,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		headerGradient.Rotation = 90
 		headerGradient.Parent = topBar
 	end
-	
+
 	local favButton = topBar:FindFirstChild("FavoritesButton")
 	local favButtonCriado = not favButton
 	if not favButton then
@@ -22118,7 +22151,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		favButton.AutoButtonColor = false
 		favButton.ZIndex = 3
 	end
-	
+
 	local title = topBar:FindFirstChild("EmoteTitle")
 	local titleCriado = not title
 	if not title then
@@ -22137,7 +22170,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		title.TextXAlignment = Enum.TextXAlignment.Center
 		title.ZIndex = 2
 	end
-	
+
 	local closeButton = topBar:FindFirstChild("CloseButton")
 	local closeButtonCriado = not closeButton
 	if not closeButton then
@@ -22156,7 +22189,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		closeButton.AutoButtonColor = false
 		closeButton.ZIndex = 3
 	end
-	
+
 	-- BOTÃO DA TECLA: continua disponível, mas não cria uma segunda aba.
 	local panelKeyButton = Instance.new("TextButton")
 	panelKeyButton.Name = "HotkeyButton"
@@ -22171,16 +22204,13 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	panelKeyButton.TextColor3 = COLORS.text
 	panelKeyButton.AutoButtonColor = true
 	panelKeyButton.ZIndex = 4
-	
+
 	local keyCorner = Instance.new("UICorner")
 	keyCorner.CornerRadius = UDim.new(0, 8)
 	keyCorner.Parent = panelKeyButton
-	
-	local keyButton = atalhoButton or panelKeyButton
-	if atalhoButton then
-		panelKeyButton.Visible = false
-	end
-	
+
+	panelKeyButton.Visible = false
+
 	if usarFrameManual then
 		-- O layout manual manda: os elementos criados pelo script ficam ocultos.
 		if topBarCriado then
@@ -22196,7 +22226,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			closeButton.Visible = false
 		end
 		panelKeyButton.Visible = false
-	
+
 		local estrelaManual = emoteBox:FindFirstChild("FavoritesButton", true)
 			or emoteBox:FindFirstChild("StarButton", true)
 			or emoteBox:FindFirstChild("Star", true)
@@ -22213,7 +22243,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			favButton.Visible = true
 		end
 	end
-	
+
 	-- LISTA ÚNICA: favoritos ficam sempre antes dos aleatórios.
 	-- Layout compacto inspirado no frame manual: cards em cima, estrela e busca embaixo.
 	if not usarFrameManual then
@@ -22223,7 +22253,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		topBar.ZIndex = 4
 		title.Visible = false
 		closeButton.Visible = false
-	
+
 		local dragGrip = Instance.new("Frame")
 		dragGrip.Name = "DragGrip"
 		dragGrip.AnchorPoint = Vector2.new(0.5, 0.5)
@@ -22234,11 +22264,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		dragGrip.BorderSizePixel = 0
 		dragGrip.ZIndex = 5
 		dragGrip.Parent = topBar
-	
+
 		local gripCorner = Instance.new("UICorner")
 		gripCorner.CornerRadius = UDim.new(1, 0)
 		gripCorner.Parent = dragGrip
-	
+
 		favButton.Parent = emoteBox
 		favButton.Visible = true
 		favButton.Size = UDim2.fromOffset(34, 34)
@@ -22252,7 +22282,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		favButton.AutoButtonColor = false
 		favButton.ZIndex = 4
 	end
-	
+
 	local contentFrame = Instance.new("Frame")
 	contentFrame.Name = "EmoteContent"
 	contentFrame.Parent = emoteBox
@@ -22262,7 +22292,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	contentFrame.BorderSizePixel = 0
 	contentFrame.ClipsDescendants = true
 	contentFrame.ZIndex = 1
-	
+
 	local manualScroll = usarFrameManual and emoteBox:FindFirstChild("ScrollingFrame", true)
 	local scroll = manualScroll or Instance.new("ScrollingFrame")
 	if not manualScroll then
@@ -22281,11 +22311,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	scroll.ScrollingDirection = Enum.ScrollingDirection.Y
 	scroll.AutomaticCanvasSize = Enum.AutomaticSize.None
 	scroll.ZIndex = 1
-	
+
 	local FILEIRAS_VISIVEIS = 3
 	local ESPACO_ENTRE_CARDS = 6
 	local MARGEM_GRADE = 3
-	
+
 	local grid = scroll:FindFirstChildOfClass("UIGridLayout") or Instance.new("UIGridLayout")
 	grid.Parent = scroll
 	if not usarFrameManual then
@@ -22293,7 +22323,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		grid.HorizontalAlignment = Enum.HorizontalAlignment.Center
 		grid.SortOrder = Enum.SortOrder.LayoutOrder
 	end
-	
+
 	local scrollPadding = scroll:FindFirstChildOfClass("UIPadding") or Instance.new("UIPadding")
 	scrollPadding.Parent = scroll
 	if not usarFrameManual then
@@ -22301,28 +22331,28 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		scrollPadding.PaddingRight = UDim.new(0, MARGEM_GRADE)
 		scrollPadding.PaddingTop = UDim.new(0, MARGEM_GRADE)
 		scrollPadding.PaddingBottom = UDim.new(0, MARGEM_GRADE)
-	
+
 		local function atualizarGrade()
 			local tamanho = scroll.AbsoluteSize
 			if tamanho.X <= 0 or tamanho.Y <= 0 then
 				return
 			end
-	
+
 			local larguraDisponivel = tamanho.X - scroll.ScrollBarThickness - 2 * MARGEM_GRADE
 			local colunas = larguraDisponivel >= 400 and 3 or 2
 			local larguraCard = math.max(1, math.floor((larguraDisponivel - (colunas - 1) * ESPACO_ENTRE_CARDS) / colunas))
 			local alturaDisponivel = tamanho.Y - 2 * MARGEM_GRADE - (FILEIRAS_VISIVEIS - 1) * ESPACO_ENTRE_CARDS
 			local alturaCard = math.max(1, math.floor(alturaDisponivel / FILEIRAS_VISIVEIS))
-	
+
 			grid.FillDirectionMaxCells = colunas
 			-- A altura usa a área visível, pois o canvas cresce conforme a lista.
 			grid.CellSize = UDim2.new(larguraCard / tamanho.X, 0, 0, alturaCard)
 		end
-	
+
 		scroll:GetPropertyChangedSignal("AbsoluteSize"):Connect(atualizarGrade)
 		atualizarGrade()
 	end
-	
+
 	-- Use the manually designed frame as the card template when available.
 	local templateEmote = (
 		scroll:FindFirstChild("Emote")
@@ -22335,9 +22365,9 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		templateEmote.LayoutOrder = -100000
 		templateEmote.Parent = emoteBox
 	end
-	
+
 	-- EmoteContent termina antes do rodape; nenhum frame extra fica por cima.
-	
+
 	-- PESQUISA FICA FIXA NO RODAPÉ.
 	local manualSearch = usarFrameManual
 		and (emoteBox:FindFirstChild("TextBox") or emoteBox:FindFirstChildWhichIsA("TextBox", true))
@@ -22345,9 +22375,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	if not manualSearch then
 		search.Name = "SearchEmotes"
 		search.Parent = emoteBox
-		search.Size = atalhoButton
-			and UDim2.new(0.72, 0, 0, 34)
-			or UDim2.new(0.72, 0, 0, 34)
+		search.Size = UDim2.new(0.72, 0, 0, 34)
 		search.AnchorPoint = Vector2.new(0.5, 1)
 		search.Position = UDim2.new(0.5, 18, 1, -10)
 		search.PlaceholderText = "Procurar..."
@@ -22377,23 +22405,23 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			search.PlaceholderText = "Pesquisar Emotes..."
 		end
 	end
-	
+
 	if not usarFrameManual then
 		local searchCorner = search:FindFirstChildOfClass("UICorner") or Instance.new("UICorner")
 		searchCorner.CornerRadius = UDim.new(0, 18)
 		searchCorner.Parent = search
-	
+
 		local searchStroke = search:FindFirstChildOfClass("UIStroke") or Instance.new("UIStroke")
 		searchStroke.Parent = search
 		searchStroke.Color = COLORS.searchBorder
 		searchStroke.Thickness = 2
-	
+
 		local searchPadding = search:FindFirstChildOfClass("UIPadding") or Instance.new("UIPadding")
 		searchPadding.Parent = search
 		searchPadding.PaddingLeft = UDim.new(0, 20)
 		searchPadding.PaddingRight = UDim.new(0, 14)
 	end
-	
+
 	local emptyLabel = Instance.new("TextLabel")
 	emptyLabel.Parent = contentFrame
 	emptyLabel.Name = "EmptyMessage"
@@ -22408,7 +22436,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	emptyLabel.TextYAlignment = Enum.TextYAlignment.Center
 	emptyLabel.Visible = false
 	emptyLabel.ZIndex = 5
-	
+
 	-- Progresso incremental: os cards entram um por vez enquanto o jogador rola.
 	local loadingTrack = Instance.new("Frame")
 	loadingTrack.Name = "LoadingTrack"
@@ -22421,11 +22449,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	loadingTrack.BorderSizePixel = 0
 	loadingTrack.Visible = false
 	loadingTrack.ZIndex = 6
-	
+
 	local loadingTrackCorner = Instance.new("UICorner")
 	loadingTrackCorner.CornerRadius = UDim.new(1, 0)
 	loadingTrackCorner.Parent = loadingTrack
-	
+
 	local loadingFill = Instance.new("Frame")
 	loadingFill.Name = "LoadingFill"
 	loadingFill.Parent = loadingTrack
@@ -22433,11 +22461,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	loadingFill.BackgroundColor3 = COLORS.star
 	loadingFill.BorderSizePixel = 0
 	loadingFill.ZIndex = 7
-	
+
 	local loadingFillCorner = Instance.new("UICorner")
 	loadingFillCorner.CornerRadius = UDim.new(1, 0)
 	loadingFillCorner.Parent = loadingFill
-	
+
 	local loadingPercent = Instance.new("TextLabel")
 	loadingPercent.Name = "LoadingPercent"
 	loadingPercent.Parent = emoteBox
@@ -22452,24 +22480,24 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	loadingPercent.TextXAlignment = Enum.TextXAlignment.Left
 	loadingPercent.Visible = false
 	loadingPercent.ZIndex = 7
-	
+
 	local progressTween
-	
+
 	local function iniciarProgresso()
 		randomProgressToken = (randomProgressToken or 0) + 1
 		local token = randomProgressToken
 		if usarFrameManual then
 			return token
 		end
-	
+
 		loadingTrack.Visible = true
 		loadingPercent.Visible = true
 		loadingFill.Size = UDim2.new(0, 0, 1, 0)
 		loadingPercent.Text = "0%"
-	
+
 		return token
 	end
-	
+
 	local function atualizarProgresso(token, valor)
 		if token ~= randomProgressToken then
 			return
@@ -22477,12 +22505,12 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		if usarFrameManual then
 			return
 		end
-	
+
 		valor = math.clamp(valor, 0, 1)
 		if progressTween then
 			progressTween:Cancel()
 		end
-	
+
 		progressTween = TweenService:Create(
 			loadingFill,
 			TweenInfo.new(0.08, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
@@ -22491,7 +22519,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		progressTween:Play()
 		loadingPercent.Text = string.format("%d%%", math.floor(valor * 100 + 0.5))
 	end
-	
+
 	local function finalizarProgresso(token)
 		if token ~= randomProgressToken then
 			return
@@ -22499,7 +22527,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		if usarFrameManual then
 			return
 		end
-	
+
 		atualizarProgresso(token, 1)
 		task.delay(0.25, function()
 			if token == randomProgressToken then
@@ -22508,14 +22536,14 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 		end)
 	end
-	
+
 	local canvasUpdateQueued = false
-	
+
 	local function atualizarCanvas()
 		if canvasUpdateQueued then
 			return
 		end
-	
+
 		canvasUpdateQueued = true
 		task.defer(function()
 			canvasUpdateQueued = false
@@ -22525,9 +22553,9 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 		end)
 	end
-	
+
 	grid:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(atualizarCanvas)
-	
+
 	local function limparBotoes()
 		for _, filho in ipairs(scroll:GetChildren()) do
 			local nome = filho.Name or ""
@@ -22538,54 +22566,54 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 		end
 	end
-	
+
 	local function atualizarEstrela(star, id)
 		star.Text = favoritos[tostring(id)] and STAR_FILLED or STAR_EMPTY
 		star.TextColor3 = favoritos[tostring(id)]
 			and COLORS.star
 			or COLORS.muted
 	end
-	
+
 	local function tocarEmote(nome, id)
 		emoteRequestId += 1
 		local meuPedido = emoteRequestId
-	
+
 		local char = LocalPlayer.Character or LocalPlayer.CharacterAdded:Wait()
 		local hum = char:FindFirstChildOfClass("Humanoid")
 		if not hum then
 			return
 		end
-	
+
 		if hum.RigType == Enum.HumanoidRigType.R6 then
 			warn("Emote só funciona em R15")
 			return
 		end
-	
+
 		if currentTrack and typeof(currentTrack) == "Instance" and currentTrack:IsA("AnimationTrack") then
 			currentTrack:Stop(0)
 		end
 		currentTrack = nil
-	
+
 		local idNumber = tonumber(id)
 		if not idNumber then
 			return
 		end
-	
+
 		local nomeLimpo = limparNome(nome)
 		local desc = hum:FindFirstChildOfClass("HumanoidDescription")
 		if not desc then
 			desc = Instance.new("HumanoidDescription")
 			desc.Parent = hum
 		end
-	
+
 		pcall(function()
 			desc:AddEmote(nomeLimpo, idNumber)
 		end)
-	
+
 		local ok, primeiro, segundo = pcall(function()
 			return hum:PlayEmoteAndGetAnimTrackById(idNumber)
 		end)
-	
+
 		if ok then
 			local novoTrack = nil
 			if typeof(primeiro) == "Instance" and primeiro:IsA("AnimationTrack") then
@@ -22593,24 +22621,24 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			elseif typeof(segundo) == "Instance" and segundo:IsA("AnimationTrack") then
 				novoTrack = segundo
 			end
-	
+
 			if meuPedido ~= emoteRequestId then
 				if novoTrack then
 					novoTrack:Stop(0)
 				end
 				return
 			end
-	
+
 			if novoTrack then
 				currentTrack = novoTrack
 				return
 			end
 		end
-	
+
 		if meuPedido ~= emoteRequestId then
 			return
 		end
-	
+
 		local okNome = pcall(function()
 			hum:PlayEmote(nomeLimpo)
 		end)
@@ -22618,9 +22646,9 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			warn("Não conseguiu tocar:", nomeLimpo, idNumber)
 		end
 	end
-	
+
 	local pesquisarCatalogo, atualizarLista
-	
+
 	local function encontrarFilho(root, nomes)
 		for _, nome in ipairs(nomes) do
 			local encontrado = root:FindFirstChild(nome, true)
@@ -22630,7 +22658,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 		return nil
 	end
-	
+
 	local function ajustarNomeDoCard(txt, nome)
 		txt.Size = UDim2.new(1, -14, 0.44, -7)
 		txt.Position = UDim2.new(0, 7, 0.56, 2)
@@ -22640,21 +22668,21 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		txt.TextTruncate = Enum.TextTruncate.None
 		txt.TextWrapped = true
 		txt.TextScaled = true
-	
+
 		local nameConstraint = txt:FindFirstChildOfClass("UITextSizeConstraint") or Instance.new("UITextSizeConstraint")
 		nameConstraint.MinTextSize = 1
 		nameConstraint.MaxTextSize = 15
 		nameConstraint.Parent = txt
 	end
-	
+
 	local function criarBotao(nome, id, ordem, animar)
 		id = tonumber(id)
 		if not idValido(id) then
 			return
 		end
-	
+
 		local idString = tostring(id)
-	
+
 		if templateEmote then
 			local btn = templateEmote:Clone()
 			btn.Name = "Emote_" .. idString
@@ -22662,7 +22690,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			btn.Visible = true
 			btn.Parent = scroll
 			btn.LayoutOrder = ordem
-	
+
 			local img = encontrarFilho(btn, { "EmoteThumbnail", "Thumbnail", "ImageLabel" })
 				or btn:FindFirstChildWhichIsA("ImageLabel", true)
 			if not img then
@@ -22682,14 +22710,14 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				img.ScaleType = Enum.ScaleType.Fit
 				img.ZIndex = math.max(img.ZIndex, 3)
 			end
-	
+
 			local labels = {}
 			for _, filho in ipairs(btn:GetDescendants()) do
 				if filho:IsA("TextLabel") then
 					table.insert(labels, filho)
 				end
 			end
-	
+
 			local txt = encontrarFilho(btn, { "EmoteName", "NameLabel", "Nome" }) or labels[1]
 			if not txt then
 				txt = Instance.new("TextLabel")
@@ -22705,12 +22733,12 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				txt.ZIndex = math.max(txt.ZIndex, 4)
 				ajustarNomeDoCard(txt, nome)
 			end
-	
+
 			local free = encontrarFilho(btn, { "FreeLabel", "PriceLabel", "Gratis", "Free" }) or labels[2]
 			if free and free:IsA("TextLabel") then
 				free.Visible = false
 			end
-	
+
 			local hitbox = btn:IsA("GuiButton") and btn or nil
 			if not hitbox then
 				hitbox = Instance.new("TextButton")
@@ -22722,7 +22750,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				hitbox.Text = ""
 				hitbox.ZIndex = 0
 			end
-	
+
 			local star = encontrarFilho(btn, { "FavoriteButton", "StarButton", "Star" })
 			if not star and not usarFrameManual then
 				star = Instance.new("TextButton")
@@ -22737,7 +22765,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				star.AutoButtonColor = false
 				star.ZIndex = 4
 			end
-	
+
 			if star and star:IsA("TextButton") then
 				star.Size = UDim2.fromOffset(26, 26)
 				star.Position = UDim2.new(1, -31, 0, 6)
@@ -22754,11 +22782,11 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 					atualizarLista()
 				end)
 			end
-	
+
 			hitbox.Activated:Connect(function()
 				tocarEmote(nome, id)
 			end)
-	
+
 			if animar then
 				local entrada = Instance.new("UIScale")
 				entrada.Scale = 0
@@ -22769,10 +22797,10 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 					{ Scale = 1 }
 				):Play()
 			end
-	
+
 			return
 		end
-	
+
 		local btn = Instance.new("TextButton")
 		btn.Name = "Emote_" .. idString
 		btn.Parent = scroll
@@ -22784,7 +22812,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		btn.AutoButtonColor = true
 		btn.ClipsDescendants = true
 		btn.ZIndex = 1
-	
+
 		if animar then
 			local entrada = Instance.new("UIScale")
 			entrada.Scale = 0
@@ -22795,29 +22823,29 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				{ Scale = 1 }
 			):Play()
 		end
-	
+
 		local btnCorner = Instance.new("UICorner")
 		btnCorner.CornerRadius = UDim.new(0, 14)
 		btnCorner.Parent = btn
-	
+
 		local cardStroke = Instance.new("UIStroke")
 		cardStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 		cardStroke.Color = COLORS.cardBorder
 		cardStroke.Thickness = 1
 		cardStroke.Parent = btn
-	
+
 		btn.MouseEnter:Connect(function()
 			btn.BackgroundColor3 = COLORS.cardHover
 			btn.BackgroundTransparency = 0
 			cardStroke.Color = COLORS.searchBorder
 		end)
-	
+
 		btn.MouseLeave:Connect(function()
 			btn.BackgroundColor3 = COLORS.card
 			btn.BackgroundTransparency = 0.08
 			cardStroke.Color = COLORS.cardBorder
 		end)
-	
+
 		local img = Instance.new("ImageLabel")
 		img.Name = "EmoteThumbnail"
 		img.Parent = btn
@@ -22827,7 +22855,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		img.ScaleType = Enum.ScaleType.Fit
 		img.Image = "rbxthumb://type=Asset&id=" .. idString .. "&w=420&h=420"
 		img.ZIndex = 1
-	
+
 		local txt = Instance.new("TextLabel")
 		txt.Name = "EmoteName"
 		txt.BackgroundTransparency = 1
@@ -22836,7 +22864,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		txt.ZIndex = 2
 		ajustarNomeDoCard(txt, nome)
 		txt.Parent = btn
-	
+
 		local star = Instance.new("TextButton")
 		star.Name = "FavoriteButton"
 		star.Parent = btn
@@ -22848,48 +22876,48 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		star.AutoButtonColor = false
 		star.ZIndex = 4
 		atualizarEstrela(star, id)
-	
+
 		star.Activated:Connect(function()
 			favoritar(nome, id)
 			atualizarEstrela(star, id)
 			atualizarLista()
 		end)
-	
+
 		btn.Activated:Connect(function()
 			tocarEmote(nome, id)
 		end)
 	end
-	
+
 	local function adicionarUnico(destino, vistos, nome, id)
 		id = tonumber(id)
 		if not idValido(id) then
 			return
 		end
-	
+
 		local chave = tostring(id)
 		if not vistos[chave] then
 			vistos[chave] = true
 			table.insert(destino, { limparNome(nome), id })
 		end
 	end
-	
+
 	local function filtrarCache(lista, termos)
 		local resultado = {}
 		local vistos = {}
-	
+
 		for _, info in ipairs(lista or {}) do
 			if nomeCombinaBusca(info[1], info[2], termos) then
 				adicionarUnico(resultado, vistos, info[1], info[2])
 			end
 		end
-	
+
 		return resultado
 	end
-	
+
 	local function obterCacheParcial(busca, termos)
 		local melhorLista = nil
 		local melhorTamanho = -1
-	
+
 		for consultaAnterior, lista in pairs(searchCache) do
 			if consultaAnterior ~= ""
 				and #consultaAnterior < #busca
@@ -22899,20 +22927,20 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				melhorTamanho = #lista
 			end
 		end
-	
+
 		return melhorLista
 	end
-	
+
 	local function listaAtual()
 		local resultado = {}
 		local vistos = {}
 		local busca = normalizarTexto(search.Text)
 		local termosBusca = criarTermosBusca(search.Text)
-	
+
 		for _, info in ipairs(favoritosComoLista(busca, termosBusca)) do
 			adicionarUnico(resultado, vistos, info[1], info[2])
 		end
-	
+
 		if busca == "" then
 			for _, info in ipairs(randomEmotes) do
 				adicionarUnico(resultado, vistos, info[1], info[2])
@@ -22922,28 +22950,28 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				adicionarUnico(resultado, vistos, info[1], info[2])
 			end
 		end
-	
+
 		return resultado
 	end
-	
+
 	atualizarLista = function(mensagem)
 		limparBotoes()
-	
+
 		local lista = listaAtual()
 		for ordem, info in ipairs(lista) do
 			criarBotao(info[1], info[2], ordem)
 		end
-	
+
 		emptyLabel.Text = mensagem or ""
 		emptyLabel.Visible = #lista == 0 and mensagem ~= nil
 		atualizarCanvas()
 	end
-	
+
 	local function adicionarNovosEmotesGradualmente(token)
 		local lista = listaAtual()
 		local existentes = {}
 		local maiorOrdem = 0
-	
+
 		for _, filho in ipairs(scroll:GetChildren()) do
 			local nome = filho.Name or ""
 			if filho ~= templateEmote
@@ -22952,7 +22980,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				maiorOrdem = math.max(maiorOrdem, filho.LayoutOrder or 0)
 			end
 		end
-	
+
 		local novos = {}
 		for _, info in ipairs(lista) do
 			local id = tonumber(info[2])
@@ -22961,13 +22989,13 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				table.insert(novos, info)
 			end
 		end
-	
+
 		if #novos == 0 then
 			finalizarProgresso(token)
 			atualizarCanvas()
 			return
 		end
-	
+
 		for indice, info in ipairs(novos) do
 			maiorOrdem += 1
 			criarBotao(info[1], info[2], maiorOrdem, true)
@@ -22977,17 +23005,17 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 			task.wait(0.025)
 		end
-	
+
 		finalizarProgresso(token)
 	end
-	
+
 	local function obterCatalogo(texto, limite)
 		local limiteSolicitado = tonumber(limite) or 30
 		local chaveCache = normalizarTexto(texto) .. "|" .. tostring(limiteSolicitado)
 		if catalogCache[chaveCache] ~= nil then
 			return catalogCache[chaveCache]
 		end
-	
+
 		local ok, paginas = pcall(function()
 			local params = CatalogSearchParams.new()
 			params.SearchKeyword = texto or ""
@@ -22997,15 +23025,15 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			params.Limit = math.min(30, math.max(10, tonumber(limite) or 30))
 			return AvatarEditorService:SearchCatalog(params)
 		end)
-	
+
 		if not ok or not paginas then
 			return {}
 		end
-	
+
 		local resultado = {}
 		local vistos = {}
 		local paginasLidas = 0
-	
+
 		while #resultado < limiteSolicitado and paginasLidas < 3 do
 			local okPagina, pagina = pcall(function()
 				return paginas:GetCurrentPage()
@@ -23013,25 +23041,25 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			if not okPagina or type(pagina) ~= "table" then
 				break
 			end
-	
+
 			for _, item in ipairs(pagina) do
 				if item and item.Name and item.Id then
 					adicionarUnico(resultado, vistos, item.Name, item.Id)
 				end
 			end
 			paginasLidas += 1
-	
+
 			if #resultado >= limiteSolicitado then
 				break
 			end
-	
+
 			local okFinished, terminou = pcall(function()
 				return paginas.IsFinished
 			end)
 			if not okFinished or terminou then
 				break
 			end
-	
+
 			local avancou = pcall(function()
 				paginas:AdvanceToNextPageAsync()
 			end)
@@ -23039,7 +23067,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				break
 			end
 		end
-	
+
 		catalogCache[chaveCache] = resultado
 		table.insert(catalogCacheOrder, chaveCache)
 		if #catalogCacheOrder > CATALOG_CACHE_LIMIT then
@@ -23048,7 +23076,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 		return resultado
 	end
-	
+
 	local function embaralhar(lista)
 		for i = #lista, 2, -1 do
 			local j = random:NextInteger(1, i)
@@ -23056,12 +23084,12 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		end
 		return lista
 	end
-	
+
 	local function carregarAleatorios(quantidade)
 		if randomLoading or randomFetchFailed or #randomEmotes >= quantidade then
 			return false, nil
 		end
-	
+
 		randomLoading = true
 		local progressToken = iniciarProgresso()
 		atualizarProgresso(progressToken, 0.08)
@@ -23072,25 +23100,25 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		local candidatos = {}
 		local candidatosVistos = {}
 		local termos = {}
-	
+
 		for _, termo in ipairs(RANDOM_SEARCH_TERMS) do
 			table.insert(termos, termo)
 		end
 		embaralhar(termos)
-	
+
 		for _, termo in ipairs(termos) do
 			for _, info in ipairs(obterCatalogo(termo, limiteCatalogo)) do
 				adicionarUnico(candidatos, candidatosVistos, info[1], info[2])
 			end
 			atualizarProgresso(progressToken, math.min(0.55, 0.08 + (#candidatos / math.max(1, metaCandidatos)) * 0.47))
-	
+
 			if #candidatos >= metaCandidatos then
 				break
 			end
 		end
-	
+
 		embaralhar(candidatos)
-	
+
 		local vistos = {}
 		for id in pairs(favoritos) do
 			vistos[id] = true
@@ -23098,7 +23126,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		for _, info in ipairs(randomEmotes) do
 			vistos[tostring(info[2])] = true
 		end
-	
+
 		for _, info in ipairs(candidatos) do
 			if #randomEmotes >= quantidade then
 				break
@@ -23109,26 +23137,26 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				0.55 + (math.min(1, #randomEmotes / math.max(1, quantidade)) * 0.1)
 			)
 		end
-	
+
 		if #randomEmotes == antes then
 			randomFetchFailed = true
 		end
 		randomLoading = false
 		return true, progressToken
 	end
-	
+
 	pesquisarCatalogo = function(texto, forcar)
 		local busca = normalizarTexto(texto)
-	
+
 		if not forcar and lastRenderedQuery == busca then
 			return
 		end
-	
+
 		searchVersion += 1
 		local minhaVersao = searchVersion
 		local minhaBusca = busca
 		lastRenderedQuery = busca
-	
+
 		if busca == "" then
 			searchResults = {}
 			local quantidadeInicial = math.max(0, INITIAL_EMOTE_COUNT - #favoritosComoLista(""))
@@ -23145,7 +23173,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end)
 			return
 		end
-	
+
 		local termosBusca = criarTermosBusca(busca)
 		local cache = searchCache[busca]
 		if cache then
@@ -23159,16 +23187,16 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			searchResults = cacheParcial or {}
 			atualizarLista(cacheParcial and nil or "Pesquisando emotes...")
 		end
-	
+
 		task.spawn(function()
 			local resultado = {}
 			local vistos = {}
-	
+
 			for _, termo in ipairs(termosBusca) do
 				if minhaVersao ~= searchVersion or minhaBusca ~= normalizarTexto(search.Text) then
 					return
 				end
-	
+
 				for _, info in ipairs(obterCatalogo(termo, SEARCH_QUERY_LIMIT)) do
 					adicionarUnico(resultado, vistos, info[1], info[2])
 					if #resultado >= SEARCH_RESULTS_LIMIT then
@@ -23179,15 +23207,15 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 					break
 				end
 			end
-	
+
 			-- Guarda consultas anteriores mesmo quando o usuário já digitou outra letra.
 			-- Isso permite filtrar progressivamente sem apagar a lista a cada tecla.
 			searchCache[busca] = resultado
-	
+
 			if minhaVersao ~= searchVersion or minhaBusca ~= normalizarTexto(search.Text) then
 				return
 			end
-	
+
 			searchResults = resultado
 			if #resultado == 0 and #favoritosComoLista(busca, termosBusca) == 0 then
 				atualizarLista("Nenhum emote encontrado.")
@@ -23196,18 +23224,18 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 		end)
 	end
-	
+
 	-- Carrega os emotes equipados do jogador como favoritos iniciais.
 	local function carregarEmotesDoPlayer()
 		local ok, desc = pcall(function()
 			return Players:GetHumanoidDescriptionFromUserId(LocalPlayer.UserId)
 		end)
-	
+
 		if ok and desc then
 			local okEmotes, emotesDoJogador = pcall(function()
 				return desc:GetEmotes()
 			end)
-	
+
 			if okEmotes and type(emotesDoJogador) == "table" then
 				for nome, ids in pairs(emotesDoJogador) do
 					if type(ids) == "table" then
@@ -23227,31 +23255,31 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				salvarFavoritos()
 			end
 		end
-	
+
 		pesquisarCatalogo(search.Text)
 	end
-	
+
 	favButton.Activated:Connect(function()
 		-- A estrela não troca de aba: ela leva aos favoritos, que ficam no topo da lista.
 		scroll.CanvasPosition = Vector2.new(0, 0)
 	end)
-	
+
 	closeButton.Activated:Connect(function()
 		emoteBox.Visible = false
 	end)
-	
+
 	local debounceVersion = 0
 	search:GetPropertyChangedSignal("Text"):Connect(function()
 		debounceVersion += 1
 		local minhaVersao = debounceVersion
-	
+
 		task.delay(0.15, function()
 			if minhaVersao == debounceVersion then
 				pesquisarCatalogo(search.Text)
 			end
 		end)
 	end)
-	
+
 	scroll:GetPropertyChangedSignal("CanvasPosition"):Connect(function()
 		local fim = scroll.CanvasPosition.Y + scroll.AbsoluteSize.Y
 		if fim >= scroll.AbsoluteCanvasSize.Y - 100
@@ -23273,182 +23301,33 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end)
 		end
 	end)
-	
-	local function obterTeclaDoTexto(texto)
-		if type(texto) ~= "string" then
-			return nil
-		end
-	
-		local nome = string.upper(texto)
-		if #nome ~= 1 then
-			return nil
-		end
-	
-		local codigo = string.byte(nome)
-		if not codigo
-			or not ((codigo >= 48 and codigo <= 57) or (codigo >= 65 and codigo <= 90)) then
-			return nil
-		end
-	
-		return Enum.KeyCode[nome]
-	end
-	
-	local function atualizarAtalho()
-		if not keyButton or not keyButton.Parent then
-			return
-		end
-	
-		atualizandoTextoTecla = true
-		keyButton.Text = teclaAtalho and teclaAtalho.Name or "-"
-		atualizandoTextoTecla = false
-	end
-	
-	local function mostrarTeclaUsada()
-		if not keyButton or not keyButton.Parent then
-			return
-		end
-	
-		avisoNumero += 1
-		local meuAviso = avisoNumero
-	
-		atualizandoTextoTecla = true
-		keyButton.Text = "USADA"
-		atualizandoTextoTecla = false
-	
-		task.delay(1.2, function()
-			if meuAviso == avisoNumero and keyButton.Parent then
-				atualizarAtalho()
-			end
-		end)
-	end
-	
-	local function definirTecla(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-	
-		local nome = keyCode.Name
-		if obterTeclaDoTexto(nome) ~= keyCode then
-			return false
-		end
-	
-		local dono = _G.HPX_Atalhos[nome]
-		if dono and dono ~= ATALHO_OWNER then
-			escolhendoTecla = false
-			mostrarTeclaUsada()
-			return false
-		end
-	
-		if teclaAtalho and _G.HPX_Atalhos[teclaAtalho.Name] == ATALHO_OWNER then
-			_G.HPX_Atalhos[teclaAtalho.Name] = nil
-		end
-	
-		teclaAtalho = keyCode
-		_G.HPX_Atalhos[nome] = ATALHO_OWNER
-		escolhendoTecla = false
-		avisoNumero += 1
-		atualizarAtalho()
-	
-		if keyButton:IsA("TextBox") and keyButton:IsFocused() then
-			keyButton:ReleaseFocus()
-		end
-	
-		return true
-	end
-	
+
 	local function alternarPainel()
 		emoteBox.Visible = not emoteBox.Visible
 		if emoteBox.Visible then
 			pesquisarCatalogo(search.Text)
 		end
 	end
-	
-	button.Activated:Connect(alternarPainel)
-	
-	if keyButton:IsA("TextBox") then
-		keyButton.TextEditable = true
-		keyButton.ClearTextOnFocus = false
-	
-		keyButton:GetPropertyChangedSignal("Text"):Connect(function()
-			if atualizandoTextoTecla then
-				return
-			end
-	
-			local primeiroCaractere = string.upper((keyButton.Text or ""):sub(1, 1))
-			local tecla = obterTeclaDoTexto(primeiroCaractere)
-	
-			atualizandoTextoTecla = true
-			keyButton.Text = tecla and primeiroCaractere or ""
-			atualizandoTextoTecla = false
-	
-			if tecla then
-				definirTecla(tecla)
-			end
-		end)
-	
-		keyButton.FocusLost:Connect(function()
-			if keyButton.Text ~= "USADA" then
-				atualizarAtalho()
-			end
-		end)
-	else
-		keyButton.Activated:Connect(function()
-			escolhendoTecla = true
-			keyButton.Text = "..."
-		end)
-	end
-	
-	UIS.InputBegan:Connect(function(input, gameProcessed)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-	
-		if escolhendoTecla then
-			if input.KeyCode == Enum.KeyCode.Escape then
-				escolhendoTecla = false
-				atualizarAtalho()
-				return
-			end
-	
-			definirTecla(obterTeclaDoTexto(input.KeyCode.Name))
-			return
-		end
-	
-		if gameProcessed or UIS:GetFocusedTextBox() then
-			return
-		end
-	
-		if teclaAtalho
-			and input.KeyCode == teclaAtalho
-			and _G.HPX_Atalhos[teclaAtalho.Name] == ATALHO_OWNER then
-			alternarPainel()
-		end
-	end)
-	
-	script.Destroying:Connect(function()
-		if teclaAtalho and _G.HPX_Atalhos[teclaAtalho.Name] == ATALHO_OWNER then
-			_G.HPX_Atalhos[teclaAtalho.Name] = nil
-		end
-	end)
-	
-	atualizarAtalho()
-	
+
+	button.Executar.Event:Connect(alternarPainel)
+
+
 	-- ARRASTAR O PAINEL PELO TOPO
 	do
 		local dragDetector = Instance.new("UIDragDetector")
 		dragDetector.DragStyle = Enum.UIDragDetectorDragStyle.TranslatePlane
 		dragDetector.ResponseStyle = Enum.UIDragDetectorResponseStyle.CustomOffset
 		dragDetector.Parent = topBar
-	
+
 		local inicioArraste
 		local posicaoInicial
-	
+
 		local function posicionarPainel(posicao, deslocamento)
 			local tela = gui.AbsoluteSize
 			if tela.X <= 0 or tela.Y <= 0 then
 				return
 			end
-	
+
 			local tamanho = emoteBox.AbsoluteSize
 			local ancora = emoteBox.AnchorPoint
 			local minX = tamanho.X * ancora.X
@@ -23463,35 +23342,35 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 				minY,
 				minY + math.max(0, tela.Y - tamanho.Y)
 			)
-	
+
 			emoteBox.Position = UDim2.fromScale(x / tela.X, y / tela.Y)
 		end
-	
+
 		dragDetector.DragStart:Connect(function(posicao)
 			inicioArraste = posicao
 			posicaoInicial = emoteBox.Position
 		end)
-	
+
 		dragDetector.DragContinue:Connect(function(posicao)
 			if inicioArraste and emoteBox.Visible then
 				posicionarPainel(posicaoInicial, posicao - inicioArraste)
 			end
 		end)
-	
+
 		dragDetector.DragEnd:Connect(function()
 			inicioArraste = nil
 		end)
-	
+
 		emoteBox:GetPropertyChangedSignal("Visible"):Connect(function()
 			inicioArraste = nil
 		end)
-	
+
 		local function ajustarLimites()
 			if emoteBox.Parent then
 				posicionarPainel(emoteBox.Position, Vector2.zero)
 			end
 		end
-	
+
 		emoteBox:GetPropertyChangedSignal("AbsoluteSize"):Connect(ajustarLimites)
 		local telaConnection = gui:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
 			task.defer(ajustarLimites)
@@ -23500,14 +23379,14 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			telaConnection:Disconnect()
 		end)
 	end
-	
+
 	task.spawn(carregarEmotesDoPlayer)
-	
+
 end
-local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.waterButton.cliente
+local function XYDMSUK_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdAndarAgua.AcaoAndarAgua
     local script = Instance.new("LocalScript")
-    script.Name = "cliente"
-    script.Parent = Converted["_waterButton"]
+    script.Name = "AcaoAndarAgua"
+    script.Parent = Converted["_CmdAndarAgua"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -23519,22 +23398,22 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 
 	-- LocalScript para ficar dentro de waterButton.
 	-- O botao ativa/desativa o andar na agua e o keybutton define um atalho.
-	
+
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
 	local UserInputService = game:GetService("UserInputService")
-	
+
 	local button = script.Parent
 	local player = assert(Players.LocalPlayer, "Execute no cliente Roblox")
 	local env = type(getgenv) == "function" and getgenv() or _G
-	
+
 	if type(env.RoVibesWaterPanel) == "table" and type(env.RoVibesWaterPanel.Shutdown) == "function" then
 		pcall(env.RoVibesWaterPanel.Shutdown)
 		env.RoVibesWaterPanel = nil
 	end
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local OWNER = "AndarAgua"
+
+
+
 	local CONFIG = {
 		WaterTile = 4,
 		WaterInterval = 0.2,
@@ -23543,7 +23422,7 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		WaterHeight = 20,
 		MaxWaterTiles = 128,
 	}
-	
+
 	local state = {
 		alive = true,
 		active = false,
@@ -23553,26 +23432,18 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		changedParts = setmetatable({}, { __mode = "k" }),
 		waterClock = 0,
 	}
-	
-	local keyButton = button:FindFirstChild("keybutton", true)
-		or button:FindFirstChild("keybuton", true)
-		or button:FindFirstChild("key", true)
-		or button:FindFirstChild("tecla", true)
-	
+
+
 	local originalColor = button.BackgroundColor3
 	local activeColor = Color3.fromRGB(0, 170, 0)
 	local activeState = env.RoVibesWaterActive == true
-	local chosenKey = nil
-	local capturingKey = false
-	local changingKeyText = false
-	local warningSequence = 0
-	
+
 	local function connectTo(bucket, signal, callback)
 		local connection = signal:Connect(callback)
 		bucket[#bucket + 1] = connection
 		return connection
 	end
-	
+
 	local function disconnectBucket(bucket)
 		for _, connection in ipairs(bucket) do
 			pcall(function()
@@ -23581,11 +23452,11 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end
 		table.clear(bucket)
 	end
-	
+
 	local function disconnectFeatures()
 		disconnectBucket(state.featureConns)
 	end
-	
+
 	local function scanWaterPart(part)
 		if not state.active or not part:IsA("BasePart") then
 			return
@@ -23598,14 +23469,14 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			part.CanCollide = true
 		end
 	end
-	
+
 	local function waterStep()
 		local character = player.Character
 		local rootPart = character and character:FindFirstChild("HumanoidRootPart")
 		if not rootPart then
 			return
 		end
-	
+
 		local position = rootPart.Position
 		local region = Region3.new(
 			Vector3.new(position.X - CONFIG.WaterRadius, position.Y - CONFIG.WaterDepth, position.Z - CONFIG.WaterRadius),
@@ -23617,7 +23488,7 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		if not ok or not materials or not materials[1] or not materials[1][1] then
 			return
 		end
-	
+
 		local base = region.CFrame.Position - region.Size / 2
 		local surfaces = {}
 		for x = 1, #materials do
@@ -23642,7 +23513,7 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end
 		end
-	
+
 		table.sort(surfaces, function(a, b)
 			return a.distance < b.distance
 		end)
@@ -23668,24 +23539,24 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		for index = count + 1, #state.tiles do
 			state.tiles[index].CanCollide = false
 		end
-	
+
 		local humanoid = character:FindFirstChildOfClass("Humanoid")
 		if count > 0 and humanoid and humanoid:GetState() == Enum.HumanoidStateType.Swimming then
 			local velocity = rootPart.AssemblyLinearVelocity
 			rootPart.AssemblyLinearVelocity = Vector3.new(velocity.X, 48, velocity.Z)
 		end
 	end
-	
+
 	local function clearWater()
 		disconnectFeatures()
-	
+
 		for _, tile in ipairs(state.tiles) do
 			if tile and tile.Parent then
 				tile:Destroy()
 			end
 		end
 		table.clear(state.tiles)
-	
+
 		for part, previous in pairs(state.changedParts) do
 			if part.Parent then
 				pcall(function()
@@ -23696,18 +23567,18 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		state.changedParts = setmetatable({}, { __mode = "k" })
 		state.waterClock = 0
 	end
-	
+
 	local function setButton(active)
 		button.BackgroundColor3 = active and activeColor or originalColor
 		button:SetAttribute("HPXWaterActive", active)
 	end
-	
+
 	local function setActive(active)
 		clearWater()
 		activeState = active == true
 		state.active = activeState
 		env.RoVibesWaterActive = activeState
-	
+
 		if activeState then
 			task.spawn(function()
 				local count = 0
@@ -23722,7 +23593,7 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 					end
 				end
 			end)
-	
+
 			connectTo(state.featureConns, workspace.DescendantAdded, scanWaterPart)
 			connectTo(state.featureConns, RunService.Heartbeat, function(deltaTime)
 				if not state.alive or not state.active then
@@ -23739,87 +23610,10 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				end
 			end)
 		end
-	
+
 		setButton(activeState)
 	end
-	
-	local function keyName(keyCode)
-		if not keyCode then
-			return nil
-		end
-		local numberNames = {
-			Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
-			Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9",
-		}
-		return numberNames[keyCode.Name] or keyCode.Name
-	end
-	
-	local function parseKey(text)
-		local value = string.upper((text or ""):sub(1, 1))
-		if #value ~= 1 then
-			return nil
-		end
-	
-		local code = string.byte(value)
-		if code >= 48 and code <= 57 then
-			local names = { "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine" }
-			return Enum.KeyCode[names[code - 47]]
-		end
-		if code >= 65 and code <= 90 then
-			return Enum.KeyCode[value]
-		end
-		return nil
-	end
-	
-	local function refreshKeyText()
-		if not keyButton or not keyButton.Parent then
-			return
-		end
-		changingKeyText = true
-		keyButton.Text = chosenKey and keyName(chosenKey) or "-"
-		changingKeyText = false
-	end
-	
-	local function setKey(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-	
-		local visibleName = keyName(keyCode)
-		local owner = _G.HPX_Atalhos[visibleName]
-		if owner and owner ~= OWNER then
-			warningSequence += 1
-			local sequence = warningSequence
-			if keyButton then
-				changingKeyText = true
-				keyButton.Text = "USADA"
-				changingKeyText = false
-			end
-			task.delay(1.2, function()
-				if sequence == warningSequence then
-					refreshKeyText()
-				end
-			end)
-			return false
-		end
-	
-		if chosenKey then
-			local oldName = keyName(chosenKey)
-			if _G.HPX_Atalhos[oldName] == OWNER then
-				_G.HPX_Atalhos[oldName] = nil
-			end
-		end
-	
-		chosenKey = keyCode
-		_G.HPX_Atalhos[visibleName] = OWNER
-		capturingKey = false
-		refreshKeyText()
-		if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
-			keyButton:ReleaseFocus()
-		end
-		return true
-	end
-	
+
 	local function shutdown()
 		if not state.alive then
 			return
@@ -23829,82 +23623,23 @@ local function YDHDUJG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		clearWater()
 		disconnectBucket(state.uiConns)
 		setButton(false)
-	
-		if chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-			_G.HPX_Atalhos[keyName(chosenKey)] = nil
-		end
+
 	end
-	
-	connectTo(state.uiConns, button.Activated, function()
-		if not capturingKey and state.alive then
+
+	connectTo(state.uiConns, button.Executar.Event, function()
+	    if state.alive then
 			setActive(not activeState)
 		end
 	end)
-	
-	if keyButton and keyButton:IsA("TextBox") then
-		keyButton.TextEditable = true
-		keyButton.ClearTextOnFocus = false
-		local initialKey = parseKey(keyButton.Text)
-		if initialKey then
-			setKey(initialKey)
-		end
-	
-		connectTo(state.uiConns, keyButton:GetPropertyChangedSignal("Text"), function()
-			if changingKeyText then
-				return
-			end
-			local first = string.upper((keyButton.Text or ""):sub(1, 1))
-			local keyCode = parseKey(first)
-			changingKeyText = true
-			keyButton.Text = keyCode and first or ""
-			changingKeyText = false
-			if keyCode then
-				setKey(keyCode)
-			end
-		end)
-		connectTo(state.uiConns, keyButton.FocusLost, refreshKeyText)
-	elseif keyButton and keyButton:IsA("TextButton") then
-		local initialKey = parseKey(keyButton.Text)
-		if initialKey then
-			setKey(initialKey)
-		end
-		connectTo(state.uiConns, keyButton.Activated, function()
-			capturingKey = true
-			keyButton.Text = "..."
-		end)
-	end
-	
-	connectTo(state.uiConns, UserInputService.InputBegan, function(input, gameProcessed)
-		if input.UserInputType ~= Enum.UserInputType.Keyboard then
-			return
-		end
-	
-		if capturingKey then
-			if input.KeyCode == Enum.KeyCode.Escape then
-				capturingKey = false
-				refreshKeyText()
-			else
-				setKey(input.KeyCode)
-			end
-			return
-		end
-	
-		if gameProcessed or UserInputService:GetFocusedTextBox() then
-			return
-		end
-		if chosenKey and input.KeyCode == chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-			setActive(not activeState)
-		end
-	end)
-	
+
 	connectTo(state.uiConns, button.Destroying, shutdown)
 	setActive(activeState)
-	
+
 end
-local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.CamlivreButton.emotes
+local function ALVYRU_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdCameraLivre.AcaoCameraLivre
     local script = Instance.new("LocalScript")
-    script.Name = "emotes"
-    script.Parent = Converted["_CamlivreButton"]
+    script.Name = "AcaoCameraLivre"
+    script.Parent = Converted["_CmdCameraLivre"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -23917,48 +23652,34 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	-- LocalScript para ficar dentro do CamLivreButton.
 	-- Usa o keybutton (ou um TextBox/TextButton de atalho) dentro do botão.
 	-- Controles da câmera: WASD, Espaço, Ctrl, Shift e botão direito do mouse.
-	
+
 	local Players = game:GetService("Players")
 	local UserInputService = game:GetService("UserInputService")
 	local ContextActionService = game:GetService("ContextActionService")
 	local RunService = game:GetService("RunService")
-	
+
 	local player = Players.LocalPlayer
 	local playerGui = player:WaitForChild("PlayerGui")
-	
+
 	---------------------------------------------------
 	-- REFERÊNCIAS DO PAINEL
 	---------------------------------------------------
-	
+
 	local cameraButton = script.Parent
 	local panelFrame = cameraButton.Parent
-	
+
 	if not cameraButton:IsA("TextButton") then
 		warn("camera_livre.lua precisa ficar dentro de um TextButton.")
 		return
 	end
-	
+
 	local mainFrame = cameraButton:FindFirstAncestor("mainFrame")
-	
-	local shortcutButton =
-		panelFrame:FindFirstChild("atalhoCamButton")
-		or panelFrame:FindFirstChild("atalhoCameraButton")
-		or cameraButton:FindFirstChild("keybutton")
-		or cameraButton:FindFirstChild("key")
-		or cameraButton:FindFirstChild("tecla")
-	
-	---------------------------------------------------
-	-- SISTEMA GLOBAL DE ATALHOS
-	---------------------------------------------------
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	
-	local OWNER = "FreeCamera"
-	
+
+
 	---------------------------------------------------
 	-- CONFIGURAÇÕES
 	---------------------------------------------------
-	
+
 	local NORMAL_SPEED = 42
 	local FAST_SPEED = 110
 	local MOUSE_SENSITIVITY = 0.0050
@@ -23968,21 +23689,17 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local MAX_PITCH = math.rad(85)
 	local RENDER_NAME = "HPX_FreeCamera"
 	local BLOCK_ACTION = "HPX_FreeCameraBlockMovement"
-	
+
 	---------------------------------------------------
 	-- VARIÁVEIS
 	---------------------------------------------------
-	
+
 	local cameraEnabled = false
-	local choosingShortcut = false
-	local shortcutKey = nil
-	local updatingShortcutText = false
-	local usedNoticeNumber = 0
-	
+
 	local fast = false
 	local rotating = false
 	local keys = {}
-	
+
 	local camera
 	local savedCameraType
 	local savedCameraSubject
@@ -23994,14 +23711,14 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local pitch = 0
 	local targetYaw = 0
 	local targetPitch = 0
-	
+
 	---------------------------------------------------
 	-- CORES DO BOTÃO
 	---------------------------------------------------
-	
+
 	local originalColor = cameraButton.BackgroundColor3
 	local activeColor = Color3.fromRGB(0, 170, 0)
-	
+
 	local function updateButton()
 		if cameraEnabled then
 			cameraButton.BackgroundColor3 = activeColor
@@ -24009,133 +23726,25 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			cameraButton.BackgroundColor3 = originalColor
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- TEXTO DO ATALHO
 	---------------------------------------------------
-	
-	local function updateShortcutText()
-		if not shortcutButton then
-			return
-		end
-	
-		updatingShortcutText = true
-		shortcutButton.Text = shortcutKey and shortcutKey.Name or "-"
-		updatingShortcutText = false
-	end
-	
-	---------------------------------------------------
-	-- VALIDAR TECLA
-	---------------------------------------------------
-	
-	local function keyFromText(text)
-		if type(text) ~= "string" then
-			return nil
-		end
-	
-		local name = string.upper(text)
-		if #name ~= 1 then
-			return nil
-		end
-	
-		local byte = string.byte(name)
-		if not (
-			(byte >= 48 and byte <= 57)
-				or (byte >= 65 and byte <= 90)
-			) then
-			return nil
-		end
-	
-		return Enum.KeyCode[name]
-	end
-	
-	local function showUsedNotice()
-		if not shortcutButton then
-			return
-		end
-	
-		usedNoticeNumber += 1
-		local currentNotice = usedNoticeNumber
-	
-		updatingShortcutText = true
-		shortcutButton.Text = "USADA"
-		updatingShortcutText = false
-	
-		task.delay(1.2, function()
-			if currentNotice ~= usedNoticeNumber then
-				return
-			end
-	
-			if not shortcutButton.Parent then
-				return
-			end
-	
-			updateShortcutText()
-		end)
-	end
-	
-	---------------------------------------------------
-	-- DEFINIR TECLA
-	---------------------------------------------------
-	
-	local function setShortcut(keyCode)
-		if not keyCode or keyCode == Enum.KeyCode.Unknown then
-			return false
-		end
-	
-		local name = keyCode.Name
-		if keyFromText(name) ~= keyCode then
-			return false
-		end
-	
-		local owner = _G.HPX_Atalhos[name]
-		if owner and owner ~= OWNER then
-			choosingShortcut = false
-			showUsedNotice()
-			return false
-		end
-	
-		if shortcutKey then
-			local oldName = shortcutKey.Name
-			if _G.HPX_Atalhos[oldName] == OWNER then
-				_G.HPX_Atalhos[oldName] = nil
-			end
-		end
-	
-		shortcutKey = keyCode
-		_G.HPX_Atalhos[name] = OWNER
-		choosingShortcut = false
-		usedNoticeNumber += 1
-	
-		updateShortcutText()
-	
-		if shortcutButton
-			and shortcutButton:IsA("TextBox")
-			and shortcutButton:IsFocused() then
-			shortcutButton:ReleaseFocus()
-		end
-	
-		return true
-	end
-	
-	---------------------------------------------------
-	-- CÂMERA LIVRE
-	---------------------------------------------------
-	
+
 	local function stopRotating()
 		rotating = false
 		UserInputService.MouseBehavior = Enum.MouseBehavior.Default
 		UserInputService.MouseIconEnabled = true
 	end
-	
+
 	local function blockMovement()
 		if UserInputService:GetFocusedTextBox() then
 			return Enum.ContextActionResult.Pass
 		end
-	
+
 		return Enum.ContextActionResult.Sink
 	end
-	
+
 	local function isCameraKey(keyCode)
 		return keyCode == Enum.KeyCode.W
 			or keyCode == Enum.KeyCode.A
@@ -24147,31 +23756,31 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			or keyCode == Enum.KeyCode.LeftShift
 			or keyCode == Enum.KeyCode.RightShift
 	end
-	
+
 	local function enableFreeCamera()
 		if cameraEnabled then
 			return
 		end
-	
+
 		camera = workspace.CurrentCamera
 		if not camera then
 			return
 		end
-	
+
 		savedCameraType = camera.CameraType
 		savedCameraSubject = camera.CameraSubject
 		savedCameraCFrame = camera.CFrame
 		savedFieldOfView = camera.FieldOfView
-	
+
 		cameraPosition = camera.CFrame.Position
 		pitch, yaw = camera.CFrame:ToOrientation()
 		targetPitch = pitch
 		targetYaw = yaw
 		cameraVelocity = Vector3.zero
-	
+
 		cameraEnabled = true
 		camera.CameraType = Enum.CameraType.Scriptable
-	
+
 		ContextActionService:BindActionAtPriority(
 			BLOCK_ACTION,
 			blockMovement,
@@ -24187,18 +23796,18 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			Enum.KeyCode.LeftShift,
 			Enum.KeyCode.RightShift
 		)
-	
+
 		updateButton()
-	
+
 		RunService:BindToRenderStep(RENDER_NAME, Enum.RenderPriority.Camera.Value + 1, function(deltaTime)
 			if not cameraEnabled or not camera or camera ~= workspace.CurrentCamera then
 				return
 			end
-	
+
 			local horizontal = 0
 			local vertical = 0
 			local depth = 0
-	
+
 			if keys[Enum.KeyCode.A] then
 				horizontal -= 1
 			end
@@ -24217,67 +23826,67 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			if keys[Enum.KeyCode.S] then
 				depth += 1
 			end
-	
+
 			local movement = Vector3.new(horizontal, 0, depth)
 			if movement.Magnitude > 1 then
 				movement = movement.Unit
 			end
-	
+
 			-- Usa também a inclinação vertical: W segue exatamente a direção
 			-- para onde a câmera está olhando, como no Roblox Studio.
 			local cameraRotation = CFrame.fromOrientation(pitch, yaw, 0)
 			local worldMovement = cameraRotation:VectorToWorldSpace(movement)
 			worldMovement += Vector3.new(0, vertical, 0)
-	
+
 			local speed = fast and FAST_SPEED or NORMAL_SPEED
 			local targetVelocity = worldMovement * speed
 			local movementAlpha = 1 - math.exp(-MOVEMENT_RESPONSE * deltaTime)
 			cameraVelocity = cameraVelocity:Lerp(targetVelocity, movementAlpha)
 			cameraPosition += cameraVelocity * deltaTime
-	
+
 			local rotationAlpha = 1 - math.exp(-ROTATION_RESPONSE * deltaTime)
 			yaw += (targetYaw - yaw) * rotationAlpha
 			pitch += (targetPitch - pitch) * rotationAlpha
-	
+
 			camera.CFrame = CFrame.new(cameraPosition)
 				* CFrame.fromOrientation(pitch, yaw, 0)
 		end)
 	end
-	
+
 	local function disableFreeCamera()
 		if not cameraEnabled then
 			return
 		end
-	
+
 		cameraEnabled = false
 		fast = false
 		keys = {}
 		cameraVelocity = Vector3.zero
 		stopRotating()
-	
+
 		RunService:UnbindFromRenderStep(RENDER_NAME)
 		ContextActionService:UnbindAction(BLOCK_ACTION)
-	
+
 		camera = workspace.CurrentCamera
 		if camera then
 			camera.CameraType = savedCameraType or Enum.CameraType.Custom
-	
+
 			if savedCameraSubject then
 				camera.CameraSubject = savedCameraSubject
 			end
-	
+
 			if savedCameraCFrame then
 				camera.CFrame = savedCameraCFrame
 			end
-	
+
 			if savedFieldOfView then
 				camera.FieldOfView = savedFieldOfView
 			end
 		end
-	
+
 		updateButton()
 	end
-	
+
 	local function toggleFreeCamera()
 		if cameraEnabled then
 			disableFreeCamera()
@@ -24285,91 +23894,25 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			enableFreeCamera()
 		end
 	end
-	
+
 	---------------------------------------------------
 	-- BOTÃO PRINCIPAL
 	---------------------------------------------------
-	
-	cameraButton.MouseButton1Click:Connect(function()
+
+	cameraButton.Executar.Event:Connect(function()
 		toggleFreeCamera()
 	end)
-	
-	---------------------------------------------------
-	-- CAMPO/BOTÃO DE ATALHO
-	---------------------------------------------------
-	
-	if shortcutButton then
-		if shortcutButton:IsA("TextBox") then
-			shortcutButton.TextEditable = true
-			shortcutButton.ClearTextOnFocus = false
-	
-			shortcutButton:GetPropertyChangedSignal("Text"):Connect(function()
-				if updatingShortcutText then
-					return
-				end
-	
-				local text = shortcutButton.Text or ""
-				local firstCharacter = string.upper(text:sub(1, 1))
-				local key = keyFromText(firstCharacter)
-	
-				updatingShortcutText = true
-				shortcutButton.Text = key and firstCharacter or ""
-				updatingShortcutText = false
-	
-				if key then
-					setShortcut(key)
-				end
-			end)
-	
-			shortcutButton.FocusLost:Connect(function()
-				if shortcutButton.Text ~= "USADA" then
-					updateShortcutText()
-				end
-			end)
-	
-		elseif shortcutButton:IsA("TextButton") then
-			shortcutButton.MouseButton1Click:Connect(function()
-				choosingShortcut = true
-				shortcutButton.Text = "..."
-			end)
-		end
-	end
-	
-	---------------------------------------------------
-	-- TECLADO E MOUSE
-	---------------------------------------------------
-	
 	UserInputService.InputBegan:Connect(function(input, gameProcessed)
 		if input.UserInputType == Enum.UserInputType.Keyboard then
-			if choosingShortcut then
-				if input.KeyCode == Enum.KeyCode.Escape then
-					choosingShortcut = false
-					updateShortcutText()
-					return
-				end
-	
-				local newKey = keyFromText(input.KeyCode.Name)
-				if newKey then
-					setShortcut(newKey)
-				end
-				return
-			end
-	
+
 			if UserInputService:GetFocusedTextBox() then
 				return
 			end
-	
-			if shortcutKey
-				and input.KeyCode == shortcutKey
-				and _G.HPX_Atalhos[shortcutKey.Name] == OWNER then
-				toggleFreeCamera()
-				return
-			end
-	
+
 			if not cameraEnabled then
 				return
 			end
-	
+
 			-- O ContextActionService pode marcar WASD como processado.
 			if isCameraKey(input.KeyCode) then
 				if input.KeyCode == Enum.KeyCode.LeftShift
@@ -24381,24 +23924,24 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			elseif gameProcessed then
 				return
 			end
-	
+
 		elseif input.UserInputType == Enum.UserInputType.MouseButton2 then
 			if not cameraEnabled or UserInputService:GetFocusedTextBox() then
 				return
 			end
-	
+
 			rotating = true
 			UserInputService.MouseBehavior = Enum.MouseBehavior.LockCenter
 			UserInputService.MouseIconEnabled = false
 		end
 	end)
-	
+
 	UserInputService.InputEnded:Connect(function(input)
 		if input.UserInputType == Enum.UserInputType.MouseButton2 then
 			stopRotating()
 			return
 		end
-	
+
 		if input.KeyCode == Enum.KeyCode.LeftShift
 			or input.KeyCode == Enum.KeyCode.RightShift then
 			fast = false
@@ -24406,14 +23949,14 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			keys[input.KeyCode] = nil
 		end
 	end)
-	
+
 	UserInputService.InputChanged:Connect(function(input)
 		if not cameraEnabled
 			or not rotating
 			or input.UserInputType ~= Enum.UserInputType.MouseMovement then
 			return
 		end
-	
+
 		targetYaw -= input.Delta.X * MOUSE_SENSITIVITY
 		targetPitch = math.clamp(
 			targetPitch - input.Delta.Y * MOUSE_SENSITIVITY,
@@ -24421,35 +23964,30 @@ local function YAJH_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			MAX_PITCH
 		)
 	end)
-	
+
 	---------------------------------------------------
 	-- LIMPEZA
 	---------------------------------------------------
-	
+
 	script.Destroying:Connect(function()
-		if shortcutKey
-			and _G.HPX_Atalhos[shortcutKey.Name] == OWNER then
-			_G.HPX_Atalhos[shortcutKey.Name] = nil
-		end
-	
+
 		if cameraEnabled then
 			disableFreeCamera()
 		end
 	end)
-	
+
 	---------------------------------------------------
 	-- INICIAR
 	---------------------------------------------------
-	
+
 	updateButton()
-	updateShortcutText()
-	
-	
+
+
 end
-local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.pointButton.emotes
+local function IFSY_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Acoes.CmdMarcar.AcaoMarcar
     local script = Instance.new("LocalScript")
-    script.Name = "emotes"
-    script.Parent = Converted["_pointButton"]
+    script.Name = "AcaoMarcar"
+    script.Parent = Converted["_CmdMarcar"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -24467,11 +24005,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local UIS = game:GetService('UserInputService')
 	local player = Players.LocalPlayer
 	local pointButton = script.Parent
-	local bind = pointButton:FindFirstChild('keybutton') or pointButton:FindFirstChild('key') or pointButton:FindFirstChild('tecla')
 	local original = pointButton.BackgroundColor3
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local owner = 'POINT'
-	local key, choosing, editing = nil, false, false
 	local open = false
 	local saved = {}
 	local markers = {}
@@ -24568,7 +24102,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local function createRow(slot)
 		local row=make('Frame',rowsFrame,{Name='PointRow'..slot,BackgroundColor3=color(24,35,57),BorderSizePixel=0,ZIndex=4,LayoutOrder=slot==0 and 5 or slot})
 		round(row,10)
-		local icon=label(row,'●',10,10,18,22,16,color(150,175,205))
+		local icon=label(row,'?',10,10,18,22,16,color(150,175,205))
 		local name=label(row,slot==0 and 'SPAWN' or 'P'..slot,28,10,58,22,14,white)
 		name.TextXAlignment=Enum.TextXAlignment.Left
 		local action=make('TextButton',row,{Position=UDim2.fromOffset(70,7),Size=UDim2.fromOffset(55,30),BackgroundColor3=color(64,82,110),BorderSizePixel=0,Text='MARCAR',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=10,ZIndex=6,AutoButtonColor=false})
@@ -24576,7 +24110,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		action.Position=UDim2.fromOffset(92,7)
 		action.Size=UDim2.fromOffset(58,28)
 		action.TextSize=10
-		local trash=make('TextButton',row,{Position=UDim2.fromOffset(128,7),Size=UDim2.fromOffset(24,30),BackgroundColor3=color(100,40,55),BorderSizePixel=0,Text='🗑',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=13,ZIndex=6,AutoButtonColor=false,Visible=false})
+		local trash=make('TextButton',row,{Position=UDim2.fromOffset(128,7),Size=UDim2.fromOffset(24,30),BackgroundColor3=color(100,40,55),BorderSizePixel=0,Text='??',TextColor3=white,Font=Enum.Font.GothamBold,TextSize=13,ZIndex=6,AutoButtonColor=false,Visible=false})
 		round(trash,8)
 		trash.Position=UDim2.fromOffset(154,7)
 		trash.Size=UDim2.fromOffset(22,28)
@@ -24633,7 +24167,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 				local width=.72*(1-j/12)
 				part(model,Vector3.new(.066,width,.06),CFrame.new(.045+(j+.5)*.065,.91,0),redPin,nil,Enum.Material.SmoothPlastic)
 			end
-	
+
 		else
 			-- Rounded head and tapered stem, all actual world geometry.
 			part(model,Vector3.new(.62,.62,.62),CFrame.new(0,1.03,0),redPin,Enum.PartType.Ball,Enum.Material.Neon)
@@ -24738,7 +24272,7 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		end)
 	end
 	UIS.InputBegan:Connect(function(input,processed)
-		if not open or choosing or UIS:GetFocusedTextBox() then return end
+		if not open or UIS:GetFocusedTextBox() then return end
 		if input.KeyCode==Enum.KeyCode.Escape then setOpen(false); return end
 		if processed then return end
 		local keySlots={[Enum.KeyCode.One]=1,[Enum.KeyCode.Two]=2,[Enum.KeyCode.Three]=3,[Enum.KeyCode.Four]=4,[Enum.KeyCode.Zero]=0}
@@ -24863,63 +24397,11 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		reveal(token)
 	end)
 	if player.Character then task.spawn(watchDeath,player.Character,generation) end
-	local function setText(t)
-		if bind and (bind:IsA('TextBox') or bind:IsA('TextButton')) then editing=true; bind.Text=t; editing=false end
-	end
-	local function updateKey() setText(key and key.Name or '-') end
-	local function confirm(k)
-		if not k or not k.Name:match('^[A-Z]$') then return end
-		choosing=false
-		if k==Enum.KeyCode.E or k==Enum.KeyCode.X then
-			setText('RESERVADA')
-			if bind and bind:IsA('TextBox') then bind:ReleaseFocus() end
-			task.delay(1.2,function() if not choosing then updateKey() end end)
-			return
-		end
-		local taken=_G.HPX_Atalhos[k.Name]
-		if taken and taken~=owner then
-			setText('USADA')
-			if bind:IsA('TextBox') then bind:ReleaseFocus() end
-			task.delay(1.2,function() if not choosing then updateKey() end end)
-			return
-		end
-		if key and _G.HPX_Atalhos[key.Name]==owner then _G.HPX_Atalhos[key.Name]=nil end
-		key=k
-		_G.HPX_Atalhos[k.Name]=owner
-		updateKey()
-		if bind:IsA('TextBox') then bind:ReleaseFocus() end
-	end
-	pointButton.Activated:Connect(function() setOpen(not open); if open then paint(chosen or 0) end end)
-	if bind and bind:IsA('TextBox') then
-		bind.ClearTextOnFocus=false
-		bind.TextEditable=true
-		bind.Focused:Connect(function() choosing=true; setText('') end)
-		bind:GetPropertyChangedSignal('Text'):Connect(function()
-			if editing or not choosing then return end
-			local letter=bind.Text:upper():sub(1,1)
-			if letter:match('^[A-Z]$') then confirm(Enum.KeyCode[letter]) else setText('') end
-		end)
-		bind.FocusLost:Connect(function() choosing=false; if bind.Text~='USADA' and bind.Text~='RESERVADA' then updateKey() end end)
-	elseif bind and bind:IsA('TextButton') then
-		bind.Activated:Connect(function() choosing=true; setText('...') end)
-	end
-	UIS.InputBegan:Connect(function(input, processed)
-		if input.UserInputType~=Enum.UserInputType.Keyboard then return end
-		if choosing then
-			if input.KeyCode==Enum.KeyCode.Escape then
-				choosing=false; updateKey()
-				if bind and bind:IsA('TextBox') then bind:ReleaseFocus() end
-			elseif bind and not bind:IsA('TextBox') then confirm(input.KeyCode) end
-			return
-		end
-		if processed or UIS:GetFocusedTextBox() then return end
-		if key and input.KeyCode==key and _G.HPX_Atalhos[key.Name]==owner then setOpen(not open); if open then paint(chosen or 0) end end
-	end)
+	pointButton.Executar.Event:Connect(function() setOpen(not open); if open then paint(chosen or 0) end end)
 	UIS.WindowFocusReleased:Connect(function() setOpen(false) end)
 	script.Destroying:Connect(function()
 		setOpen(false); blur:Destroy()
 		if cameraConnection then cameraConnection:Disconnect() end
-		if key and _G.HPX_Atalhos[key.Name]==owner then _G.HPX_Atalhos[key.Name]=nil end
 		generation+=1
 		respawnConnection:Disconnect()
 		if deathConnection then deathConnection:Disconnect() end
@@ -24930,15 +24412,14 @@ local function AICOMPE_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 		folder:Destroy()
 		gui:Destroy()
 	end)
-	updateKey()
-	
+
 	script.Destroying:Connect(function() deathSound:Destroy() end)
-	
+
 end
-local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.RunButton.LocalScript
+local function TIABW_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Ajustes.CmdCorrer.AcaoCorrer
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_RunButton"]
+    script.Name = "AcaoCorrer"
+    script.Parent = Converted["_CmdCorrer"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -24954,14 +24435,12 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local UIS = game:GetService('UserInputService')
 	local player = Players.LocalPlayer
 	local runButton = script.Parent
-	assert(runButton:IsA('GuiButton'), 'O script deve ficar dentro do RunButton (TextButton/ImageButton).')
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local OWNER = 'Correr'
+	assert(runButton:IsA('GuiButton'), 'O script deve ficar dentro do CmdCorrer (TextButton/ImageButton).')
+
 	local MIN_SPEED, MAX_SPEED, DEFAULT_SPEED = -50, 500, 50
 	local BASE_WALK_SPEED = 16
 	local velocidade = DEFAULT_SPEED
-	local correndo, teclaAtual, atualizandoTecla, arrastando = false, nil, false, false
+	local correndo, arrastando = false, false
 	local corOriginal, corAtiva = runButton.BackgroundColor3, Color3.fromRGB(0,170,0)
 	local conexoes = {}
 	local function conectar(signal, fn)
@@ -24969,12 +24448,12 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		table.insert(conexoes,c)
 		return c
 	end
-	
+
 	local mainFrame = runButton:FindFirstAncestor('mainFrame')
 	local flyState
 	if mainFrame then
-		local stalker = mainFrame:FindFirstChild('stalker')
-		local cmds = stalker and stalker:FindFirstChild('Cmds',true)
+		local stalker = mainFrame:FindFirstChild('Jogadores')
+		local cmds = stalker and stalker:FindFirstChild('Comandos',true)
 		if cmds then
 			flyState = cmds:FindFirstChild('FlyAtivo')
 			if not flyState then
@@ -24984,19 +24463,19 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			end
 		end
 	end
-	
+
 	-- Remove controles antigos criados por versoes anteriores para evitar sobreposicao.
 	for _, obj in ipairs(runButton:GetChildren()) do
 		if obj.Name == 'HPX_RunLayout' then obj:Destroy() end
 	end
-	for _, nome in ipairs({'speed','keybutton','key'}) do
+	for _, nome in ipairs({'speed','key'}) do
 		local antigo = runButton:FindFirstChild(nome)
 		if antigo and antigo:IsA('GuiObject') then antigo.Visible = false end
 	end
 	runButton.Text = ''
 	runButton.ClipsDescendants = true
 	runButton.AutoButtonColor = false
-	
+
 	local function criar(classe, nome, parent, props)
 		local obj = Instance.new(classe)
 		obj.Name = nome
@@ -25005,33 +24484,16 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		return obj
 	end
 	local function arredondar(obj, pixels)
-		criar('UICorner','Corner',obj,{CornerRadius=UDim.new(0,pixels)})
+		criar('UICorner','Corner',obj,{CornerRadius=UDim.new(pixels >= 100 and .5 or .22,0)})
 	end
 	local function textoResponsivo(obj, maxSize, minSize)
 		obj.TextScaled = true
-		criar('UITextSizeConstraint','TextLimit',obj,{MinTextSize=minSize,MaxTextSize=maxSize})
+		criar('UITextSizeConstraint','TextLimit',obj,{MinTextSize=1,MaxTextSize=maxSize})
 	end
 	local layout = criar('Frame','HPX_RunLayout',runButton,{
 		BackgroundTransparency=1,Size=UDim2.fromScale(1,1),Position=UDim2.fromScale(0,0),
 		ClipsDescendants=true,Active=false
 	})
-	local titulo = criar('TextLabel','Titulo',layout,{
-		BackgroundTransparency=1,Position=UDim2.fromScale(.065,.095),Size=UDim2.fromScale(.61,.38),
-		Text='Correr',Font=Enum.Font.GothamBold,TextColor3=Color3.new(1,1,1),
-		TextXAlignment=Enum.TextXAlignment.Left,TextYAlignment=Enum.TextYAlignment.Center
-	})
-	textoResponsivo(titulo,23,8)
-	
-	local keyBox = criar('TextBox','Atalho',layout,{
-		Position=UDim2.fromScale(.755,.12),Size=UDim2.fromScale(.19,.39),
-		BackgroundColor3=Color3.fromRGB(34,43,64),BorderSizePixel=0,
-		Text='',PlaceholderText='-',PlaceholderColor3=Color3.fromRGB(220,225,235),Font=Enum.Font.GothamBold,TextColor3=Color3.new(1,1,1),
-		TextXAlignment=Enum.TextXAlignment.Center,ClearTextOnFocus=false,
-		TextEditable=true,ZIndex=3
-	})
-	arredondar(keyBox,8)
-	textoResponsivo(keyBox,17,7)
-	
 	local track = criar('Frame','Barra',layout,{
 		Position=UDim2.fromScale(.075,.695),Size=UDim2.fromScale(.54,.125),
 		BackgroundColor3=Color3.fromRGB(34,43,64),BorderSizePixel=0,Active=true,ZIndex=2
@@ -25049,7 +24511,7 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	})
 	criar('UIAspectRatioConstraint','Circular',knob,{AspectRatio=1,AspectType=Enum.AspectType.FitWithinMaxSize})
 	arredondar(knob,100)
-	
+
 	local speedBox = criar('TextBox','Valor',layout,{
 		Position=UDim2.fromScale(.675,.615),Size=UDim2.fromScale(.27,.285),
 		BackgroundColor3=Color3.fromRGB(34,43,64),BorderSizePixel=0,
@@ -25058,7 +24520,7 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	})
 	arredondar(speedBox,8)
 	textoResponsivo(speedBox,16,7)
-	
+
 	local function humanoid()
 		local char = player.Character
 		local h = char and char:FindFirstChildOfClass('Humanoid')
@@ -25100,64 +24562,13 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		h.WalkSpeed=walkSpeed()
 		atualizarVisual()
 	end
-	
+
 	local numbers = {'Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine'}
-	local function codigo(texto)
-		local ch=string.upper(tostring(texto or ''):sub(1,1))
-		if ch:match('^[A-Z]$') then return Enum.KeyCode[ch] end
-		if ch:match('^%d$') then return Enum.KeyCode[numbers[tonumber(ch)+1]] end
-		return nil
-	end
-	local function exibicao(key)
-		if not key then return '' end
-		for i,n in ipairs(numbers) do if key.Name == n then return tostring(i-1) end end
-		return key.Name
-	end
-	local function registro()
-		if type(_G.HPX_Atalhos) ~= 'table' then _G.HPX_Atalhos = {} end
-		return _G.HPX_Atalhos
-	end
-	-- O tracinho aparece apenas como PlaceholderText quando nao ha tecla.
-	local function atualizarTecla()
-		atualizandoTecla=true
-		keyBox.Text=exibicao(teclaAtual)
-		atualizandoTecla=false
-	end
-	local avisoId=0
-	local function definirTecla(key)
-		if not key then return end
-		local reg=registro()
-		local nome=exibicao(key)
-		local dono=reg[nome] or reg[key.Name]
-		if dono and dono~=OWNER then
-			avisoId+=1
-			local id=avisoId
-			atualizandoTecla=true;keyBox.Text='USADA';atualizandoTecla=false
-			task.delay(1.2,function() if id==avisoId and keyBox.Parent then atualizarTecla() end end)
-			return
-		end
-		avisoId+=1
-		if teclaAtual then
-			local velho=exibicao(teclaAtual)
-			if reg[velho]==OWNER then reg[velho]=nil end
-			if reg[teclaAtual.Name]==OWNER then reg[teclaAtual.Name]=nil end
-		end
-		teclaAtual=key
-		reg[nome]=OWNER
-		atualizarTecla()
-		if keyBox:IsFocused() then keyBox:ReleaseFocus() end
-	end
-	conectar(keyBox:GetPropertyChangedSignal('Text'),function()
-		if atualizandoTecla or not keyBox:IsFocused() then return end
-		local key=codigo(keyBox.Text)
-		if key then definirTecla(key) end
-	end)
-	conectar(keyBox.FocusLost,atualizarTecla)
 	conectar(speedBox.FocusLost,function()
 		local value=tonumber(speedBox.Text)
 		if value then definirVelocidade(value) else atualizarBarra() end
 	end)
-	
+
 	local function ajustarPelaTela(x)
 		if track.AbsoluteSize.X<=0 then return end
 		local p=math.clamp((x-track.AbsolutePosition.X)/track.AbsoluteSize.X,0,1)
@@ -25181,21 +24592,7 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 			arrastando=false
 		end
 	end)
-	conectar(runButton.Activated,function()
-		if arrastando or keyBox:IsFocused() or speedBox:IsFocused() then return end
-		local mouse=UIS:GetMouseLocation()
-		-- Nao alternar ao clicar nos campos ou na barra.
-		local function dentro(obj)
-			local p,s=obj.AbsolutePosition,obj.AbsoluteSize
-			return mouse.X>=p.X and mouse.X<=p.X+s.X and mouse.Y>=p.Y and mouse.Y<=p.Y+s.Y
-		end
-		if dentro(track) or dentro(keyBox) or dentro(speedBox) then return end
-		alternar()
-	end)
-	conectar(UIS.InputBegan,function(input,processed)
-		if processed or UIS:GetFocusedTextBox() then return end
-		if teclaAtual and input.UserInputType==Enum.UserInputType.Keyboard and input.KeyCode==teclaAtual then alternar() end
-	end)
+	conectar(runButton.Executar.Event,alternar)
 	if flyState then
 		conectar(flyState:GetPropertyChangedSignal('Value'),function()
 			if flyState.Value and correndo then desligar() end
@@ -25206,24 +24603,18 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	end)
 	conectar(script.Destroying,function()
 		if correndo then desligar() end
-		if teclaAtual then
-			local reg=registro()
-			if reg[exibicao(teclaAtual)]==OWNER then reg[exibicao(teclaAtual)]=nil end
-			if reg[teclaAtual.Name]==OWNER then reg[teclaAtual.Name]=nil end
-		end
 		for _,c in ipairs(conexoes) do c:Disconnect() end
 	end)
-	
+
 	atualizarBarra()
-	atualizarTecla()
 	atualizarVisual()
 	print('[HPX CORRER] Scale pronto. Atalho e velocidade configuraveis.')
-	
+
 end
-local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.GirarButton.LocalScript
+local function XSYPHZW_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Movimento.Ajustes.CmdGirar.AcaoGirar
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
-    script.Parent = Converted["_GirarButton"]
+    script.Name = "AcaoGirar"
+    script.Parent = Converted["_CmdGirar"]
     local req = require
     local require = function(obj)
         local fake = fake_module_scripts[obj]
@@ -25239,10 +24630,10 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local UIS = game:GetService('UserInputService')
 	local player = Players.LocalPlayer
 	local girarButton = script.Parent
-	assert(girarButton:IsA('GuiButton'), 'O script deve ficar dentro do GirarButton (TextButton/ImageButton).')
-	
-	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-	local OWNER = 'Girar'
+	assert(girarButton:IsA('GuiButton'), 'O script deve ficar dentro do CmdGirar (TextButton/ImageButton).')
+
+
+
 	local MIN_SPEED, MAX_SPEED, DEFAULT_SPEED = 50, 500, 50
 	-- O ID 109911619869564 e um ITEM de catalogo do tipo EmoteAnimation.
 	-- Nao funciona diretamente com Animator:LoadAnimation().
@@ -25252,7 +24643,7 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local EMOTE_CATALOGO_ID = 109911619869564
 	local velocidade = DEFAULT_SPEED
 	local function velocidadeAnimacao() return velocidade / DEFAULT_SPEED end
-	local girando, teclaAtual, atualizandoTecla, arrastando = false, nil, false, false
+	local girando, arrastando = false, false
 	local trackAnimacao = nil
 	local corOriginal, corAtiva = girarButton.BackgroundColor3, Color3.fromRGB(0,170,0)
 	local conexoes = {}
@@ -25261,12 +24652,12 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		table.insert(conexoes,c)
 		return c
 	end
-	
+
 	local mainFrame = girarButton:FindFirstAncestor('mainFrame')
 	local flyState
 	if mainFrame then
-		local stalker = mainFrame:FindFirstChild('stalker')
-		local cmds = stalker and stalker:FindFirstChild('Cmds',true)
+		local stalker = mainFrame:FindFirstChild('Jogadores')
+		local cmds = stalker and stalker:FindFirstChild('Comandos',true)
 		if cmds then
 			flyState = cmds:FindFirstChild('FlyAtivo')
 			if not flyState then
@@ -25276,19 +24667,19 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			end
 		end
 	end
-	
+
 	-- Remove controles antigos criados por versoes anteriores para evitar sobreposicao.
 	for _, obj in ipairs(girarButton:GetChildren()) do
 		if obj.Name == 'HPX_GirarLayout' or obj.Name:match('^HPX_Girar') then obj:Destroy() end
 	end
-	for _, nome in ipairs({'speed','keybutton','key'}) do
+	for _, nome in ipairs({'speed','key'}) do
 		local antigo = girarButton:FindFirstChild(nome)
 		if antigo and antigo:IsA('GuiObject') then antigo.Visible = false end
 	end
 	girarButton.Text = ''
 	girarButton.ClipsDescendants = true
 	girarButton.AutoButtonColor = false
-	
+
 	local function criar(classe, nome, parent, props)
 		local obj = Instance.new(classe)
 		obj.Name = nome
@@ -25297,33 +24688,16 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		return obj
 	end
 	local function arredondar(obj, pixels)
-		criar('UICorner','Corner',obj,{CornerRadius=UDim.new(0,pixels)})
+		criar('UICorner','Corner',obj,{CornerRadius=UDim.new(pixels >= 100 and .5 or .22,0)})
 	end
 	local function textoResponsivo(obj, maxSize, minSize)
 		obj.TextScaled = true
-		criar('UITextSizeConstraint','TextLimit',obj,{MinTextSize=minSize,MaxTextSize=maxSize})
+		criar('UITextSizeConstraint','TextLimit',obj,{MinTextSize=1,MaxTextSize=maxSize})
 	end
 	local layout = criar('Frame','HPX_GirarLayout',girarButton,{
 		BackgroundTransparency=1,Size=UDim2.fromScale(1,1),Position=UDim2.fromScale(0,0),
 		ClipsDescendants=true,Active=false
 	})
-	local titulo = criar('TextLabel','Titulo',layout,{
-		BackgroundTransparency=1,Position=UDim2.fromScale(.065,.095),Size=UDim2.fromScale(.61,.38),
-		Text='Girar',Font=Enum.Font.GothamBold,TextColor3=Color3.new(1,1,1),
-		TextXAlignment=Enum.TextXAlignment.Left,TextYAlignment=Enum.TextYAlignment.Center
-	})
-	textoResponsivo(titulo,23,8)
-	
-	local keyBox = criar('TextBox','Atalho',layout,{
-		Position=UDim2.fromScale(.755,.12),Size=UDim2.fromScale(.19,.39),
-		BackgroundColor3=Color3.fromRGB(34,43,64),BorderSizePixel=0,
-		Text='',PlaceholderText='-',PlaceholderColor3=Color3.fromRGB(220,225,235),Font=Enum.Font.GothamBold,TextColor3=Color3.new(1,1,1),
-		TextXAlignment=Enum.TextXAlignment.Center,ClearTextOnFocus=false,
-		TextEditable=true,ZIndex=3
-	})
-	arredondar(keyBox,8)
-	textoResponsivo(keyBox,17,7)
-	
 	local track = criar('Frame','Barra',layout,{
 		Position=UDim2.fromScale(.075,.695),Size=UDim2.fromScale(.54,.125),
 		BackgroundColor3=Color3.fromRGB(34,43,64),BorderSizePixel=0,Active=true,ZIndex=2
@@ -25341,7 +24715,7 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	})
 	criar('UIAspectRatioConstraint','Circular',knob,{AspectRatio=1,AspectType=Enum.AspectType.FitWithinMaxSize})
 	arredondar(knob,100)
-	
+
 	local speedBox = criar('TextBox','Valor',layout,{
 		Position=UDim2.fromScale(.675,.615),Size=UDim2.fromScale(.27,.285),
 		BackgroundColor3=Color3.fromRGB(34,43,64),BorderSizePixel=0,
@@ -25350,7 +24724,7 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	})
 	arredondar(speedBox,8)
 	textoResponsivo(speedBox,16,7)
-	
+
 	local function humanoid()
 		local char = player.Character
 		local h = char and char:FindFirstChildOfClass('Humanoid')
@@ -25484,64 +24858,13 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			end
 		end)
 	end
-	
+
 	local numbers = {'Zero','One','Two','Three','Four','Five','Six','Seven','Eight','Nine'}
-	local function codigo(texto)
-		local ch=string.upper(tostring(texto or ''):sub(1,1))
-		if ch:match('^[A-Z]$') then return Enum.KeyCode[ch] end
-		if ch:match('^%d$') then return Enum.KeyCode[numbers[tonumber(ch)+1]] end
-		return nil
-	end
-	local function exibicao(key)
-		if not key then return '' end
-		for i,n in ipairs(numbers) do if key.Name == n then return tostring(i-1) end end
-		return key.Name
-	end
-	local function registro()
-		if type(_G.HPX_Atalhos) ~= 'table' then _G.HPX_Atalhos = {} end
-		return _G.HPX_Atalhos
-	end
-	-- O tracinho aparece apenas como PlaceholderText quando nao ha tecla.
-	local function atualizarTecla()
-		atualizandoTecla=true
-		keyBox.Text=exibicao(teclaAtual)
-		atualizandoTecla=false
-	end
-	local avisoId=0
-	local function definirTecla(key)
-		if not key then return end
-		local reg=registro()
-		local nome=exibicao(key)
-		local dono=reg[nome] or reg[key.Name]
-		if dono and dono~=OWNER then
-			avisoId+=1
-			local id=avisoId
-			atualizandoTecla=true;keyBox.Text='USADA';atualizandoTecla=false
-			task.delay(1.2,function() if id==avisoId and keyBox.Parent then atualizarTecla() end end)
-			return
-		end
-		avisoId+=1
-		if teclaAtual then
-			local velho=exibicao(teclaAtual)
-			if reg[velho]==OWNER then reg[velho]=nil end
-			if reg[teclaAtual.Name]==OWNER then reg[teclaAtual.Name]=nil end
-		end
-		teclaAtual=key
-		reg[nome]=OWNER
-		atualizarTecla()
-		if keyBox:IsFocused() then keyBox:ReleaseFocus() end
-	end
-	conectar(keyBox:GetPropertyChangedSignal('Text'),function()
-		if atualizandoTecla or not keyBox:IsFocused() then return end
-		local key=codigo(keyBox.Text)
-		if key then definirTecla(key) end
-	end)
-	conectar(keyBox.FocusLost,atualizarTecla)
 	conectar(speedBox.FocusLost,function()
 		local value=tonumber(speedBox.Text)
 		if value then definirVelocidade(value) else atualizarBarra() end
 	end)
-	
+
 	local function ajustarPelaTela(x)
 		if track.AbsoluteSize.X<=0 then return end
 		local p=math.clamp((x-track.AbsolutePosition.X)/track.AbsoluteSize.X,0,1)
@@ -25565,21 +24888,7 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			arrastando=false
 		end
 	end)
-	conectar(girarButton.Activated,function()
-		if arrastando or keyBox:IsFocused() or speedBox:IsFocused() then return end
-		local mouse=UIS:GetMouseLocation()
-		-- Nao alternar ao clicar nos campos ou na barra.
-		local function dentro(obj)
-			local p,s=obj.AbsolutePosition,obj.AbsoluteSize
-			return mouse.X>=p.X and mouse.X<=p.X+s.X and mouse.Y>=p.Y and mouse.Y<=p.Y+s.Y
-		end
-		if dentro(track) or dentro(keyBox) or dentro(speedBox) then return end
-		alternar()
-	end)
-	conectar(UIS.InputBegan,function(input,processed)
-		if processed or UIS:GetFocusedTextBox() then return end
-		if teclaAtual and input.UserInputType==Enum.UserInputType.Keyboard and input.KeyCode==teclaAtual then alternar() end
-	end)
+	conectar(girarButton.Executar.Event,alternar)
 	if flyState then
 		conectar(flyState:GetPropertyChangedSignal('Value'),function()
 			if flyState.Value and girando then desligar() end
@@ -25590,23 +24899,17 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	end)
 	conectar(script.Destroying,function()
 		if girando then desligar() end
-		if teclaAtual then
-			local reg=registro()
-			if reg[exibicao(teclaAtual)]==OWNER then reg[exibicao(teclaAtual)]=nil end
-			if reg[teclaAtual.Name]==OWNER then reg[teclaAtual.Name]=nil end
-		end
 		for _,c in ipairs(conexoes) do c:Disconnect() end
 	end)
-	
+
 	atualizarBarra()
-	atualizarTecla()
 	atualizarVisual()
 	print('[HPX GIRAR] Pronto. Tentativa de registrar Spin no HumanoidDescription ativa.')
-	
+
 end
-local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.feedbackFrame.LocalScript
+local function IMMNFY_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.feedbackFrame.EnviarFeedback
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "EnviarFeedback"
     script.Parent = Converted["_feedbackFrame"]
     local req = require
     local require = function(obj)
@@ -25619,7 +24922,7 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 
 	-- LocalScript dentro de mainFrame > feedbackFrame.
 	-- Usa a conexão do chat local para enviar o feedback ao site HPX.
-	
+
 	local frame = script.Parent
 	local mainFrame = frame:FindFirstAncestor("mainFrame") or frame.Parent
 	local players = game:GetService("Players")
@@ -25630,22 +24933,22 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		warn("[HPX Feedback] O feedbackFrame precisa do TextBox escrita e de um botao EnviarFeed.")
 		return
 	end
-	
+
 	input.ClearTextOnFocus = false
 	input.MultiLine = true
 	input.PlaceholderText = "Escreva uma mensagem para a equipe do HPX"
-	
+
 	local label = button:IsA("TextButton") and button or button:FindFirstChildWhichIsA("TextLabel", true)
 	local originalText = label and label.Text or "Enviar"
 	local sending = false
 	local statusVersion = 0
-	
+
 	local function setButtonText(text: string)
 		if label and label.Parent then
 			label.Text = text
 		end
 	end
-	
+
 	local function showStatus(text: string)
 		statusVersion += 1
 		local version = statusVersion
@@ -25656,12 +24959,12 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			end
 		end)
 	end
-	
+
 	local function findSubmit()
 		local roots = { frame, mainFrame }
 		local playerGui = player and player:FindFirstChildOfClass("PlayerGui")
 		if playerGui then table.insert(roots, playerGui) end
-	
+
 		for _, root in ipairs(roots) do
 			if root then
 				local candidate = root:FindFirstChild("HPXEnviarFeedback", true)
@@ -25672,10 +24975,10 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		return nil
 	end
-	
+
 	button.Activated:Connect(function()
 		if sending then return end
-	
+
 		local draft = input.Text
 		local message = draft:match("^%s*(.-)%s*$") or ""
 		local length = utf8.len(message)
@@ -25687,7 +24990,7 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			showStatus("Limite de 1000 caracteres")
 			return
 		end
-	
+
 		local submit = findSubmit()
 		local deadline = os.clock() + 10
 		while not submit and os.clock() < deadline do
@@ -25698,7 +25001,7 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			showStatus("Chat indisponivel")
 			return
 		end
-	
+
 		sending = true
 		statusVersion += 1
 		setButtonText("Enviando...")
@@ -25709,7 +25012,7 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		sending = false
 		button.Active = true
 		if not button.Parent then return end
-	
+
 		if called and ok == true then
 			if input.Text == draft then input.Text = "" end
 			showStatus("Enviado!")
@@ -25717,11 +25020,11 @@ local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			showStatus(called and type(status) == "string" and status or "Falha no envio")
 		end
 	end)
-	
+
 end
-local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.Temas.framestema.LocalScript
+local function LUUDHTA_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Temas.framestema.AplicarTemas
     local script = Instance.new("LocalScript")
-    script.Name = "LocalScript"
+    script.Name = "AplicarTemas"
     script.Parent = Converted["_framestema"]
     local req = require
     local require = function(obj)
@@ -25776,12 +25079,12 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		host.BackgroundTransparency = 1
 		host.Parent = temas
 	end
-	
+
 	local previous = mainFrame:FindFirstChild("HPXThemeController")
 	if previous and previous:IsA("BindableFunction") then
 		pcall(function() previous:Invoke("Shutdown") end)
 	end
-	
+
 	local hpxLabel = mainFrame:FindFirstChild("hpx", true)
 		or mainFrame:FindFirstChild("HPX", true)
 		or mainFrame:FindFirstChild("Hpx", true)
@@ -25793,7 +25096,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		TextStrokeColor3 = hpxLabel.TextStrokeColor3,
 		TextStrokeTransparency = hpxLabel.TextStrokeTransparency,
 	}
-	
+
 	local rgb = Color3.fromRGB
 	local white = rgb(255, 255, 255)
 	local originalColor = mainFrame.BackgroundColor3
@@ -25801,7 +25104,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	for _, child in ipairs(mainFrame:GetChildren()) do
 		if child:IsA("UIGradient") then originalGradients[child] = child.Enabled end
 	end
-	
+
 	local ASSETS = {
 		heart = {id = "10723406885", fallback = "rbxasset://textures/ui/Moments/Reactions/heart-large@3x.png"},
 		tree = {id = "10747362748"},
@@ -25819,12 +25122,12 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		asset.targets = setmetatable({}, {__mode = "k"})
 	end
-	
+
 	local themes = {
-		{id = "galaxia", name = "Galaxy", detail = "Estrelas magicas e nebulosas", icon = "star", a = rgb(16, 20, 61), b = rgb(71, 37, 140), ink = rgb(181, 138, 255), effect = "stars", amount = 0},
-		{id = "namorados", name = "Love", detail = "Coracoes aparecendo", icon = "heart", a = rgb(20, 3, 20), b = rgb(115, 12, 65), ink = rgb(255, 100, 165), effect = "hearts", amount = 0},
-		{id = "natal", name = "Natal", detail = "Neve, luzes e bengalinhas", icon = "tree", a = rgb(5, 34, 29), b = rgb(22, 94, 62), ink = rgb(255, 211, 132), effect = "snow", amount = 24},
-		{id = "gelo", name = "Ice", detail = "Flocos e cristais gelados", icon = "snowflake", a = rgb(10, 28, 54), b = rgb(39, 91, 130), ink = rgb(174, 230, 255), effect = "ice", amount = 20},
+		{id = "galaxia", name = "Galaxy", detail = "Estrelas e nebulosas", icon = "star", a = rgb(16, 20, 61), b = rgb(71, 37, 140), ink = rgb(181, 138, 255), effect = "stars", amount = 0},
+		{id = "namorados", name = "Love", detail = "Corações animados", icon = "heart", a = rgb(20, 3, 20), b = rgb(115, 12, 65), ink = rgb(255, 100, 165), effect = "hearts", amount = 0},
+		{id = "natal", name = "Natal", detail = "Neve e luzes", icon = "tree", a = rgb(5, 34, 29), b = rgb(22, 94, 62), ink = rgb(255, 211, 132), effect = "snow", amount = 24},
+		{id = "gelo", name = "Ice", detail = "Flocos e cristais", icon = "snowflake", a = rgb(10, 28, 54), b = rgb(39, 91, 130), ink = rgb(174, 230, 255), effect = "ice", amount = 20},
 	}
 	local colors = {
 		{id = "azul", name = "Azul", color = rgb(42, 99, 224)},
@@ -25846,7 +25149,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		local id = entry.id .. "-pastel"
 		catalog[id] = {id = id, name = entry.name .. " pastel", a = pastel, b = pastel}
 	end
-	
+
 	local THEME_FILE = "HPX_theme.txt"
 	local function loadSavedTheme()
 		if type(readfile) ~= "function" then return nil end
@@ -25858,7 +25161,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		if not ok or type(value) ~= "string" then return nil end
 		return string.match(value, "^%s*(.-)%s*$")
 	end
-	
+
 	local function saveTheme(id)
 		mainFrame:SetAttribute("HPXThemeId", id)
 		if type(writefile) == "function" then
@@ -25866,7 +25169,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			if not ok then warn("[HPX] Nao foi possivel salvar o tema: " .. tostring(err)) end
 		end
 	end
-	
+
 	local alive = true
 	local connections, owned, buttons, grids = {}, {}, {}, {}
 	local particles, bulbs, obstacles, bursts = {}, {}, {}, {}
@@ -25882,13 +25185,13 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local liveA, liveB = originalColor, originalColor
 	local random = Random.new()
 	local z = math.max(host.ZIndex + 1, 12)
-	
+
 	local function connect(signal, callback)
 		local connection = signal:Connect(callback)
 		table.insert(connections, connection)
 		return connection
 	end
-	
+
 	local function make(className, properties, parent)
 		local object = Instance.new(className)
 		if object:IsA("GuiObject") then
@@ -25901,16 +25204,16 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		object.Parent = parent
 		return object
 	end
-	
+
 	local function sendLayerBehindPanel(layer)
 		if not layer then return end
 		if layer:IsA("GuiObject") then layer.ZIndex = 0 end
 	end
-	
+
 	local function round(parent, radius)
 		return make("UICorner", {CornerRadius = UDim.new(0, radius)}, parent)
 	end
-	
+
 	local function assetImage(key, parent, properties)
 		local asset = ASSETS[key]
 		local image = make("ImageLabel", {
@@ -25921,7 +25224,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		asset.targets[image] = true
 		return image
 	end
-	
+
 	local function useAsset(asset, uri)
 		if not alive then return end
 		asset.uri = uri
@@ -25929,7 +25232,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			if image.Parent then image.Image = uri end
 		end
 	end
-	
+
 	local function loadAsset(asset)
 		local function preload(uri)
 			local loaded = false
@@ -25947,21 +25250,28 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			useAsset(asset, asset.fallback or ASSETS.sparkle.uri)
 		end
 	end
-	
-	local function label(parent, text, position, size, textSize, color)
-		return make("TextLabel", {
-			BackgroundTransparency = 1, Text = text, Position = position, Size = size,
-			Font = Enum.Font.GothamMedium, TextSize = textSize, TextColor3 = color or rgb(236, 240, 255),
-			TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center,
-		}, parent)
+
+	local function scaleText(object, limit)
+		object.TextScaled = true
+		object.TextWrapped = true
+		make("UITextSizeConstraint", {MinTextSize = 1, MaxTextSize = limit}, object)
+		return object
 	end
-	
+
+	local function label(parent, text, position, size, textSize, color)
+		return scaleText(make("TextLabel", {
+			BackgroundTransparency = 1, Text = text, Position = position, Size = size,
+			Font = Enum.Font.GothamMedium, TextColor3 = color or rgb(236, 240, 255),
+			TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center,
+		}, parent), textSize)
+	end
+
 	local function own(object)
 		object:SetAttribute("HPXThemeOwned", true)
 		table.insert(owned, object)
 		return object
 	end
-	
+
 	local gradient = own(make("UIGradient", {Name = "HPXThemeGradient", Enabled = false}, mainFrame))
 	local controller = own(make("BindableFunction", {Name = "HPXThemeController"}, mainFrame))
 	local logoGradient, logoStroke
@@ -25979,74 +25289,68 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	}, host))
 	round(root, 10)
 	local originalRootTransparency = root.BackgroundTransparency
-	
-	local title = label(root, "Seu painel, seu estilo", UDim2.fromOffset(14, 10), UDim2.new(1, -108, 0, 26), 18)
+
+	local title = label(root, "Seu painel, seu estilo", UDim2.fromScale(.035, .024), UDim2.fromScale(.65, .074), 19)
 	title.Font = Enum.Font.GothamBold
-	title.TextScaled = true
-	make("UITextSizeConstraint", {MinTextSize = 11, MaxTextSize = 18}, title)
-	local activeLabel = label(root, "Original", UDim2.fromOffset(14, 38), UDim2.new(1, -28, 0, 20), 12, rgb(162, 175, 204))
-	
+	local activeLabel = label(root, "Original", UDim2.fromScale(.035, .108), UDim2.fromScale(.93, .058), 14, rgb(162, 175, 204))
+
 	local reset = make("TextButton", {
 		Name = "Original", Text = "Restaurar", Font = Enum.Font.GothamBold, TextSize = 11,
 		TextColor3 = rgb(213, 223, 246), BackgroundColor3 = rgb(37, 46, 66),
-		Position = UDim2.new(1, -92, 0, 12), Size = UDim2.fromOffset(78, 28), AutoButtonColor = true,
+		Position = UDim2.fromScale(.735, .027), Size = UDim2.fromScale(.23, .093), AutoButtonColor = true,
 	}, root)
+	scaleText(reset, 13)
+	make("UIPadding", {PaddingLeft=UDim.new(.07,0), PaddingRight=UDim.new(.07,0)}, reset)
 	round(reset, 8)
-	
+
 	local motionButton = make("TextButton", {
 		Name = "Animacoes", Text = "", AutoButtonColor = false,
-		Position = UDim2.fromOffset(14, 65), Size = UDim2.new(1, -28, 0, 36),
+		Position = UDim2.fromScale(.035, .19), Size = UDim2.fromScale(.93, .103),
 		BackgroundColor3 = rgb(24, 32, 48),
 	}, root)
 	round(motionButton, 9)
-	label(motionButton, "Efeitos animados", UDim2.fromOffset(10, 0), UDim2.new(1, -80, 1, 0), 12)
-	local toggleLabel = label(motionButton, "", UDim2.new(1, -72, 0, 0), UDim2.fromOffset(62, 36), 11)
+	label(motionButton, "Efeitos animados", UDim2.fromScale(.03, .19), UDim2.fromScale(.62, .62), 14)
+	local toggleLabel = label(motionButton, "", UDim2.fromScale(.67, .22), UDim2.fromScale(.30, .56), 13)
 	toggleLabel.TextXAlignment = Enum.TextXAlignment.Right
-	
+
 	local list = make("ScrollingFrame", {
-		Name = "Opcoes", Position = UDim2.fromOffset(10, 112), Size = UDim2.new(1, -20, 1, -120),
+		Name = "Opcoes", Position = UDim2.fromScale(.025, .32), Size = UDim2.fromScale(.95, .655),
 		BackgroundTransparency = 1, CanvasSize = UDim2.new(), AutomaticCanvasSize = Enum.AutomaticSize.None,
 		ScrollBarThickness = 3, ScrollBarImageColor3 = rgb(100, 118, 160),
 		ScrollingDirection = Enum.ScrollingDirection.Y, Active = true,
 		ClipsDescendants = true, VerticalScrollBarInset = Enum.ScrollBarInset.Always,
 	}, root)
-	local layout = make("UIListLayout", {SortOrder = Enum.SortOrder.LayoutOrder, Padding = UDim.new(0, 10)}, list)
-	make("UIPadding", {PaddingLeft = UDim.new(0, 4), PaddingRight = UDim.new(0, 8), PaddingBottom = UDim.new(0, 12)}, list)
-	
-	local function heading(text, order)
-		local item = label(list, text, UDim2.new(), UDim2.new(1, 0, 0, 24), 13, rgb(186, 198, 226))
-		item.Font = Enum.Font.GothamBold
-		item.LayoutOrder = order
-	end
-	
-	local function grid(name, order, cardHeight, isTheme)
+	local layout = make("UIListLayout", {SortOrder = Enum.SortOrder.LayoutOrder}, list)
+	make("UIPadding", {PaddingLeft = UDim.new(.012, 0), PaddingRight = UDim.new(.022, 0)}, list)
+
+	local function grid(name, heading, order, isTheme)
+		local header = label(list, heading, UDim2.new(), UDim2.new(), 12, rgb(186, 198, 226))
+		header.Font = Enum.Font.GothamBold
+		header.LayoutOrder = order
 		local frame = make("Frame", {
-			Name = name, BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, cardHeight), LayoutOrder = order,
+			Name = name, BackgroundTransparency = 1, LayoutOrder = order + 1,
 		}, list)
-		local arrangement = make("UIGridLayout", {
-			CellPadding = UDim2.fromOffset(8, 8), SortOrder = Enum.SortOrder.LayoutOrder,
-		}, frame)
-		table.insert(grids, {frame = frame, layout = arrangement, height = cardHeight, themes = isTheme})
+		local arrangement = make("UIGridLayout", {SortOrder = Enum.SortOrder.LayoutOrder}, frame)
+		table.insert(grids, {frame = frame, header = header, layout = arrangement, themes = isTheme})
 		return frame
 	end
-	
-	heading("TEMAS ESPECIAIS", 1)
-	local specials = grid("Especiais", 2, 102, true)
-	heading("SOMENTE CORES", 3)
-	local solidGrid = grid("Cores", 4, 65, false)
-	heading("CORES PASTÃ‰IS", 5)
-	local pastelGrid = grid("Pasteis", 6, 65, false)
-	
+
+	local specials = grid("Especiais", "TEMAS ESPECIAIS", 1, true)
+	local solidGrid = grid("Cores", "SOMENTE CORES", 3, false)
+	local pastelGrid = grid("Pasteis", "CORES PASTÉIS", 5, false)
+
 	local applyTheme, updateRenderer
-	
+
 	local function register(button, entry)
 		local border = make("UIStroke", {Color = rgb(86, 107, 148), Thickness = 1, Transparency = 0.55}, button)
 		local badge = make("Frame", {
-			Name = "Selecionado", Position = UDim2.new(1, -25, 0, 5), Size = UDim2.fromOffset(20, 20),
+			Name = "Selecionado", AnchorPoint = Vector2.new(1, 0), Position = UDim2.fromScale(.965, .06),
+			Size = UDim2.fromScale(1, entry.effect and .22 or .33),
 			BackgroundColor3 = rgb(22, 31, 49), BackgroundTransparency = 0.05, Visible = false, ZIndex = z + 3,
 		}, button)
+		make("UIAspectRatioConstraint", {AspectRatio = 1, DominantAxis = Enum.DominantAxis.Height}, badge)
 		round(badge, 10)
-		assetImage("check", badge, {Position = UDim2.fromOffset(3, 3), Size = UDim2.fromOffset(14, 14), ZIndex = z + 4})
+		assetImage("check", badge, {Position = UDim2.fromScale(.15, .15), Size = UDim2.fromScale(.70, .70), ZIndex = z + 4})
 		buttons[entry.id] = {button = button, border = border, badge = badge}
 		connect(button.Activated, function() applyTheme(entry.id) end)
 		connect(button.MouseEnter, function()
@@ -26056,36 +25360,26 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			if current ~= entry.id then border.Transparency = 0.55 end
 		end)
 	end
-	
+
 	for index, entry in ipairs(themes) do
 		local card = make("TextButton", {
 			Name = entry.id, Text = "", BackgroundColor3 = white, AutoButtonColor = false,
 			LayoutOrder = index, ClipsDescendants = true,
 		}, specials)
-		round(card, 10)
+		make("UICorner", {CornerRadius = UDim.new(.15, 0)}, card)
 		make("UIGradient", {Color = entry.id == "namorados" and ColorSequence.new({ColorSequenceKeypoint.new(0,entry.a),ColorSequenceKeypoint.new(.55,rgb(145,15,85)),ColorSequenceKeypoint.new(1,entry.b)}) or ColorSequence.new(entry.a, entry.b), Rotation = 25}, card)
-		if entry.id == "raios" then
-			assetImage("star", card, {
-				Name = "ThemeIcon", Position = UDim2.new(1, -62, 0, 9), Size = UDim2.fromOffset(42, 42),
-				ImageColor3 = entry.ink, ImageTransparency = 0.08, ZIndex = z + 1,
-			})
-		else
-			assetImage(entry.icon, card, {
-				Name = "ThemeIcon", Position = UDim2.new(1, -62, 0, 9), Size = UDim2.fromOffset(42, 42),
-				ImageColor3 = entry.ink, ImageTransparency = 0.08, ZIndex = z + 1,
-			})
-		end
-		label(card, "0" .. index, UDim2.fromOffset(11, 8), UDim2.fromOffset(35, 18), 10, entry.ink)
-		local name = label(card, entry.name, UDim2.fromOffset(11, 51), UDim2.new(1, -22, 0, 22), 15)
+		assetImage(entry.icon, card, {
+			Name = "ThemeIcon", Position = UDim2.fromScale(.055, .23), Size = UDim2.fromScale(.19, .54),
+			ImageColor3 = entry.ink, ImageTransparency = .04, ZIndex = z + 1,
+		})
+		local name = label(card, entry.name, UDim2.fromScale(.295, .12), UDim2.fromScale(.55, .33), 16)
+		name.Name = "Nome"
 		name.Font = Enum.Font.GothamBold
-		name.TextScaled = true
-		make("UITextSizeConstraint", {MinTextSize = 9, MaxTextSize = 15}, name)
-		local detail = label(card, entry.detail, UDim2.fromOffset(11, 77), UDim2.new(1, -22, 0, 17), 10, rgb(224, 227, 241))
-		detail.TextScaled = true
-		make("UITextSizeConstraint", {MinTextSize = 8, MaxTextSize = 10}, detail)
+		local detail = label(card, entry.detail, UDim2.fromScale(.295, .485), UDim2.fromScale(.67, .42), 11, rgb(235, 238, 251))
+		detail.Name = "Descricao"
 		register(card, entry)
 	end
-	
+
 	for variant, parent in ipairs({solidGrid, pastelGrid}) do
 		for index, entry in ipairs(colors) do
 			local id = entry.id .. (variant == 2 and "-pastel" or "")
@@ -26093,16 +25387,14 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			local swatch = make("TextButton", {
 				Name = id, Text = "", BackgroundColor3 = selected.a, AutoButtonColor = false, LayoutOrder = index,
 			}, parent)
-			round(swatch, 9)
-			local caption = label(swatch, entry.name, UDim2.new(0, 3, 1, -23), UDim2.new(1, -6, 0, 20), 10,
+			make("UICorner", {CornerRadius = UDim.new(.18, 0)}, swatch)
+			local caption = label(swatch, entry.name, UDim2.fromScale(.05, .52), UDim2.fromScale(.9, .39), 12,
 				variant == 2 and rgb(37, 45, 64) or white)
-			caption.TextScaled = true
 			caption.TextXAlignment = Enum.TextXAlignment.Center
-			make("UITextSizeConstraint", {MinTextSize = 8, MaxTextSize = 10}, caption)
 			register(swatch, selected)
 		end
 	end
-	
+
 	local function uiScale(target)
 		local scale = 1
 		local node = target or root
@@ -26113,36 +25405,41 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		return math.max(scale, 0.01)
 	end
-	
-	local function updateCanvas()
-		local height = math.ceil(layout.AbsoluteContentSize.Y / uiScale()) + 16
-		if list.CanvasSize.Y.Offset ~= height then list.CanvasSize = UDim2.fromOffset(0, height) end
-	end
-	
-	local function fitGrid(item)
-		local measured = item.layout.AbsoluteContentSize.Y
-		if measured > 0 then
-			local height = math.ceil(measured / uiScale()) + 2
-			if item.frame.Size.Y.Offset ~= height then item.frame.Size = UDim2.new(1, 0, 0, height) end
-		end
-	end
-	
+
 	local function resize()
+		-- Medidas verticais em frações da janela visível. A lista usa o canvas como base.
+		local width = list.AbsoluteSize.X
+		if width <= 0 then return end
+		local gap, headingHeight = .036, .087
+		local total = 0
 		for _, item in ipairs(grids) do
-			local width = math.max(100, item.frame.AbsoluteSize.X / uiScale())
-			local columns = item.themes and (width >= 310 and 2 or 1) or (width >= 300 and 5 or (width >= 220 and 4 or 3))
+			local columns = item.themes and 2 or (width >= 255 and 5 or 3)
+			local rows = math.ceil((item.themes and #themes or #colors) / columns)
+			local height = item.themes and .315 or .225
+			local gridHeight = rows * height + (rows - 1) * gap
+			item.height = gridHeight
+			total += headingHeight + gridHeight + gap * 2
 			item.layout.FillDirectionMaxCells = columns
-			item.layout.CellSize = UDim2.new(1 / columns, -(8 * (columns - 1) + 4) / columns, 0, item.height)
-			fitGrid(item)
+			item.layout.CellPadding = UDim2.fromScale(.022, gap / gridHeight)
+			item.layout.CellSize = UDim2.fromScale((.995 - .022 * (columns - 1)) / columns, height / gridHeight)
 		end
-		updateCanvas()
+		-- CanvasSize.Scale é relativo ao pai da lista. As linhas usam a janela visível.
+		list.CanvasSize = UDim2.fromScale(0, total * list.Size.Y.Scale)
+		local compact = width < 280
+		for _, entry in ipairs(themes) do
+			local card = buttons[entry.id].button
+			card.Descricao.Visible = not compact
+			card.Nome.Position = UDim2.fromScale(.295, compact and .29 or .12)
+			card.Nome.Size = UDim2.fromScale(.55, compact and .42 or .33)
+		end
+		layout.Padding = UDim.new(gap / total, 0)
+		for _, item in ipairs(grids) do
+			item.header.Size = UDim2.fromScale(1, headingHeight / total)
+			item.frame.Size = UDim2.fromScale(1, item.height / total)
+		end
 	end
 	connect(list:GetPropertyChangedSignal("AbsoluteSize"), resize)
-	connect(layout:GetPropertyChangedSignal("AbsoluteContentSize"), updateCanvas)
-	for _, item in ipairs(grids) do
-		connect(item.layout:GetPropertyChangedSignal("AbsoluteContentSize"), function() fitGrid(item) end)
-	end
-	
+
 	local function panelVisible()
 		local node = mainFrame
 		while node do
@@ -26152,7 +25449,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		return mainFrame.Parent ~= nil and mainFrame.AbsoluteSize.X > 0 and mainFrame.AbsoluteSize.Y > 0
 	end
-	
+
 	local function gatherObstacles()
 		table.clear(obstacles)
 		local origin = mainFrame.AbsolutePosition
@@ -26178,12 +25475,12 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		visit(mainFrame)
 	end
-	
+
 	local function smoothstep(t)
 		t = math.clamp(t, 0, 1)
 		return t * t * (3 - 2 * t)
 	end
-	
+
 	local function exposure(x, y, size)
 		local opacity = 1
 		for _, rect in ipairs(obstacles) do
@@ -26195,11 +25492,11 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		return opacity
 	end
-	
+
 	local function openPoint(size)
 		return random:NextNumber(0.05, 0.95), random:NextNumber(0.05, 0.95)
 	end
-	
+
 	local romance = {}
 	local function clearEffects()
 		table.clear(romance)
@@ -26243,7 +25540,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			galaxyBorderGlow = nil
 		end
 	end
-	
+
 	local function addDecoration(key, x, y, size, color, opacity, phase, sway)
 		local object = assetImage(key, effects, {
 			Name = "Ambient", ImageColor3 = color, ImageTransparency = 1,
@@ -26258,7 +25555,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		table.insert(decorations, item)
 		return item
 	end
-	
+
 	local function addLine(a, b, color, opacity, thickness, wire)
 		local object = make("Frame", {
 			Name = wire and "LightWire" or "Constellation", BackgroundColor3 = color,
@@ -26270,7 +25567,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			a = a, b = b, opacity = opacity, thickness = thickness or 1,
 		})
 	end
-	
+
 	local function cartoonStar(shape, parent, color, properties)
 		if shape == "dot" then
 			properties.ImageColor3 = color
@@ -26312,7 +25609,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		table.insert(parts, center)
 		return object, parts
 	end
-	
+
 	local function cartoonSnowflake(parent, color, properties, compact)
 		local object = make("Frame", {Name = "Snowflake", BackgroundTransparency = 1}, parent)
 		for property, value in pairs(properties) do object[property] = value end
@@ -26338,7 +25635,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		return object, parts
 	end
-	
+
 	local function cartoonGhost(parent, color, properties)
 		local object = make("Frame", {Name = "CartoonGhost", BackgroundTransparency = 1}, parent)
 		for property, value in pairs(properties) do object[property] = value end
@@ -26366,7 +25663,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		shape("GhostBlush", rgb(255, 157, 197), 0.69, 0.59, 0.10, 0.055, 999, faceParts)
 		return object, bodyParts, faceParts
 	end
-	
+
 	local function addGalaxyDetails()
 		local midnight = rgb(16, 20, 61)
 		local galacticBlue = rgb(37, 38, 107)
@@ -26376,13 +25673,13 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		local celestialBlue = rgb(101, 191, 255)
 		local cottonPink = rgb(238, 153, 255)
 		local starColors = {white, rgb(221, 235, 255), rgb(190, 171, 255), celestialBlue, luminousLilac}
-	
+
 		galaxyScene = make("Frame", {
 			Name = "HPXGalaxyScene", BackgroundTransparency = 1, ClipsDescendants = true,
 			Position = UDim2.fromScale(0, 0), Size = UDim2.fromScale(1, 1), ZIndex = 0,
 		}, effects)
 		galaxyScene:SetAttribute("HPXThemeOwned", true)
-	
+
 		local base = make("Frame", {
 			Name = "GalaxyBase", BackgroundColor3 = midnight, BackgroundTransparency = 0,
 			Position = UDim2.fromScale(0, 0), Size = UDim2.fromScale(1, 1), ZIndex = 0,
@@ -26404,7 +25701,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				NumberSequenceKeypoint.new(1, 0.06),
 			}),
 		}, base)
-	
+
 		local function addNebula(x, y, width, height, color, accent, rotation, phase)
 			local outer = make("Frame", {
 				Name = "GalaxyNebula", BackgroundColor3 = color, BackgroundTransparency = 0.86,
@@ -26440,12 +25737,12 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				width = width, height = height, rotation = rotation, phase = phase,
 			})
 		end
-	
+
 		-- Fitas suaves de nebulosa: são camadas achatadas para manter a leitura cartoon.
 		addNebula(0.19, 0.24, 0.46, 0.18, magicViolet, luminousLilac, -18, 0.4)
 		addNebula(0.78, 0.43, 0.42, 0.16, cosmicPurple, celestialBlue, 16, 1.8)
 		addNebula(0.38, 0.78, 0.54, 0.18, galacticBlue, cottonPink, -12, 3.1)
-	
+
 		local function addStar(index)
 			local depth = random:NextNumber(0, 1)
 			local shapeRoll = random:NextNumber()
@@ -26472,7 +25769,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			})
 		end
 		for index = 1, 30 do addStar(index) end
-	
+
 		local function addMeteor(index, color)
 			local group = make("Frame", {
 				Name = "GalaxyMeteor", BackgroundTransparency = 1, Size = UDim2.fromOffset(2, 2),
@@ -26533,7 +25830,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		addMeteor(2, luminousLilac)
 		addMeteor(3, cottonPink)
 	end
-	
+
 	local function animateGalaxy()
 		if not galaxyScene then return end
 		if galaxyBaseGradient then
@@ -26606,7 +25903,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			end
 		end
 	end
-	
+
 	local function addNightDetails()
 		-- Cena fica presa ao painel completo e atrás dos controles.
 		nightScene = make("Frame", {
@@ -26614,7 +25911,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			Position = UDim2.fromScale(0, 0), Size = UDim2.fromScale(1, 1), ZIndex = 0,
 		}, mainFrame)
 		nightScene:SetAttribute("HPXThemeOwned", true)
-	
+
 		local haze = make("Frame", {
 			Name = "NightHaze", BackgroundColor3 = rgb(20, 32, 91), BackgroundTransparency = 0.64,
 			Size = UDim2.fromScale(1, 1), ZIndex = 0,
@@ -26631,7 +25928,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				NumberSequenceKeypoint.new(1, 0.34),
 			}), Rotation = 90,
 		}, haze)
-	
+
 		-- Lua pequena com halo em camadas, visível no quadro inteiro.
 		local moonHalo = make("Frame", {
 			Name = "NightMoonHalo", BackgroundColor3 = rgb(114, 186, 255), BackgroundTransparency = 0.91,
@@ -26658,7 +25955,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			Size = UDim2.fromOffset(8, 8), ZIndex = 3,
 		}, nightMoon)
 		round(moonShine, 999)
-	
+
 		-- Nuvens baixas e largas, sem contorno de balão.
 		local cloudSpecs = {
 			{0.10, 0.91, 0.36, 0.10, rgb(20, 42, 102), rgb(90, 160, 223), 0.2},
@@ -26687,7 +25984,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			round(lobe, 999)
 			table.insert(nightClouds, {object = cloud, lobe = lobe, x = spec[1], y = spec[2], phase = spec[7]})
 		end
-	
+
 		local starColors = {
 			white, rgb(198, 229, 255), rgb(160, 207, 255),
 			rgb(204, 184, 255), rgb(255, 226, 174),
@@ -26721,7 +26018,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			})
 		end
 		for index = 1, 52 do addNightStar(index) end
-	
+
 		local function makeMeteor(index, tint)
 			local function bar(name, color, thickness, zIndex)
 				local object = make("Frame", {
@@ -26764,7 +26061,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		table.insert(nightMeteors, makeMeteor(2, rgb(204, 176, 255)))
 		table.insert(nightMeteors, makeMeteor(3, rgb(255, 220, 186)))
 	end
-	
+
 	local function animateNight()
 		if not nightScene then return end
 		local size = mainFrame.AbsoluteSize
@@ -26857,7 +26154,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			end
 		end
 	end
-	
+
 	local function romanceGradient(blend, fromA, fromB)
 		-- Cores fixas e transições suaves; durante a troca de tema, mistura cada
 		-- faixa a partir do fundo atual para evitar um salto no fim do tween.
@@ -26878,7 +26175,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		end
 		return ColorSequence.new(keypoints)
 	end
-	
+
 	local function romanceHeart(parent, size, color)
 		local group = make("Frame", {
 			BackgroundTransparency = 1, AnchorPoint = Vector2.new(0.5, 0.5),
@@ -26894,7 +26191,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		}, heart)
 		return {group = group, heart = heart, size = size}
 	end
-	
+
 	local function addRomanceDetails()
 		local palette = {rgb(255, 42, 113), rgb(255, 90, 190), rgb(255, 130, 165), rgb(255, 196, 220)}
 		for i = 1, 16 do
@@ -26907,7 +26204,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			table.insert(romance, heart)
 		end
 	end
-	
+
 	local function animateRomance()
 		for _, heart in ipairs(romance) do
 			local timeline = clock / heart.duration + heart.phase
@@ -26918,7 +26215,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				heart.x = random:NextNumber(0.08, 0.92)
 				heart.y = random:NextNumber(0.12, 0.88)
 			end
-	
+
 			local appear = smoothstep(math.min(progress / 0.22, 1))
 			local disappear = smoothstep(math.min((1 - progress) / 0.28, 1))
 			local alpha = appear * disappear
@@ -26926,14 +26223,14 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			local y = heart.y + math.cos(clock * 1.35 + heart.phase * 7) * 0.012
 			local growth = 0.18 + 0.82 * smoothstep(math.min(progress / 0.34, 1))
 			local size = heart.size * growth * (1 + 0.055 * math.sin(clock * 2.1 + heart.phase * 7))
-	
+
 			heart.group.Position = UDim2.fromScale(x, y)
 			heart.group.Size = UDim2.fromOffset(size * 1.22, size)
 			heart.group.Rotation = math.sin(clock * 0.72 + heart.phase * 5) * 7
 			heart.heart.ImageTransparency = 1 - alpha
 		end
 	end
-	
+
 	local function addIceDetails()
 		local crystals = {
 			{0.04, 0.12, 88}, {0.94, 0.15, 66}, {0.08, 0.85, 72},
@@ -26945,7 +26242,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			item.spin = index % 2 == 0 and 2 or -2
 		end
 	end
-	
+
 	local function addChristmasLights()
 		local shades = {
 			rgb(255, 91, 92), rgb(113, 226, 157), rgb(255, 207, 112),
@@ -26990,7 +26287,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			addDecoration("sparkle", point[1], point[2], 9 + index % 2 * 2, rgb(255, 221, 164), 0.22, index, 0.003)
 		end
 	end
-	
+
 	local function roundedBorderPoint(distance, width, height, radius)
 		local straightWidth = math.max(width - radius * 2, 0)
 		local straightHeight = math.max(height - radius * 2, 0)
@@ -27033,15 +26330,15 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		return radius + math.cos(angle) * (radius - 2),
 			radius + math.sin(angle) * (radius - 2), math.deg(angle) + 90
 	end
-	
+
 	local function layoutCandyCane()
 		-- Continuous rounded stroke; no detached stripe segments.
 	end
-	
+
 	local function addCandyCane()
 		-- The candy stripe gradient is applied directly to the panel stroke.
 	end
-	
+
 	local electric = {}
 	local function buildElectric()
 		table.clear(electric)
@@ -27338,7 +26635,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		sendLayerBehindPanel(nightScene)
 		sendLayerBehindPanel(galaxyScene)
 	end
-	
+
 	local function restore()
 		gradient.Enabled = false
 		mainFrame.BackgroundColor3 = originalColor
@@ -27354,7 +26651,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			if logoStroke then logoStroke.Enabled = false end
 		end
 	end
-	
+
 	local function setLogoTheme(entry)
 		if not hpxLabel or not originalLogo or not logoGradient or not logoStroke then return end
 		if entry.id == "original" then
@@ -27404,7 +26701,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		logoStroke.Transparency = motion and 0.22 or 0.38
 		logoStroke.Enabled = true
 	end
-	
+
 	local function animate(dt)
 		accumulator += dt
 		if accumulator < 1 / 30 then return end
@@ -27510,7 +26807,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		local scale = uiScale(mainFrame)
 		local responsive = math.clamp(math.min(dimensions.X, dimensions.Y) / 420, 0.65, 1.35)
 		local offset = effects.AbsolutePosition - mainFrame.AbsolutePosition
-	
+
 		for _, item in ipairs(decorations) do
 			local object = item.object
 			if item.kind == "line" or item.kind == "wire" then
@@ -27547,7 +26844,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 				object.Visible = opacity > 0.005
 			end
 		end
-	
+
 		for _, particle in ipairs(particles) do
 			local p = (clock / particle.duration + particle.phase) % 1
 			local x = particle.x + math.sin(clock * 0.6 + particle.phase * 7) * particle.sway + (p - 0.5) * particle.drift
@@ -27651,7 +26948,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			bulb.highlight.ImageTransparency = 1 - energy * 0.68
 		end
 	end
-	
+
 	updateRenderer = function()
 		if not alive then return end
 		local logoAnimated = motion and logoGradient and logoGradient.Enabled
@@ -27663,7 +26960,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			renderer = nil
 		end
 	end
-	
+
 	local function updateSelection()
 		activeLabel.Text = "Selecionado: " .. catalog[current].name
 		toggleLabel.Text = motion and "Ligados" or "Desligados"
@@ -27676,7 +26973,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 			item.border.Transparency = selected and 0 or 0.55
 		end
 	end
-	
+
 	applyTheme = function(id)
 		if not alive or not catalog[id] then return false end
 		local entry = catalog[id]
@@ -27714,7 +27011,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		updateRenderer()
 		return true
 	end
-	
+
 	local function setMotion(enabled)
 		motion = enabled == true
 		if current == "namorados" then
@@ -27730,7 +27027,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		updateSelection()
 		updateRenderer()
 	end
-	
+
 	local function shutdown()
 		if not alive then return end
 		alive = false
@@ -27744,7 +27041,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		for _, object in ipairs(owned) do object:Destroy() end
 		table.clear(connections)
 	end
-	
+
 	controller.OnInvoke = function(action, value)
 		if action == "Shutdown" then shutdown()
 		elseif action == "Apply" then return applyTheme(value)
@@ -27752,7 +27049,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		elseif action == "State" then return {theme = current, motion = motion, particles = #particles} end
 		return nil
 	end
-	
+
 	connect(reset.Activated, function() applyTheme("original") end)
 	connect(motionButton.Activated, function() setMotion(not motion) end)
 	connect(mainFrame.Destroying, shutdown)
@@ -27775,46 +27072,225 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	else
 		updateSelection()
 	end
-	
+
 	for _, asset in pairs(ASSETS) do task.spawn(loadAsset, asset) end
-	
+
 	return controller
-	
-	
-	
+
+
+
+end
+local function XSSVWO_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Dance.DancasHPX
+    local script = Instance.new("LocalScript")
+    script.Name = "DancasHPX"
+    script.Parent = Converted["_Dance"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local player = game:GetService("Players").LocalPlayer
+	local remote = game:GetService("ReplicatedStorage"):WaitForChild("HPX_Dance")
+	local list = script.Parent.ScrollingFrame
+	local dances = {}
+	local button
+	local session, current, moveConnection, stopConnection
+	local cache = {}
+	local roles = {"RequesterAnimationId", "PartnerAnimationId"}
+
+	-- Ao replicar pela primeira vez, a faixa remota pode começar atrasada.
+	-- Corrija a fase localmente, inclusive para quem chegou durante a dança.
+	local collection = game:GetService("CollectionService")
+	local tag = "HPX_DanceDancer"
+	local function sync(hum)
+		while hum.Parent and hum:HasTag(tag) do
+			local startTime = hum:GetAttribute("HPX_DanceStart")
+			local asset = hum:GetAttribute("HPX_DanceAsset")
+			if not startTime or not asset then task.wait(0.1) continue end
+			local animator = hum:FindFirstChildOfClass("Animator")
+			local elapsed = workspace:GetServerTimeNow() - startTime
+			if animator and elapsed >= 0 then
+				for _, track in animator:GetPlayingAnimationTracks() do
+					if track.Animation and track.Animation.AnimationId == asset and track.IsPlaying and track.Length > 0 then
+						local phase = elapsed % track.Length
+						local delta = math.abs(track.TimePosition - phase)
+						if math.min(delta, track.Length - delta) > 0.06 then
+							track.TimePosition = phase
+						end
+					end
+				end
+			end
+			task.wait(0.2)
+		end
+	end
+	collection:GetInstanceAddedSignal(tag):Connect(sync)
+	for _, hum in collection:GetTagged(tag) do task.spawn(sync, hum) end
+
+	local function display(label, color)
+		button.Titulo.Text = label
+		button.BackgroundColor3 = color or dances[button.Name].idleColor
+	end
+
+	local function stop(message)
+		session = nil
+		if moveConnection then moveConnection:Disconnect() moveConnection = nil end
+		if stopConnection then stopConnection:Disconnect() stopConnection = nil end
+		if current then current:Stop(0.12) current = nil end
+		if not button then return end
+		local oldButton = button
+		button = nil
+		oldButton.Titulo.Text = message or oldButton.Name
+		oldButton.BackgroundColor3 = dances[oldButton.Name].idleColor
+		if message then
+			task.delay(2, function()
+				if oldButton ~= button and oldButton.Titulo.Text == message then oldButton.Titulo.Text = oldButton.Name end
+			end)
+		end
+	end
+
+	local function hideOwnPrompt(obj)
+		if obj.Name == "HPX_DancePrompt" and obj:IsA("ProximityPrompt") then
+			obj.Enabled = false
+		end
+	end
+	local function watch(char)
+		char.DescendantAdded:Connect(hideOwnPrompt)
+		for _, obj in char:GetDescendants() do hideOwnPrompt(obj) end
+	end
+	player.CharacterAdded:Connect(watch)
+	if player.Character then watch(player.Character) end
+	player.CharacterRemoving:Connect(function()
+		stop()
+		for _, track in cache do track:Destroy() end
+		table.clear(cache)
+	end)
+
+	local function prepare(id, index)
+		local animations = dances[button.Name].animations
+		local key = animations[index].AnimationId
+		-- Pré-carregar o par evita atraso na primeira reprodução do parceiro.
+		pcall(function() game:GetService("ContentProvider"):PreloadAsync(animations) end)
+		if session ~= id then return end
+		local char = player.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		local animator = hum and hum:FindFirstChildOfClass("Animator")
+		if not animator then return remote:FireServer("Failed", id) end
+		local track = cache[key]
+		if not track then
+			local anim = animations[index]
+			local ok, result = pcall(animator.LoadAnimation, animator, anim)
+			if not ok then
+				warn("[HPX Dance]", result)
+				return remote:FireServer("Failed", id)
+			end
+			track = result
+			cache[key] = track
+			track.Looped = true
+			track.Priority = Enum.AnimationPriority.Action3
+		end
+		local deadline = os.clock() + 10
+		while session == id and track.Length == 0 and os.clock() < deadline do task.wait(0.05) end
+		if session ~= id then return end
+		if track.Length == 0 then
+			cache[key] = nil
+			track:Destroy()
+			return remote:FireServer("Failed", id)
+		end
+		current = track
+		remote:FireServer("Ready", id)
+	end
+
+	local function play(id, at)
+		local hum = player.Character and player.Character:FindFirstChildOfClass("Humanoid")
+		if not hum or not current then return remote:FireServer("Failed", id) end
+		local delayTime = at - workspace:GetServerTimeNow()
+		if delayTime > 0 then task.wait(delayTime) end
+		if session ~= id then return end
+		display("Parar " .. button.Name, Color3.fromRGB(24,130,83))
+		current:Play(0.1)
+		current.TimePosition = math.max(0, workspace:GetServerTimeNow() - at) % current.Length
+		stopConnection = current.Stopped:Once(function() remote:FireServer("Cancel", id) end)
+		moveConnection = hum:GetPropertyChangedSignal("MoveDirection"):Connect(function()
+			if hum.MoveDirection.Magnitude > 0.1 then
+				moveConnection:Disconnect()
+				remote:FireServer("Cancel", id)
+			end
+		end)
+	end
+
+	for _, cmd in list:GetChildren() do
+		if cmd:GetAttribute("DanceType") ~= "PairedProximity" then continue end
+		local animations = {}
+		for i, role in roles do
+			local anim = Instance.new("Animation")
+			anim.AnimationId = cmd:GetAttribute(role)
+			animations[i] = anim
+		end
+		dances[cmd.Name] = {button = cmd, idleColor = cmd.BackgroundColor3, animations = animations}
+		cmd.Executar.Event:Connect(function(down)
+			if down == false then return end
+			if not session then
+				remote:FireServer("Invite", cmd.Name)
+			elseif cmd == button then
+				remote:FireServer("Cancel", session)
+			end
+		end)
+	end
+
+	remote.OnClientEvent:Connect(function(action, id, value, name)
+		if name and dances[name] then button = dances[name].button end
+		if action == "Invite" then
+			session = id
+			display("Aguardando...", Color3.fromRGB(40,95,153))
+		elseif action == "Prepare" then
+			session = id
+			display("Carregando...", Color3.fromRGB(40,95,153))
+			prepare(id, value)
+		elseif action == "Error" and not session then
+			stop(value)
+		elseif session == id then
+			if action == "Play" then play(id, value)
+			elseif action == "Stop" then stop(value) end
+		end
+	end)
 end
 
-coroutine.wrap(OBFCNTC_fake_script)()
-coroutine.wrap(HCWTB_fake_script)()
-coroutine.wrap(XZKGDQQ_fake_script)()
-coroutine.wrap(TEBSXCL_fake_script)()
-coroutine.wrap(RLWG_fake_script)()
-coroutine.wrap(QXYZX_fake_script)()
-coroutine.wrap(UELQ_fake_script)()
-coroutine.wrap(VJLZGW_fake_script)()
-coroutine.wrap(CMVDWUX_fake_script)()
-coroutine.wrap(FDOC_fake_script)()
-coroutine.wrap(YZRZ_fake_script)()
-coroutine.wrap(MSXAUYV_fake_script)()
-coroutine.wrap(JQWKUD_fake_script)()
-coroutine.wrap(ZXPCECZ_fake_script)()
-coroutine.wrap(ZUUH_fake_script)()
-coroutine.wrap(UJJS_fake_script)()
-coroutine.wrap(QZNENLN_fake_script)()
-coroutine.wrap(YDKHU_fake_script)()
-coroutine.wrap(BUFBSOW_fake_script)()
-coroutine.wrap(BBNU_fake_script)()
-coroutine.wrap(RWIFIPA_fake_script)()
-coroutine.wrap(HGEXCQ_fake_script)()
-coroutine.wrap(IGECIM_fake_script)()
-coroutine.wrap(ZCHXECU_fake_script)()
-coroutine.wrap(OTUJM_fake_script)()
-coroutine.wrap(DUDVRTU_fake_script)()
-coroutine.wrap(ZATVL_fake_script)()
-coroutine.wrap(YDHDUJG_fake_script)()
-coroutine.wrap(YAJH_fake_script)()
-coroutine.wrap(AICOMPE_fake_script)()
-coroutine.wrap(HXIIS_fake_script)()
-coroutine.wrap(TGXB_fake_script)()
-coroutine.wrap(MDUP_fake_script)()
-coroutine.wrap(VSAF_fake_script)()-- Please leave these comments in and leave credit, it took me a while to make this
+coroutine.wrap(QNBH_fake_script)()
+coroutine.wrap(DRPBE_fake_script)()
+coroutine.wrap(WIQEUF_fake_script)()
+coroutine.wrap(VOFSNTV_fake_script)()
+coroutine.wrap(VMGJEF_fake_script)()
+coroutine.wrap(YODQBM_fake_script)()
+coroutine.wrap(UJVYA_fake_script)()
+coroutine.wrap(VMKWJ_fake_script)()
+coroutine.wrap(GVTA_fake_script)()
+coroutine.wrap(HTYIU_fake_script)()
+coroutine.wrap(BAWLOL_fake_script)()
+coroutine.wrap(XEEDT_fake_script)()
+coroutine.wrap(VGKX_fake_script)()
+coroutine.wrap(ZIDNXU_fake_script)()
+coroutine.wrap(FQHIB_fake_script)()
+coroutine.wrap(UHABB_fake_script)()
+coroutine.wrap(XFDAV_fake_script)()
+coroutine.wrap(QNQMCGI_fake_script)()
+coroutine.wrap(HYYJTJ_fake_script)()
+coroutine.wrap(KUSMO_fake_script)()
+coroutine.wrap(JHRDG_fake_script)()
+coroutine.wrap(SATMDJU_fake_script)()
+coroutine.wrap(PCZZ_fake_script)()
+coroutine.wrap(CEOJGRJ_fake_script)()
+coroutine.wrap(ISVOM_fake_script)()
+coroutine.wrap(TZHIPP_fake_script)()
+coroutine.wrap(JPYFEI_fake_script)()
+coroutine.wrap(XYDMSUK_fake_script)()
+coroutine.wrap(ALVYRU_fake_script)()
+coroutine.wrap(IFSY_fake_script)()
+coroutine.wrap(TIABW_fake_script)()
+coroutine.wrap(XSYPHZW_fake_script)()
+coroutine.wrap(IMMNFY_fake_script)()
+coroutine.wrap(LUUDHTA_fake_script)()
+coroutine.wrap(XSSVWO_fake_script)()-- Please leave these comments in and leave credit, it took me a while to make this
