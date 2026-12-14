@@ -7819,6 +7819,7 @@ local function ZIDNXU_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jog
 
 	-- Salva a cor original do botão
 	local corOriginal = verButton.BackgroundColor3
+	local tituloOriginal = verButton.Titulo.Text
 
 	if not playerSelecionadoValue then
 		playerSelecionadoValue = Instance.new("StringValue")
@@ -7897,7 +7898,7 @@ local function ZIDNXU_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Jog
 
 		-- Volta exatamente para a cor que estava no Studio
 		verButton.BackgroundColor3 = corOriginal
-		verButton.Titulo.Text = verButton:GetAttribute("Titulo")
+		verButton.Titulo.Text = tituloOriginal
 	end
 
 	local function alternarVer()
@@ -7956,6 +7957,7 @@ local function FQHIB_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Joga
 
 	-- Salva a cor original do botão
 	local corOriginal = button.BackgroundColor3
+	local tituloOriginal = button.Titulo.Text
 
 	local cmdsFolder = button.Parent
 	local stalkerFrame = cmdsFolder.Parent
@@ -8104,7 +8106,7 @@ local function FQHIB_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Joga
 	local function stopSync()
 		syncing = false
 
-		button.Titulo.Text = button:GetAttribute("Titulo")
+		button.Titulo.Text = tituloOriginal
 
 		-- Volta para a cor original
 		button.BackgroundColor3 = corOriginal
@@ -8140,7 +8142,7 @@ local function FQHIB_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Joga
 		syncing = not syncing
 
 		if syncing then
-			button.Titulo.Text = button:GetAttribute("Titulo")
+			button.Titulo.Text = tituloOriginal
 
 			-- Verde quando ativado
 			button.BackgroundColor3 = Color3.fromRGB(0, 170, 0)
@@ -8210,8 +8212,6 @@ local function UHABB_fake_script() -- Fake Script: StarterGui.HPX.mainFrame.Joga
 
 	-- Cor quando ativado/clicado
 	local corAtiva = Color3.fromRGB(0, 170, 0)
-
-	tpButton.Titulo.Text = tpButton:GetAttribute("Titulo")
 
 	local function teleportar()
 		local nomePlayer = playerSelecionadoValue.Value
