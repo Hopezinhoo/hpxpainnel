@@ -2335,7 +2335,6 @@ Converted["_animaButton"].BorderSizePixel = 0
 Converted["_animaButton"].LayoutOrder = 4
 Converted["_animaButton"].Position = UDim2.new(0.500761747, 0, 0.114256524, 0)
 Converted["_animaButton"].Size = UDim2.new(1, 0, 0.0480000004, 0)
-Converted["_animaButton"].Visible = true
 Converted["_animaButton"].ZIndex = 2
 Converted["_animaButton"].Name = "animaButton"
 Converted["_animaButton"].Parent = Converted["_menu"]
@@ -2954,7 +2953,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	local releaseMobileInput
 	
 	-- =========================
-	-- ?? SONS DOS BOTÕES
+	-- 🔊 SONS DOS BOTÕES
 	-- =========================
 	
 	local hoverSound = Instance.new("Sound")
@@ -2977,13 +2976,13 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			if configuredButtons[obj] then return end
 			configuredButtons[obj] = true
 	
-			-- ??? Passou o mouse
+			-- 🖱️ Passou o mouse
 			connect(obj.MouseEnter, function()
 				hoverSound:Stop()
 				hoverSound:Play()
 			end)
 	
-			-- ??? Clicou
+			-- 🖱️ Clicou
 			connect(obj.Activated, function()
 				clickSound:Stop()
 				clickSound:Play()
@@ -3005,7 +3004,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	
 	
 	-- =========================
-	-- ?? MINIMIZAR COM H
+	-- 🔻 MINIMIZAR COM H
 	-- =========================
 	
 	local function alternarPainel()
@@ -3031,7 +3030,7 @@ local function XZKGDQQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	
 	
 	-- =========================
-	-- ??? MOVER PAINEL
+	-- 🖱️ MOVER PAINEL
 	-- =========================
 	
 	local movendo = false
@@ -3309,26 +3308,12 @@ local function RLWG_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local Stats = game:GetService("Stats")
 	
 	local pingLabel = script.Parent
-	local configFrame = pingLabel:FindFirstAncestor("configUS")
-	local function configVisible()
-		local node = configFrame
-		while node do
-			if node:IsA("GuiObject") and not node.Visible then return false end
-			if node:IsA("LayerCollector") and not node.Enabled then return false end
-			node = node.Parent
-		end
-		return true
-	end
 	
 	pingLabel.BackgroundTransparency = 1
 	pingLabel.TextStrokeTransparency = 1
 	pingLabel.Visible = true
 	
-	while pingLabel.Parent do
-		if not configVisible() then
-			task.wait(2)
-			continue
-		end
+	while true do
 		local ping = 0
 	
 		local success, result = pcall(function()
@@ -3368,16 +3353,6 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local RunService = game:GetService("RunService")
 	
 	local fpsLabel = script.Parent
-	local configFrame = fpsLabel:FindFirstAncestor("configUS")
-	local function configVisible()
-		local node = configFrame
-		while node do
-			if node:IsA("GuiObject") and not node.Visible then return false end
-			if node:IsA("LayerCollector") and not node.Enabled then return false end
-			node = node.Parent
-		end
-		return true
-	end
 	
 	fpsLabel.BackgroundTransparency = 1
 	fpsLabel.TextStrokeTransparency = 1
@@ -3387,7 +3362,6 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	local lastTime = tick()
 	
 	RunService.RenderStepped:Connect(function()
-		if not configVisible() then return end
 		frames += 1
 	
 		if tick() - lastTime >= 1 then
@@ -3397,15 +3371,15 @@ local function QXYZX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	
 			fpsLabel.Text = "FPS: " .. fps
 	
-			-- ?? FPS bom
+			-- 🟢 FPS bom
 			if fps >= 50 then
 				fpsLabel.TextColor3 = Color3.fromRGB(0, 255, 0)
 	
-				-- ?? FPS médio
+				-- 🟡 FPS médio
 			elseif fps >= 30 then
 				fpsLabel.TextColor3 = Color3.fromRGB(255, 255, 0)
 	
-				-- ?? FPS ruim
+				-- 🔴 FPS ruim
 			else
 				fpsLabel.TextColor3 = Color3.fromRGB(255, 0, 0)
 			end
@@ -3434,17 +3408,17 @@ local function UELQ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	
 	local plataforma = "Unknown"
 	
-	-- ?? Mobile
+	-- 📱 Mobile
 	if UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled then
-		plataforma = "?? Mobile"
+		plataforma = "📱 Mobile"
 	
-		-- ?? Console
+		-- 🎮 Console
 	elseif UserInputService.GamepadEnabled then
-		plataforma = "?? Console"
+		plataforma = "🎮 Console"
 	
-		-- ?? PC
+		-- 💻 PC
 	else
-		plataforma = "?? PC"
+		plataforma = "💻 PC"
 	end
 	
 	platformLabel.Text = "PLATAFORMA: " .. plataforma
@@ -3650,7 +3624,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 			knownSpawns[#knownSpawns+1]={pos=pos,name=name}
 			newSpawns+=1
 			-- Nova posicao participara da rota na proxima rodada.
-			hpxLog(string.format("[HPX GRIM NOVO SPAWN] X: %.2f | Y: %.2f | Z: %.2f | Total: %d | %s", pos.X,pos.Y,pos.Z,#knownSpawns,tostring(name)))
+			print(string.format("[HPX GRIM NOVO SPAWN] X: %.2f | Y: %.2f | Z: %.2f | Total: %d | %s", pos.X,pos.Y,pos.Z,#knownSpawns,tostring(name)))
 			notify()
 		end
 		local function nearest(root)
@@ -3787,7 +3761,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 				nextScanUntil=now()+SCAN_SECONDS
 				nextHop=now()+SCAN_SECONDS
 				status("explore",string.format("Varrendo area %d/%d",spawnIndex-1,#spawnOrder))
-				if app.Hops%10==1 then hpxLog("[HPX GRIM] Explorando area",app.Hops,"posicao",destination) end
+				if app.Hops%10==1 then print("[HPX GRIM] Explorando area",app.Hops,"posicao",destination) end
 				notify()
 			end
 		end
@@ -3989,7 +3963,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 		if not active then return end
 		core.SetEnabled(not core.Enabled)
 		refresh()
-		hpxLog("[HPX GRIM] "..(core.Enabled and "ATIVADO" or "DESATIVADO"))
+		print("[HPX GRIM] "..(core.Enabled and "ATIVADO" or "DESATIVADO"))
 	end
 	local function link(signal,fn)links[#links+1]=signal:Connect(fn)end
 	if keyField and keyField:IsA("TextBox") then
@@ -4044,7 +4018,7 @@ local function VJLZGW_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFra
 	link(button.Destroying,shutdown)
 	refreshKey()
 	refresh()
-	hpxLog("[HPX GRIM] Pronto: GrimoryButton + atalho configuravel, sem painel extra.")
+	print("[HPX GRIM] Pronto: GrimoryButton + atalho configuravel, sem painel extra.")
 	
 end
 local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.voxUp.RoVibes.LuckButton.LocalScript
@@ -4377,11 +4351,7 @@ local function CMVDWUX_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 	function app.Show()return app.Alive end
 	updateButton()
 	scanTask=task.spawn(function()
-		while app.Alive do
-			if app.Enabled then app.Scan() end
-			local untilTime=os.clock()+(app.Enabled and Config.ScanInterval or 1.5)
-			repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime
-		end
+		while app.Alive do app.Scan();local untilTime=os.clock()+Config.ScanInterval;repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime end
 	end)
 	worker=task.spawn(function()
 		while app.Alive do
@@ -4731,11 +4701,7 @@ local function FDOC_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	function app.Show()return app.Alive end
 	updateButton()
 	scanTask=task.spawn(function()
-		while app.Alive do
-			if app.Enabled then app.Scan() end
-			local untilTime=os.clock()+(app.Enabled and Config.ScanInterval or 1.5)
-			repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime
-		end
+		while app.Alive do app.Scan();local untilTime=os.clock()+Config.ScanInterval;repeat task.wait(.25)until not app.Alive or os.clock()>=untilTime end
 	end)
 	worker=task.spawn(function()
 		while app.Alive do
@@ -4768,544 +4734,416 @@ local function YZRZ_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
         end
         return req(obj)
     end
--- LocalScript para ficar dentro de PumpkinGunButton.
--- O botao ativa/desativa o aimbot e o keybutton permite definir um atalho.
 
-local Players = game:GetService("Players")
-local ReplicatedStorage = game:GetService("ReplicatedStorage")
-local UserInputService = game:GetService("UserInputService")
+	-- LocalScript para ficar dentro de PumpkinGunButton.
+	-- O botao ativa/desativa o aimbot e o keybutton permite definir um atalho.
 
-local player = assert(Players.LocalPlayer, "Execute no cliente Roblox")
-local env = type(getgenv) == "function" and getgenv() or _G
+	local Players = game:GetService("Players")
+	local ReplicatedStorage = game:GetService("ReplicatedStorage")
+	local RunService = game:GetService("RunService")
+	local UserInputService = game:GetService("UserInputService")
 
-local button = script.Parent
-if not button or not button:IsA("GuiButton") then
-    warn("[HPX PumpkinGun] O script precisa ficar dentro de PumpkinGunButton.")
-    return
-end
-if type(env.RoVibesAimPanel) == "table" and type(env.RoVibesAimPanel.Shutdown) == "function" then
-    pcall(env.RoVibesAimPanel.Shutdown)
-    env.RoVibesAimPanel = nil
-end
+	local button = script.Parent
+	local player = assert(Players.LocalPlayer, "Execute no cliente Roblox")
+	local env = type(getgenv) == "function" and getgenv() or _G
 
-_G.HPX_Atalhos = _G.HPX_Atalhos or {}
-local OWNER = "PumpkinGunAimbot"
-local CONFIG = {
-    ProjectileTravel = 0.1,
-    ShotCooldown = 0.25,
-    TargetInterval = 0.08,
-    CrosshairTexture = "rbxassetid://8360620314",
-    CrosshairColor = Color3.fromRGB(255, 45, 45),
-    CrosshairSize = 40,
-    CrosshairPulseSpeed = 4,
-    CrosshairPulseScale = 0.14,
-    CrosshairDepth = 0.12,
-}
+	if type(env.RoVibesAimPanel) == "table" and type(env.RoVibesAimPanel.Shutdown) == "function" then
+		pcall(env.RoVibesAimPanel.Shutdown)
+		env.RoVibesAimPanel = nil
+	end
 
-local state = {
-    alive = true,
-    active = false,
-    featureConns = {},
-    touchPosition = nil,
-    touchAt = 0,
-    tool = nil,
-    action = nil,
-    lastShot = -math.huge,
-    crosshair = nil,
-    crosshairPart = nil,
-    crosshairTarget = nil,
-    outline = nil,
-    targetClock = 0,
-}
+	_G.HPX_Atalhos = _G.HPX_Atalhos or {}
+	local OWNER = "PumpkinGunAimbot"
+	local CONFIG = {
+		AimInterval = 0.1,
+		ProjectileTravel = 0.1,
+		ShotCooldown = 0.25,
+	}
 
-local keyButton = button:FindFirstChild("keybutton", true)
-    or button:FindFirstChild("keybuton", true)
-    or button:FindFirstChild("key", true)
-    or button:FindFirstChild("tecla", true)
+	local state = {
+		alive = true,
+		active = false,
+		featureConns = {},
+		touchPosition = nil,
+		touchAt = 0,
+		aimClock = 0,
+		lastShot = -math.huge,
+	}
 
-local originalColor = button.BackgroundColor3
-local activeColor = Color3.fromRGB(0, 170, 0)
-local activeState = env.RoVibesPumpkinAimbotActive == true
-local chosenKey = nil
-local capturingKey = false
-local changingKeyText = false
-local warningSequence = 0
+	local keyButton = button:FindFirstChild("keybutton", true)
+		or button:FindFirstChild("keybuton", true)
+		or button:FindFirstChild("key", true)
+		or button:FindFirstChild("tecla", true)
 
-local function connectFeature(signal, callback)
-    local connection = signal:Connect(callback)
-    state.featureConns[#state.featureConns + 1] = connection
-    return connection
-end
+	local originalColor = button.BackgroundColor3
+	local activeColor = Color3.fromRGB(0, 170, 0)
 
-local function disconnectFeatures()
-    for _, connection in ipairs(state.featureConns) do
-        pcall(function()
-            connection:Disconnect()
-        end)
-    end
-    table.clear(state.featureConns)
-end
+	local activeState = env.RoVibesPumpkinAimbotActive == true
+	local chosenKey = nil
+	local capturingKey = false
+	local changingKeyText = false
+	local warningSequence = 0
 
-local function getPumpkinRemote()
-    if state.action and state.action.Parent then
-        return state.action
-    end
+	local function connectFeature(signal, callback)
+		local connection = signal:Connect(callback)
+		state.featureConns[#state.featureConns + 1] = connection
+		return connection
+	end
 
-    local features = ReplicatedStorage:FindFirstChild("Features")
-    local gun = features and features:FindFirstChild("PumpkinGun")
-    local remotes = gun and gun:FindFirstChild("Remotes")
-    local action = remotes and remotes:FindFirstChild("Action")
-    state.action = action and action:IsA("RemoteEvent") and action or nil
-    return state.action
-end
+	local function disconnectFeatures()
+		for _, connection in ipairs(state.featureConns) do
+			pcall(function()
+				connection:Disconnect()
+			end)
+		end
+		table.clear(state.featureConns)
+	end
 
-local function heldGun()
-    local character = player.Character
-    if state.tool and state.tool.Parent == character then
-        return state.tool
-    end
+	local function pumpkinRemote()
+		local features = ReplicatedStorage:FindFirstChild("Features")
+		local gun = features and features:FindFirstChild("PumpkinGun")
+		local remotes = gun and gun:FindFirstChild("Remotes")
+		local action = remotes and remotes:FindFirstChild("Action")
+		return action and action:IsA("RemoteEvent") and action or nil
+	end
 
-    local tool = character and character:FindFirstChild("PumpkinGun")
-    state.tool = tool and tool:IsA("Tool") and tool or nil
-    return state.tool
-end
+	local function heldGun()
+		local character = player.Character
+		local tool = character and character:FindFirstChild("PumpkinGun")
+		return tool and tool:IsA("Tool") and tool or nil
+	end
 
-local function targetPart(character)
-    if not character then
-        return nil
-    end
-    return character:FindFirstChild("UpperTorso")
-        or character:FindFirstChild("Torso")
-        or character:FindFirstChild("HumanoidRootPart")
-        or character:FindFirstChild("Head")
-        or character.PrimaryPart
-        or character:FindFirstChildWhichIsA("BasePart", true)
-end
+	local function targetPart(character)
+		return character and (
+			character:FindFirstChild("UpperTorso")
+				or character:FindFirstChild("Torso")
+				or character:FindFirstChild("HumanoidRootPart")
+		)
+	end
 
-local function cursor(camera)
-    if UserInputService.TouchEnabled and state.touchPosition and os.clock() - state.touchAt < 0.3 then
-        return state.touchPosition
-    end
-    if UserInputService.MouseEnabled then
-        return UserInputService:GetMouseLocation()
-    end
-    return camera.ViewportSize * 0.5
-end
+	local function cursor(camera)
+		if UserInputService.TouchEnabled and state.touchPosition and os.clock() - state.touchAt < 0.3 then
+			return state.touchPosition
+		end
+		return UserInputService.MouseEnabled and UserInputService:GetMouseLocation() or camera.ViewportSize * 0.5
+	end
 
-local function removeCrosshair()
-    if state.crosshair then
-        state.crosshair:Destroy()
-    end
-    if state.outline then
-        state.outline:Destroy()
-    end
-    state.crosshair = nil
-    state.crosshairPart = nil
-    state.crosshairTarget = nil
-    state.outline = nil
-end
+	local function chooseTarget()
+		local camera = workspace.CurrentCamera
+		if not camera then
+			return nil
+		end
 
-local function playerFromInstance(instance)
-    while instance and instance ~= workspace do
-        if instance:IsA("Model") then
-            local other = Players:GetPlayerFromCharacter(instance)
-            local character = other and other.Character
-            local humanoid = character and character:FindFirstChildOfClass("Humanoid")
-            if other and other ~= player and humanoid and humanoid.Health > 0 then
-                return other
-            end
-        end
-        instance = instance.Parent
-    end
-    return nil
-end
+		local mouse = cursor(camera)
+		local chosen, distance = nil, math.huge
+		for _, other in ipairs(Players:GetPlayers()) do
+			if other ~= player and other.Character then
+				local humanoid = other.Character:FindFirstChildOfClass("Humanoid")
+				local part = targetPart(other.Character)
+				if part and humanoid and humanoid.Health > 0 then
+					local point, visible = camera:WorldToViewportPoint(part.Position)
+					if visible and point.Z > 0 then
+						local offset = (Vector2.new(point.X, point.Y) - mouse).Magnitude
+						if offset < distance then
+							chosen, distance = other, offset
+						end
+					end
+				end
+			end
+		end
+		return chosen
+	end
 
-local function hoveredPlayer()
-    local ok, target = pcall(function()
-        return player:GetMouse().Target
-    end)
-    local direct = ok and playerFromInstance(target)
-    if direct then
-        return direct
-    end
-    return nil
-end
-local function animateCrosshair()
-    local billboard = state.crosshair
-    local camera = workspace.CurrentCamera
-    if not billboard or not billboard.Parent or not camera then
-        return
-    end
+	local function predict(other)
+		local character = other and other.Character
+		local part = targetPart(character)
+		if not part then
+			return nil
+		end
 
-    local pulse = math.sin(os.clock() * CONFIG.CrosshairPulseSpeed)
-    local scale = 1 + pulse * CONFIG.CrosshairPulseScale
-    local size = CONFIG.CrosshairSize * scale
-    billboard.Size = UDim2.fromOffset(size, size)
-    billboard.ExtentsOffsetWorldSpace = camera.CFrame.LookVector * (pulse * CONFIG.CrosshairDepth)
-end
+		local rootPart = character:FindFirstChild("HumanoidRootPart") or part
+		local velocity = rootPart.AssemblyLinearVelocity
+		return part.Position + Vector3.new(
+			velocity.X,
+			math.clamp(velocity.Y, -20, 20) * 0.5,
+			velocity.Z
+		) * CONFIG.ProjectileTravel
+	end
 
-local function updateCrosshair(deltaTime)
-    local gun = state.active and heldGun() or nil
+	local function clearMark()
+		if state.mark then
+			state.mark:Destroy()
+			state.mark = nil
+		end
+		state.marked = nil
+	end
 
-    if not state.active or not gun then
-        removeCrosshair()
-        return
-    end
+	local function mark(other)
+		if other == state.marked and state.mark and state.mark.Parent and state.mark.Adornee == other.Character then
+			return
+		end
 
-    state.targetClock += deltaTime or (1 / 60)
-    if state.targetClock < CONFIG.TargetInterval then
-        animateCrosshair()
-        return
-    end
-    state.targetClock = 0
+		clearMark()
+		if not other or not other.Character then
+			return
+		end
 
-    local other = hoveredPlayer()
-    local part = targetPart(other and other.Character)
-    if not other or not part then
-        removeCrosshair()
-        return
-    end
+		state.marked = other
+		state.mark = Instance.new("Highlight")
+		state.mark.Name = "HPXPumpkinTarget"
+		state.mark.Adornee = other.Character
+		state.mark.FillColor = Color3.new(1, 1, 1)
+		state.mark.FillTransparency = 0.55
+		state.mark.OutlineColor = Color3.new(1, 1, 1)
+		state.mark.OutlineTransparency = 0
+		state.mark.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+		state.mark.Parent = workspace
+	end
 
-    if state.crosshair and state.crosshair.Parent and state.crosshair.Adornee == part then
-        animateCrosshair()
-        return
-    end
+	local function shoot()
+		if not state.alive or not state.active or not heldGun() then
+			return
+		end
+		if os.clock() - state.lastShot < CONFIG.ShotCooldown then
+			return
+		end
 
-    removeCrosshair()
-    local playerGui = player:FindFirstChildOfClass("PlayerGui")
-    if not playerGui then
-        return
-    end
+		local action = pumpkinRemote()
+		if not action then
+			warn("[HPX PumpkinGun] Remote da PumpkinGun nao encontrado")
+			return
+		end
 
-    local billboard = Instance.new("BillboardGui")
-    billboard.Name = "HPXPumpkinCrosshair"
-    billboard.Adornee = part
-    billboard.AlwaysOnTop = true
-    billboard.LightInfluence = 0
-    billboard.MaxDistance = 1000
-    billboard.Size = UDim2.fromOffset(CONFIG.CrosshairSize, CONFIG.CrosshairSize)
-    billboard.Parent = playerGui
+		local target = chooseTarget()
+		local point = target and predict(target)
+		if not point then
+			return
+		end
 
-    local image = Instance.new("ImageLabel")
-    image.Name = "Crosshair"
-    image.BackgroundTransparency = 1
-    image.Size = UDim2.fromScale(1, 1)
-    image.Image = CONFIG.CrosshairTexture
-    image.ImageColor3 = CONFIG.CrosshairColor
-    image.ScaleType = Enum.ScaleType.Fit
-    image.Parent = billboard
+		local ok, err = pcall(function()
+			action:FireServer("Fire", point, 1)
+		end)
+		if ok then
+			state.lastShot = os.clock()
+		else
+			warn("[HPX PumpkinGun] Falha no disparo: " .. tostring(err))
+		end
+	end
 
-    local outline = Instance.new("Highlight")
-    outline.Name = "HPXPumpkinTargetOutline"
-    outline.Adornee = other.Character
-    outline.FillTransparency = 1
-    outline.OutlineColor = CONFIG.CrosshairColor
-    outline.OutlineTransparency = 0
-    outline.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
-    outline.Parent = playerGui
+	local function bindTool(tool)
+		if not tool or not tool:IsA("Tool") or tool.Name ~= "PumpkinGun" then
+			return
+		end
+		connectFeature(tool.Activated, shoot)
+		connectFeature(tool.Unequipped, clearMark)
+	end
 
-    state.crosshair = billboard
-    state.crosshairPart = part
-    state.crosshairTarget = other
-    state.outline = outline
-    animateCrosshair()
-end
+	local function watchCharacter(character)
+		if not character then
+			return
+		end
+		connectFeature(character.ChildAdded, bindTool)
+		bindTool(character:FindFirstChild("PumpkinGun"))
+	end
 
-local function chooseTarget()
-    local camera = workspace.CurrentCamera
-    if not camera then
-        return nil
-    end
+	local function setButton(active)
+		button.BackgroundColor3 = active and activeColor or originalColor
+		button:SetAttribute("HPXPumpkinAimbotActive", active)
+	end
 
-    local hovered = state.crosshairTarget or hoveredPlayer()
-    if hovered then
-        return hovered
-    end
+	local function keyName(keyCode)
+		if not keyCode then
+			return nil
+		end
+		local numberNames = {
+			Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
+			Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9",
+		}
+		return numberNames[keyCode.Name] or keyCode.Name
+	end
 
-    local mouse = cursor(camera)
-    local chosen, distanceSquared = nil, math.huge
-    for _, other in ipairs(Players:GetPlayers()) do
-        if other ~= player then
-            local character = other.Character
-            local humanoid = character and character:FindFirstChildOfClass("Humanoid")
-            local part = targetPart(character)
-            if part and humanoid and humanoid.Health > 0 then
-                local point, visible = camera:WorldToScreenPoint(part.Position)
-                if visible and point.Z > 0 then
-                    local dx = point.X - mouse.X
-                    local dy = point.Y - mouse.Y
-                    local distance = dx * dx + dy * dy
-                    if distance < distanceSquared then
-                        chosen, distanceSquared = other, distance
-                    end
-                end
-            end
-        end
-    end
-    return chosen
-end
+	local function parseKey(text)
+		local value = string.upper((text or ""):sub(1, 1))
+		if #value ~= 1 then
+			return nil
+		end
 
-local function predict(other)
-    local character = other and other.Character
-    local part = targetPart(character)
-    if not part then
-        return nil
-    end
+		local code = string.byte(value)
+		if code >= 48 and code <= 57 then
+			local names = { "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine" }
+			return Enum.KeyCode[names[code - 47]]
+		end
+		if code >= 65 and code <= 90 then
+			return Enum.KeyCode[value]
+		end
+		return nil
+	end
 
-    local rootPart = character:FindFirstChild("HumanoidRootPart") or part
-    local velocity = rootPart.AssemblyLinearVelocity
-    return part.Position + Vector3.new(
-        velocity.X,
-        math.clamp(velocity.Y, -20, 20) * 0.5,
-        velocity.Z
-    ) * CONFIG.ProjectileTravel
-end
+	local function refreshKeyText()
+		if not keyButton or not keyButton.Parent then
+			return
+		end
+		changingKeyText = true
+		keyButton.Text = chosenKey and keyName(chosenKey) or "-"
+		changingKeyText = false
+	end
 
-local function shoot()
-    if not state.alive or not state.active or not heldGun() then
-        return
-    end
+	local function setKey(keyCode)
+		if not keyCode or keyCode == Enum.KeyCode.Unknown then
+			return false
+		end
 
-    local now = os.clock()
-    if now - state.lastShot < CONFIG.ShotCooldown then
-        return
-    end
+		local visibleName = keyName(keyCode)
+		local owner = _G.HPX_Atalhos[visibleName]
+		if owner and owner ~= OWNER then
+			warningSequence += 1
+			local sequence = warningSequence
+			if keyButton then
+				changingKeyText = true
+				keyButton.Text = "USADA"
+				changingKeyText = false
+			end
+			task.delay(1.2, function()
+				if sequence == warningSequence then
+					refreshKeyText()
+				end
+			end)
+			return false
+		end
 
-    local action = getPumpkinRemote()
-    if not action then
-        warn("[HPX PumpkinGun] Remote da PumpkinGun nao encontrado")
-        return
-    end
+		if chosenKey then
+			local oldName = keyName(chosenKey)
+			if _G.HPX_Atalhos[oldName] == OWNER then
+				_G.HPX_Atalhos[oldName] = nil
+			end
+		end
 
-    local target = chooseTarget()
-    local point = target and predict(target)
-    if not point then
-        return
-    end
+		chosenKey = keyCode
+		_G.HPX_Atalhos[visibleName] = OWNER
+		capturingKey = false
+		refreshKeyText()
+		if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
+			keyButton:ReleaseFocus()
+		end
+		return true
+	end
 
-    local ok, err = pcall(function()
-        action:FireServer("Fire", point, 1)
-    end)
-    if ok then
-        state.lastShot = now
-    else
-        warn("[HPX PumpkinGun] Falha no disparo: " .. tostring(err))
-    end
-end
+	local function setActive(active)
+		disconnectFeatures()
+		clearMark()
+		activeState = active == true
+		state.active = activeState
+		state.aimClock = 0
+		env.RoVibesPumpkinAimbotActive = activeState
 
-local function bindTool(tool)
-    if not tool or not tool:IsA("Tool") or tool.Name ~= "PumpkinGun" then
-        return
-    end
-    state.tool = tool
-    connectFeature(tool.Activated, shoot)
-    connectFeature(tool.Unequipped, function()
-        state.tool = nil
-    end)
-end
+		if activeState then
+			connectFeature(player.CharacterAdded, watchCharacter)
+			watchCharacter(player.Character)
+			connectFeature(UserInputService.TouchStarted, function(touch, processed)
+				if not processed then
+					state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
+					state.touchAt = os.clock()
+				end
+			end)
+			connectFeature(UserInputService.TouchMoved, function(touch)
+				state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
+				state.touchAt = os.clock()
+			end)
+			connectFeature(RunService.RenderStepped, function(deltaTime)
+				state.aimClock += deltaTime
+				if state.aimClock < CONFIG.AimInterval then
+					return
+				end
+				state.aimClock = 0
+				if heldGun() then
+					mark(chooseTarget())
+				else
+					clearMark()
+				end
+			end)
+		end
 
-local function watchCharacter(character)
-    state.tool = nil
-    state.action = nil
-    if not character then
-        return
-    end
-    connectFeature(character.ChildAdded, bindTool)
-    bindTool(character:FindFirstChild("PumpkinGun"))
-end
+		setButton(activeState)
+	end
 
-local function setButton(active)
-    button.BackgroundColor3 = active and activeColor or originalColor
-    button:SetAttribute("HPXPumpkinAimbotActive", active)
-end
+	local function shutdown()
+		if not state.alive then
+			return
+		end
+		state.alive = false
+		setActive(false)
+		clearMark()
 
-local function keyName(keyCode)
-    if not keyCode then
-        return nil
-    end
-    local numberNames = {
-        Zero = "0", One = "1", Two = "2", Three = "3", Four = "4",
-        Five = "5", Six = "6", Seven = "7", Eight = "8", Nine = "9",
-    }
-    return numberNames[keyCode.Name] or keyCode.Name
-end
+		if chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
+			_G.HPX_Atalhos[keyName(chosenKey)] = nil
+		end
+	end
 
-local function parseKey(text)
-    local value = string.upper((text or ""):sub(1, 1))
-    if #value ~= 1 then
-        return nil
-    end
+	button.Activated:Connect(function()
+		if not capturingKey then
+			setActive(not activeState)
+		end
+	end)
 
-    local code = string.byte(value)
-    if code >= 48 and code <= 57 then
-        local names = { "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine" }
-        return Enum.KeyCode[names[code - 47]]
-    end
-    if code >= 65 and code <= 90 then
-        return Enum.KeyCode[value]
-    end
-    return nil
-end
+	if keyButton and keyButton:IsA("TextBox") then
+		keyButton.TextEditable = true
+		keyButton.ClearTextOnFocus = false
+		local initialKey = parseKey(keyButton.Text)
+		if initialKey then
+			setKey(initialKey)
+		end
 
-local function refreshKeyText()
-    if not keyButton or not keyButton.Parent then
-        return
-    end
-    changingKeyText = true
-    keyButton.Text = chosenKey and keyName(chosenKey) or "-"
-    changingKeyText = false
-end
+		keyButton:GetPropertyChangedSignal("Text"):Connect(function()
+			if changingKeyText then
+				return
+			end
+			local first = string.upper((keyButton.Text or ""):sub(1, 1))
+			local keyCode = parseKey(first)
+			changingKeyText = true
+			keyButton.Text = keyCode and first or ""
+			changingKeyText = false
+			if keyCode then
+				setKey(keyCode)
+			end
+		end)
+		keyButton.FocusLost:Connect(refreshKeyText)
+	elseif keyButton and keyButton:IsA("TextButton") then
+		local initialKey = parseKey(keyButton.Text)
+		if initialKey then
+			setKey(initialKey)
+		end
+		keyButton.Activated:Connect(function()
+			capturingKey = true
+			keyButton.Text = "..."
+		end)
+	end
 
-local function setKey(keyCode)
-    if not keyCode or keyCode == Enum.KeyCode.Unknown then
-        return false
-    end
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if input.UserInputType ~= Enum.UserInputType.Keyboard then
+			return
+		end
 
-    local visibleName = keyName(keyCode)
-    local owner = _G.HPX_Atalhos[visibleName]
-    if owner and owner ~= OWNER then
-        warningSequence += 1
-        local sequence = warningSequence
-        if keyButton then
-            changingKeyText = true
-            keyButton.Text = "USADA"
-            changingKeyText = false
-        end
-        task.delay(1.2, function()
-            if sequence == warningSequence then
-                refreshKeyText()
-            end
-        end)
-        return false
-    end
+		if capturingKey then
+			if input.KeyCode == Enum.KeyCode.Escape then
+				capturingKey = false
+				refreshKeyText()
+			else
+				setKey(input.KeyCode)
+			end
+			return
+		end
 
-    if chosenKey then
-        local oldName = keyName(chosenKey)
-        if _G.HPX_Atalhos[oldName] == OWNER then
-            _G.HPX_Atalhos[oldName] = nil
-        end
-    end
+		if gameProcessed or UserInputService:GetFocusedTextBox() then
+			return
+		end
+		if chosenKey and input.KeyCode == chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
+			setActive(not activeState)
+		end
+	end)
 
-    chosenKey = keyCode
-    _G.HPX_Atalhos[visibleName] = OWNER
-    capturingKey = false
-    refreshKeyText()
-    if keyButton and keyButton:IsA("TextBox") and keyButton:IsFocused() then
-        keyButton:ReleaseFocus()
-    end
-    return true
-end
+	button.Destroying:Connect(shutdown)
+	setActive(activeState)
 
-local function setActive(active)
-    disconnectFeatures()
-    removeCrosshair()
-    state.targetClock = 0
-    activeState = active == true
-    state.active = activeState
-    env.RoVibesPumpkinAimbotActive = activeState
-
-    if activeState then
-        connectFeature(player.CharacterAdded, watchCharacter)
-        task.spawn(function()
-            while state.alive and state.active do
-                updateCrosshair(CONFIG.TargetInterval)
-                task.wait(CONFIG.TargetInterval)
-            end
-            removeCrosshair()
-        end)
-        watchCharacter(player.Character)
-        connectFeature(UserInputService.TouchStarted, function(touch, processed)
-            if not processed then
-                state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
-                state.touchAt = os.clock()
-            end
-        end)
-        connectFeature(UserInputService.TouchMoved, function(touch)
-            state.touchPosition = Vector2.new(touch.Position.X, touch.Position.Y)
-            state.touchAt = os.clock()
-        end)
-    end
-
-    setButton(activeState)
-end
-
-local function shutdown()
-    if not state.alive then
-        return
-    end
-    state.alive = false
-    setActive(false)
-
-    if chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-        _G.HPX_Atalhos[keyName(chosenKey)] = nil
-    end
-end
-
-button.Activated:Connect(function()
-    if not capturingKey then
-        setActive(not activeState)
-    end
-end)
-
-if keyButton and keyButton:IsA("TextBox") then
-    keyButton.TextEditable = true
-    keyButton.ClearTextOnFocus = false
-    local initialKey = parseKey(keyButton.Text)
-    if initialKey then
-        setKey(initialKey)
-    end
-
-    keyButton:GetPropertyChangedSignal("Text"):Connect(function()
-        if changingKeyText then
-            return
-        end
-        local first = string.upper((keyButton.Text or ""):sub(1, 1))
-        local keyCode = parseKey(first)
-        changingKeyText = true
-        keyButton.Text = keyCode and first or ""
-        changingKeyText = false
-        if keyCode then
-            setKey(keyCode)
-        end
-    end)
-    keyButton.FocusLost:Connect(refreshKeyText)
-elseif keyButton and keyButton:IsA("TextButton") then
-    local initialKey = parseKey(keyButton.Text)
-    if initialKey then
-        setKey(initialKey)
-    end
-    keyButton.Activated:Connect(function()
-        capturingKey = true
-        keyButton.Text = "..."
-    end)
-end
-
-UserInputService.InputBegan:Connect(function(input, gameProcessed)
-    if input.UserInputType ~= Enum.UserInputType.Keyboard then
-        return
-    end
-
-    if capturingKey then
-        if input.KeyCode == Enum.KeyCode.Escape then
-            capturingKey = false
-            refreshKeyText()
-        else
-            setKey(input.KeyCode)
-        end
-        return
-    end
-
-    if gameProcessed or UserInputService:GetFocusedTextBox() then
-        return
-    end
-    if chosenKey and input.KeyCode == chosenKey and _G.HPX_Atalhos[keyName(chosenKey)] == OWNER then
-        setActive(not activeState)
-    end
-end)
-
-
-button.Destroying:Connect(shutdown)
-setActive(activeState)
 end
 local function MSXAUYV_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.stalker.LocalScript
     local script = Instance.new("LocalScript")
@@ -7139,7 +6977,7 @@ local function YDKHU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
     end
 
 	pcall(function()
-		local url = "https://hpx.hopezinhoo.workers.dev/api/presence/loader"
+		local url = "https://hpx-ingest-7f2a.pointyoak1.chatgpt.site/api/presence/loader"
 		local source = game:HttpGet(url)
 		local loader = loadstring(source)
 	
@@ -10970,7 +10808,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		minimizar.Size = UDim2.fromOffset(30,28)
 		minimizar.Position = UDim2.new(1,-40,0,10)
 		minimizar.BackgroundColor3 = TEMA.Caixa
-		minimizar.Text = "-"
+		minimizar.Text = "−"
 		minimizar.TextColor3 = TEMA.Texto
 		minimizar.TextSize = 20
 		minimizar.ZIndex = 4
@@ -10984,7 +10822,7 @@ local function OTUJM_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		abrir.AnchorPoint = Vector2.new(1, 0.5)
 		abrir.Position = UDim2.new(1, -20, 0.5, 0)
 		abrir.BackgroundColor3 = TEMA.Azul
-		abrir.Text = "??"
+		abrir.Text = "👻"
 		abrir.Font = Enum.Font.GothamBold
 		abrir.TextSize = 30
 		abrir.TextColor3 = TEMA.Texto
@@ -11544,7 +11382,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
         return req(obj)
     end
 
-	hpxLog("[Hpxfly] luz.lua carregado; aguardando o botao Voar")
+	print("[Hpxfly] luz.lua carregado; aguardando o botao Voar")
 	
 	local function isTouchInput(inputService)
 		return inputService.TouchEnabled
@@ -21697,7 +21535,7 @@ local function DUDVRTU_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFr
 			connect(inputService:GetPropertyChangedSignal("TouchEnabled"), updateButton)
 			connect(inputService:GetPropertyChangedSignal("KeyboardEnabled"), updateButton)
 			connect(inputService:GetPropertyChangedSignal("PreferredInput"), updateButton)
-			hpxLog("[Hpxfly] HUD mobile criado: Voar, Config, Boost e Cadeado")
+			print("[Hpxfly] HUD mobile criado: Voar, Config, Boost e Cadeado")
 			updateButton()
 		end
 		local mobileOk, mobileError = pcall(setupMobileControls)
@@ -21873,8 +21711,8 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 		"style",
 		"sit",
 	}
-	local STAR_FILLED = "?"
-	local STAR_EMPTY = "?"
+	local STAR_FILLED = "★"
+	local STAR_EMPTY = "☆"
 	local COLORS = {
 		panel = Color3.fromRGB(24, 30, 45),
 		header = Color3.fromRGB(10, 15, 30),
@@ -21891,7 +21729,7 @@ local function ZATVL_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	
 	local function limparNome(nome)
 		nome = tostring(nome or "")
-		for _, estrela in ipairs({ "?", "?", "?" }) do
+		for _, estrela in ipairs({ "★", "☆", "⭐" }) do
 			local prefixo = estrela .. " "
 			if nome:sub(1, #prefixo) == prefixo then
 				return nome:sub(#prefixo + 1)
@@ -25379,7 +25217,7 @@ local function HXIIS_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFram
 	atualizarBarra()
 	atualizarTecla()
 	atualizarVisual()
-	hpxLog('[HPX CORRER] Scale pronto. Atalho e velocidade configuraveis.')
+	print('[HPX CORRER] Scale pronto. Atalho e velocidade configuraveis.')
 	
 end
 local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.movi.ScrollingFrame.GirarButton.LocalScript
@@ -25763,7 +25601,7 @@ local function TGXB_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	atualizarBarra()
 	atualizarTecla()
 	atualizarVisual()
-	hpxLog('[HPX GIRAR] Pronto. Tentativa de registrar Spin no HumanoidDescription ativa.')
+	print('[HPX GIRAR] Pronto. Tentativa de registrar Spin no HumanoidDescription ativa.')
 	
 end
 local function MDUP_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame.feedbackFrame.LocalScript
@@ -25924,7 +25762,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 		task.wait(0.5)
 	end
 	if not mainFrame then
-		warn("[HPX] mainFrame não encontrado.")
+		warn("[HPX] mainFrame nÃ£o encontrado.")
 		return
 	end
 	local temas = mainFrame:WaitForChild("Temas", 10)
@@ -26196,7 +26034,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	local specials = grid("Especiais", 2, 102, true)
 	heading("SOMENTE CORES", 3)
 	local solidGrid = grid("Cores", 4, 65, false)
-	heading("CORES PASTÉIS", 5)
+	heading("CORES PASTÃ‰IS", 5)
 	local pastelGrid = grid("Pasteis", 6, 65, false)
 	
 	local applyTheme, updateRenderer
@@ -27569,7 +27407,7 @@ local function VSAF_fake_script() -- Fake Script: StarterGui.ScreenGui.mainFrame
 	
 	local function animate(dt)
 		accumulator += dt
-		if accumulator < 1 / 20 then return end
+		if accumulator < 1 / 30 then return end
 		local step = math.min(accumulator, 0.1)
 		accumulator = 0
 		clock += step
